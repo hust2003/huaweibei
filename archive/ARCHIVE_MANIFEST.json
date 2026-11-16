@@ -14,11 +14,6 @@
       "sha256": "faddc1d8eb1642530654dc90ed114f07b444cec01ab6f4747a2ec6266d8290a7"
     },
     {
-      "path": "README.md",
-      "bytes": 6959,
-      "sha256": "57679a1b22c7f4ec33efa2e834867209c7a6a2edfa4c646eec3a0a3c27bcb9ac"
-    },
-    {
       "path": "SSH_CODEX_完整对话与项目交接_20261115.md",
       "bytes": 103324,
       "sha256": "20438eb8035ad0acd58dd28c11e2d1ef1f48d0fd8acde4f21f140260330ed2f8"
@@ -17062,6 +17057,11 @@
       "path": "竞赛报告转期刊论文_完整研究建议与补充实验方案.md",
       "bytes": 67241,
       "sha256": "56f656ea1f618239fef08dec8535879e9c896cba978f927f019f01485986d61f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3008,
+      "sha256": "c8ad7823cb25a36f85ee4622702cea077aa89859418435ce322fcc8af0d732af"
     }
   ]
 }
