@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_183206_795847_acquire_ch_sims_data_disk,succeeded,,,none,public_dataset_acquisition,551.4293365813792,0,162c22ea5e342b2abf507b293e23e4875c3b0ef525790b54a8b81774d1a70b73

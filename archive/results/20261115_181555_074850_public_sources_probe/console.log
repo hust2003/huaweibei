@@ -1,0 +1,45 @@
+$ .venv/bin/python -u scripts/probe_public_sources.py --output /root/expp/result/20261115_181555_074850_public_sources_probe
+{
+  "status": "sources_probed",
+  "sources": [
+    {
+      "source": "mmsa_readme",
+      "url": "https://raw.githubusercontent.com/thuiar/MMSA/master/README.md",
+      "accessed_at": "2026-11-15T18:15:57.884093+08:00",
+      "http_status": 200,
+      "bytes": 10905,
+      "sha256": "af3f53c715ac3294054d58a84eec2d881754b057bd2d7327098f933448c85d04",
+      "resolved_url": "https://raw.githubusercontent.com/thuiar/MMSA/master/README.md",
+      "content_type": "text/plain; charset=utf-8",
+      "snapshot": "/root/expp/result/20261115_181555_074850_public_sources_probe/mmsa_readme.md",
+      "available": true
+    },
+    {
+      "source": "mmsa_drive",
+      "url": "https://drive.google.com/drive/folders/1A2S4pqCHryGmiqnNSPLv7rEg63WvjCSk",
+      "accessed_at": "2026-11-15T18:15:57.884671+08:00",
+      "http_status": 200,
+      "bytes": 339147,
+      "sha256": "def65ad778acbb61411b25b44f05c2c1cbe6752c0d75d3f73037543b8bfa8ea7",
+      "resolved_url": "https://drive.google.com/drive/folders/1A2S4pqCHryGmiqnNSPLv7rEg63WvjCSk",
+      "content_type": "text/html; charset=utf-8",
+      "snapshot": "/root/expp/result/20261115_181555_074850_public_sources_probe/mmsa_drive.html",
+      "available": true
+    },
+    {
+      "source": "bert_large_config",
+      "url": "https://huggingface.co/google-bert/bert-large-uncased/resolve/main/config.json",
+      "accessed_at": "2026-11-15T18:15:57.887096+08:00",
+      "http_status": 200,
+      "bytes": 571,
+      "sha256": "f9a38c9ffa369f288c3206d0bf352dfed11d7bdee93aa5b2de6d7fdc7bff7871",
+      "resolved_url": "https://huggingface.co/api/resolve-cache/models/google-bert/bert-large-uncased/6da4b6a26a1877e173fca3225479512db81a5e5b/config.json?%2Fgoogle-bert%2Fbert-large-uncased%2Fresolve%2Fmain%2Fconfig.json=&etag=%22aebacf092f61a8f7e74aa0112f89a4011222dec3%22",
+      "content_type": "text/plain; charset=utf-8",
+      "snapshot": "/root/expp/result/20261115_181555_074850_public_sources_probe/bert_large_config.json",
+      "available": true
+    }
+  ],
+  "public_dataset_downloaded": false,
+  "original_pretrained_weights_downloaded": false,
+  "note": "HTTP availability checks only. Dataset files, licenses, split IDs and original weights still require validation."
+}

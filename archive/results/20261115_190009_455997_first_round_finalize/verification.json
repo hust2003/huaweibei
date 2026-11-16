@@ -1,0 +1,37 @@
+{
+  "status": "first_round_verified",
+  "prediction_verification": [
+    {
+      "run_dir": "20261115_183818_635299_mosi_A0_full_seed1111",
+      "seed": 1111,
+      "prediction_rows": 229,
+      "max_metric_recomputation_delta": 1.1102230246251565e-16,
+      "exact_zero_regression_predictions": 0
+    },
+    {
+      "run_dir": "20261115_184644_705250_mosi_A0_full_seed1112",
+      "seed": 1112,
+      "prediction_rows": 229,
+      "max_metric_recomputation_delta": 0.0,
+      "exact_zero_regression_predictions": 0
+    },
+    {
+      "run_dir": "20261115_184651_418114_mosi_A0_full_seed1113",
+      "seed": 1113,
+      "prediction_rows": 229,
+      "max_metric_recomputation_delta": 1.1102230246251565e-16,
+      "exact_zero_regression_predictions": 0
+    }
+  ],
+  "configurations_identical_except_seed_and_metric_boundary_documentation": true,
+  "std_definition": "sample standard deviation, ddof=1",
+  "test_evaluated": false,
+  "constant_variance_conditions": 54,
+  "data_root": "/root/autodl-tmp/expp/data",
+  "result_root": "/root/autodl-tmp/expp/result",
+  "academic_turbo_enabled_by_this_session": false,
+  "lowercase_acceleration_proxy_variables_present": {
+    "http_proxy": false,
+    "https_proxy": false
+  }
+}

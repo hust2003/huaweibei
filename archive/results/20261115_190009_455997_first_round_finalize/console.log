@@ -1,0 +1,17 @@
+$ .venv/bin/python -u scripts/finalize_first_round.py --output /root/expp/result/20261115_190009_455997_first_round_finalize
+ seed  best_epoch  epochs_completed  acc2_excluding_zero      mae  pearson
+ 1111           6                14             0.856481 0.865659 0.776474
+ 1112          11                19             0.893519 0.723934 0.798335
+ 1113          11                19             0.875000 0.773397 0.774809
+                           metric     mean  sample_std
+                         accuracy 0.804949    0.013341
+                         macro_f1 0.632258    0.020169
+                      weighted_f1 0.810358    0.006083
+                              mae 0.787663    0.071931
+                          pearson 0.783206    0.013128
+              acc2_including_zero 0.852984    0.010990
+weighted_f1_binary_including_zero 0.852201    0.012551
+              acc2_excluding_zero 0.875000    0.018519
+weighted_f1_binary_excluding_zero 0.873541    0.020053
+                             acc7 0.377001    0.026682
+Verified first round. Report: /root/expp/result/20261115_190009_455997_first_round_finalize/first_round_report.md

@@ -1,0 +1,41 @@
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_212549_925899_publication_v1_mosi_P0_seed1112/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_214654_618626_publication_v1_mosi_P0_1112_fixed_valid
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+P0 seed1112: 1/127 validation conditions
+P0 seed1112: 11/127 validation conditions
+P0 seed1112: 21/127 validation conditions
+P0 seed1112: 31/127 validation conditions
+P0 seed1112: 41/127 validation conditions
+P0 seed1112: 51/127 validation conditions
+P0 seed1112: 61/127 validation conditions
+P0 seed1112: 71/127 validation conditions
+P0 seed1112: 81/127 validation conditions
+P0 seed1112: 91/127 validation conditions
+P0 seed1112: 101/127 validation conditions
+P0 seed1112: 111/127 validation conditions
+P0 seed1112: 121/127 validation conditions
+P0 seed1112: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "P0",
+  "seed": 1112,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 26,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_212549_925899_publication_v1_mosi_P0_seed1112/checkpoints/best.pt",
+    "bytes": 482120863,
+    "sha256": "ca1d7f6ad7fb2962fb6c706d09015f2e3ad49a55efccf33c1f757546c0371bf9"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 2.6226043701171875e-06,
+  "test_evaluated": false,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}

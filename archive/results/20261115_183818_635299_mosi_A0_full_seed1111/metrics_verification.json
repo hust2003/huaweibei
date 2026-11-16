@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "rows": 229,
+  "exact_zero_regression_predictions": 0,
+  "max_absolute_metric_delta": 1.1102230246251565e-16,
+  "protocol_note": "Official MMSA Non0 uses prediction>0; first training run used >=0. Selected predictions contain no exact zero, so recomputing with official boundary leaves all selected metrics unchanged. Joint checkpoint selection does not depend on Acc2."
+}

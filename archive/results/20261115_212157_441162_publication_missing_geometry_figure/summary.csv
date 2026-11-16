@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_212157_441162_publication_missing_geometry_figure,succeeded,,20261115,valid,input_protocol_scientific_figure,11.846962668001652,0,636b510f34cb91af53e7dd79d85c7906e9803903d4f35293900919be5e02b568

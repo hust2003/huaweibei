@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_181813_571089_acquire_standard_mosi,succeeded,,,none,public_dataset_acquisition,310.5529296398163,0,1f7907ac0e174e85032abeb2ce089948a4ca47cac9412e0380b89a0e124b58a4

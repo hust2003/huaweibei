@@ -1,0 +1,3 @@
+$ .venv/bin/python -u scripts/catalog_available_weights.py --core-summary result/20261115_201552_817075_mosi_A0_A2_A3_core_ablation_summary --output /root/expp/result/20261115_201637_513299_available_weights_verified_catalog
+Verified 11 existing weight files: 1 original BERT + 1 competition + 9 MOSI checkpoints
+No upload, download, copying or deletion required.

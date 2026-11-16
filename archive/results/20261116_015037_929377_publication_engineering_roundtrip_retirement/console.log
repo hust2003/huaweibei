@@ -1,0 +1,8 @@
+$ .venv/bin/python scripts/retire_engineering_roundtrips.py --apply --output /root/expp/result/20261116_015037_929377_publication_engineering_roundtrip_retirement
+{
+  "apply": true,
+  "files": 6,
+  "bytes": 3552113761,
+  "manifest": "/root/expp/result/20261116_015037_929377_publication_engineering_roundtrip_retirement/retirement_manifest.json",
+  "removed": 6
+}

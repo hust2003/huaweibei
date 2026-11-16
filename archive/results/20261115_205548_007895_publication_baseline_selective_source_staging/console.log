@@ -1,0 +1,12 @@
+$ .venv/bin/python -u scripts/stage_additional_baselines.py --output /root/expp/result/20261115_205548_007895_publication_baseline_selective_source_staging
+Pinned TFRNet commit=00f06a68a44a6b6fc0043f01954336f30ec3b090; fetching 38 text files only; weights/data excluded
+[TFRNet] 15/38 files, 0.072 MB, mean 0.014 MB/s
+TFRNet: 501 Server Error: First fragment: Transfer-Encoding not supported for url: https://raw.githubusercontent.com/thuiar/TFR-Net/00f06a68a44a6b6fc0043f01954336f30ec3b090/trains/__init__.py
+Pinned EMT_DLFR commit=e4216215565292360e9c3fc43c8cd6e127df19c2; fetching 46 text files only; weights/data excluded
+[EMT_DLFR] 15/46 files, 0.085 MB, mean 0.016 MB/s
+EMT_DLFR: 501 Server Error: First fragment: Transfer-Encoding not supported for url: https://raw.githubusercontent.com/sunlicai/EMT-DLFR/e4216215565292360e9c3fc43c8cd6e127df19c2/models/subNets/__init__.py
+Pinned HME commit=cdb1d60b30bddb5ba7fe7762dadaf7e21dc8619f; fetching 12 text files only; weights/data excluded
+HME: verified 12 source blobs, 0.101 MB; no training/install scripts executed
+Pinned QA_MoE_candidate commit=36abacb80a28725ae3e4b17c4f9bcefce5ea6dd4; fetching 33 text files only; weights/data excluded
+QA_MoE_candidate: 501 Server Error: First fragment: Transfer-Encoding not supported for url: https://raw.githubusercontent.com/U235-Aurora/QA-MoE/36abacb80a28725ae3e4b17c4f9bcefce5ea6dd4/losses/__init__.py
+Additional source staging complete; all training remains independently controlled.

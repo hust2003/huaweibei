@@ -1,0 +1,122 @@
+{
+  "TEXT_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_212618_991783_publication_v1_mosi_TEXT_seed1111_fixed_valid"
+  },
+  "LF_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_212721_094620_publication_v1_mosi_LF_1111_fixed_valid"
+  },
+  "P0_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_212836_321475_publication_v1_mosi_P0_1111_fixed_valid"
+  },
+  "TEXT_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_213006_389216_publication_v1_mosi_TEXT_1112_fixed_valid"
+  },
+  "LF_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_213502_234095_publication_v1_mosi_LF_1112_fixed_valid"
+  },
+  "P0_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_214654_618626_publication_v1_mosi_P0_1112_fixed_valid"
+  },
+  "TEXT_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_214805_843357_publication_v1_mosi_TEXT_1113_fixed_valid"
+  },
+  "LF_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_220927_501117_publication_v1_mosi_LF_1113_fixed_valid"
+  },
+  "P0_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_221033_231401_publication_v1_mosi_P0_1113_fixed_valid"
+  },
+  "TFR_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_220814_074929_publication_v1_mosi_TFR_1111_fixed_valid_reaudited"
+  },
+  "TFR_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_005156_377356_publication_v1_mosi_TFR_1112_fixed_valid_canonical_reaudited"
+  },
+  "TFR_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_005310_050418_publication_v1_mosi_TFR_1113_fixed_valid"
+  },
+  "EMT_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_222432_614890_publication_v1_mosi_EMT_1111_fixed_valid"
+  },
+  "EMT_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_224426_225597_publication_v1_mosi_EMT_1112_fixed_valid"
+  },
+  "EMT_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_225914_655986_publication_v1_mosi_EMT_1113_fixed_valid"
+  },
+  "B0_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_222411_926823_publication_v1_mosi_B0_1111_fixed_valid"
+  },
+  "B2_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_223403_231916_publication_v1_mosi_B2_1111_fixed_valid"
+  },
+  "B3_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_225004_915739_publication_v1_mosi_B3_1111_fixed_valid"
+  },
+  "BZ_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_230017_015899_publication_v1_mosi_BZ_1111_fixed_valid"
+  },
+  "B0_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_231023_403338_publication_v1_mosi_B0_1112_fixed_valid"
+  },
+  "B2_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_232032_932896_publication_v1_mosi_B2_1112_fixed_valid"
+  },
+  "B3_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_233125_022562_publication_v1_mosi_B3_1112_fixed_valid"
+  },
+  "BZ_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_233920_884161_publication_v1_mosi_BZ_1112_fixed_valid"
+  },
+  "B0_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_235044_160864_publication_v1_mosi_B0_1113_fixed_valid"
+  },
+  "B2_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_000254_443900_publication_v1_mosi_B2_1113_fixed_valid"
+  },
+  "B3_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_001319_612259_publication_v1_mosi_B3_1113_fixed_valid"
+  },
+  "BZ_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_002143_813663_publication_v1_mosi_BZ_1113_fixed_valid"
+  },
+  "EMOE_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_005224_313236_publication_v1_mosi_EMOE_1111_fixed_valid_canonical_reaudited"
+  },
+  "EMOE_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_005431_400672_publication_v1_mosi_EMOE_1112_fixed_valid"
+  },
+  "EMOE_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_005529_943288_publication_v1_mosi_EMOE_1113_fixed_valid"
+  }
+}

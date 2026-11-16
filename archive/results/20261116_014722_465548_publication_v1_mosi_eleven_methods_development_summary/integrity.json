@@ -1,0 +1,12 @@
+{
+  "models_checked": 33,
+  "validation_samples": 229,
+  "conditions": 127,
+  "prediction_rows_recomputed": 959739,
+  "max_metric_error": 4.440892098500626e-16,
+  "mask_sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164",
+  "common_protocol_sha256": "02497bc23ddeec3d8ba72c4b99824830b9cb5ba44c5595eecb3e7b05eefa5ed1",
+  "actual_training_mask_common_epochs_checked": 16,
+  "actual_training_mask_ids_and_bits_identical_across_all_runs": true,
+  "test_evaluated": false
+}

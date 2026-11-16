@@ -1,0 +1,807 @@
+
+=== PDF PAGE 1 ===
+Multimedia Systems (2026) 32:633
+https://doi.org/10.1007/s00530-026-02705-z
+
+ REGULAR PAPER
+
+
+Hierarchical fusion based quality-aware multimodal sentiment
+analysis for missing modalities
+
+Jiali Wang1 · Huanxiang Zhang2,3 · Jianjun Li1 · Jing zhang4 · Weili Xu1
+
+
+Received: 14 March 2026 / Accepted: 22 September 2026 / Published online: 15 October 2026
+© The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, part of Springer Nature 2026
+
+Abstract
+Multimodal Sentiment Analysis (MSA) integrates information from multiple modalities. These modalities include text,
+acoustic, and visual cues. The goal is to understand human emotions. MSA has broad applications in intelligent customer
+service, mental health monitoring, and social media analysis. However, existing methods are highly sensitive to missing
+modalities and noise. When data quality deteriorates or a modality is absent, model performance degrades significantly. To
+address these challenges, this paper proposes a Hierarchical Fusion Based Quality-Aware Multimodal Sentiment Analysis
+for Missing Modalities (MQA-MSA) framework. The framework introduces confidence scores to dynamically quantify
+the quality of the signals from each modality. Based on these quality levels, different processing strategies are applied:
+high-quality modalities are preserved, moderately degraded modalities are enhanced via cross-modal interactions, and low-
+quality or missing modalities are reconstructed through generative approaches. Subsequently, a hierarchical fusion mecha­
+nism is employed: at the macro level, confidence-based weighting integrates modalities globally, while at the micro level,
+attention mechanisms enable fine-grained feature interactions, thereby ensuring that high-quality information dominates
+the decision-making process. Experimental results on three public benchmark datasets show that MQA-MSA performs
+competitive or superior than existing methods. This validates the effectiveness and practical value of the proposed model
+in real-world complex scenarios.
+
+Keywords  Multimodal sentiment analysis · Confidence score · Modality missing · Hierarchical fusion
+
+1  Introduction                                       Sentiment Analysis (MSA) [1] is a key technology for under­
+                                                            standing and extracting emotional information. It finds wide
+With the rise of social media and the widespread adoption of    application in affective computing, intelligent customer ser­
+video platforms, people are increasingly inclined to express     vice, mental health monitoring, and related fields. Wang et
+their emotions and opinions through  multiple modali­     al. [2] systematically reviewed the state-of-the-art of multi­
+ties, such as text, acoustic, and visual signals. Multimodal   modal emotion recognition targeting social media scenarios
+
+
+
+Communicated by Marco Buzzelli.
+
+   Huanxiang Zhang                                                            1   School of Digital and Intelligent Industry, Inner Mongolia
+    zhanghuanxiang@imust.edu.cn                                         University of Science and Technology, 7 A’erding Street,
+                                                                  Baotou 014010, Inner Mongolia, China     Jiali Wang
+   wjl1857@163.com                                                           2   Engineering Training Center, Inner Mongolia University of
+                                                                       Science and Technology, 7 A’erding Street, Baotou 014010,    Jianjun Li                                                                           Inner Mongolia, China    xidianjj@163.com
+                                                                                      3   School of Computer Engineering and Science, Shanghai    Jing zhang                                                                               University, No. 333 Nanchen Rd, Shanghai 200444, China    zhangjingzhx@imust.cn
+                                                                                      4   School of Science, Inner Mongolia University of Science    Weili Xu                                                                  and Technology, 7 A’erding Street, Baotou 014010, Inner   pptxwl@163.com                                                                     Mongolia, China
+
+=== PDF PAGE 2 ===
+633   Page 2 of 18                                                                                                                                                                           J. Wang et al.
+
+in their recent study. They summarized mainstream fea­     self-attention mechanisms further refine the fused features,
+ture extraction methods, multimodal fusion strategies and    ensuring that high-confidence modalities dominate the sen­
+publicly available datasets, and also discussed the existing    timent decision-making process, while low-confidence or
+challenges and future research trends in this field. Their    generated features only provide supplementary cues. This
+work further demonstrates the practical significance of our    approach simultaneously enhances both robustness and
+research on multimodal sentiment analysis under complex    accuracy.
+real-world conditions. Despite considerable progress  in     The main contributions of this paper are summarized as
+this field, multimodal sentiment analysis still faces multi­    follows:
+ple challenges. These include handling missing modalities,
+managing noise, achieving effective cross-modal alignment,     1. Proposal of a quality-aware three-level missing-modal­
+and ensuring strong generalization capabilities.                      ity processing paradigm that explicitly introduces con­
+   First, modality missing [3] is a common and difficult       fidence into the decision-making pipeline for handling
+problem in multimodal sentiment analysis. In real-world       missing modalities.
+applications, certain modalities are often absent due to     2. Design of a confidence-driven hierarchical fusion mech­
+device failures, network interruptions, or privacy concerns.       anism, enabling progressive sentiment reasoning guided
+Most existing methods assume that the data is complete, but      by the principle of “high-confidence dominance, low-
+model performance tends to degrade sharply when modality       confidence assistance”.
+data is missing. Second, due to the heterogeneity of multi­     3. Competitive overall performance on public benchmark
+modal data sources, there exist significant differences across        datasets, offering a new direction for the robust deploy­
+modalities, which lead to performance bottlenecks during      ment of MSA in real-world scenarios.
+the fusion stage. Especially between acoustic and visual
+modalities, inconsistent representation granularity makes
+it difficult for traditional models to achieve efficient modal    2  Related work
+interaction and fusion, thereby affecting the accuracy of
+sentiment analysis.                                            2.1  Multimodal sentiment analysis
+   In addition, the generalization capability of models often
+performs poorly when facing data from new domains [4].  MSA lies in how to effectively integrate different modalities
+Existing methods usually rely on large-scale datasets for    to improve the accuracy of sentiment analysis [5]. Based
+training and lack adaptability to unseen domains. With the   on the granularity of fusion, existing approaches can be
+widespread use of pre-trained models, although they have    broadly categorized into two technical routes: feature-level
+achieved excellent performance on  specific  tasks,  their    fusion and decision-level fusion.
+generalization ability on small-sample datasets and their       Feature-level  fusion  aligns  and  combines  informa­
+computational efficiency still remain open problems to be    tion from different modalities in the feature space. Early
+addressed.                                            works such as Zadeh et al. [6] used Cartesian products to
+  To address these challenges, this paper proposes a Hierar­     explicitly model high-order multimodal interactions, while
+chical Fusion Based Quality-Aware Multimodal Sentiment    Liu et al. [7] employed low-rank tensor decomposition to
+Analysis for Missing Modalities (MQA-MSA) framework,    reduce computational complexity, achieving better perfor­
+which integrates confidence estimation, hierarchical recon­   mance with the same number of parameters. Tsai et al. [8]
+struction, and dynamic fusion into a unified end-to-end net­    introduced cross-modal  attention, enabling sequence-to-
+work. Specifically, the framework first assigns a confidence    sequence mapping without requiring strict temporal align­
+score between 0 and 1 to each segment of text, acoustic, and    ment. Hazarika et al. [9] proposed a dual-space constraint
+visual signals. Without requiring additional annotations, this    of  “shared-private”  representations,  jointly  leveraging
+score intuitively reflects the validity and reliability of each    distribution similarity, orthogonal loss, and reconstruction
+modality in the current sample. Based on the confidence    loss to prevent the model from overly relying on a domi­
+scores, modalities are automatically categorized into three    nant modality while neglecting others. In recent years, the
+levels: complete, partially missing, and entirely missing,    research focus has gradually shifted from “how to fuse” to
+triggering corresponding strategies for retention, enhance­    “what to fuse”. Fan et al. [10] used progressive reinforce­
+ment, or reconstruction of features, thereby avoiding the   ment learning to dynamically determine fusion ratios; Zhao
+noise amplification caused by one-size-fits-all completion     et al. [11] directly injected aligned non-linguistic vectors into
+methods. At the macro level, the confidence scores are used   BERT’s self-attention layers, achieving deep fusion domi­
+as weights to integrate the final representations of different    nated by language and assisted by non-linguistic modalities.
+modalities in proportion to their quality. At the micro level,   Wang et al. [12] reinforced the language modality within a
+
+1 3
+
+=== PDF PAGE 3 ===
+Hierarchical fusion based quality-aware multimodal sentiment analysis for missing modalities                              Page 3 of 18  633
+
+specific subspace, validating the effectiveness of “dominant    2.2  Multimodal learning with missing modalities
+modality  reinforcement”. Although  feature-level  fusion
+methods exhibit strong expressive capability in captur­    In real-world scenarios, issues such as camera occlusion,
+ing fine-grained cross-modal interactions, they are highly    acoustic capture failure, or text recognition errors often lead
+sensitive to missing or low-quality modalities and incur    to partially missing modalities [19]. Traditional methods
+significant computational overhead  in high-dimensional    either discard incomplete samples during early fusion or fill
+concatenation or tensor interaction scenarios. The vulner­    missing modalities with zero vectors or mean values during
+ability of unimodal methods under missing data has been     late fusion, which can significantly degrade performance.
+widely recognized in speech emotion recognition research.    Recent research has mainly explored two directions to
+Mustaqeem et al. [13] systematically reviewed deep learn­    address this problem: generative completion and parameter-
+ing approaches for unimodal speech emotion recognition,     efficient prompting.
+pointing out that single acoustic features lack cross-modal      Generative completion methods reconstruct the features
+complementary information and show obvious performance    of missing modalities from the available ones before feeding
+degradation under incomplete data conditions, which further   them into downstream tasks. For example, Zhao et al. [20]
+justifies the necessity of our multimodal collaborative learn­    proposed a cyclic translation network that employs a “text
+ing framework for handling missing modalities. In addition,       visual    acoustic    text” closed-loop reconstruction asMustaqeem et al. [14] analyzed advanced sequence learning                           inline-eq-IEq1a regularizationinline-eq-IEq2    signalinline-eq-IEq3to enhance performance. Pham et al.
+techniques for speech-based emotion modeling, noting that    [21] leveraged a Seq2Seq framework to learn cross-modal
+traditional unimodal sequence methods suffer from high    mappings, thereby mitigating the impact of missing modali­
+computational costs and poor generalization under data     ties. However, such approaches typically rely on a two-
+scarcity. These limitations inspired our hierarchical fusion    stage pipeline, which can accumulate errors and introduce
+strategy, which reduces overhead and enhances robustness    high inference latency.
+against missing modalities with the help of cross-modal      Prompt-based learning offers an alternative solution. Lee
+auxiliary information.                                              et al. [22] designed independent prompts for each combina­
+   Decision-level fusion, on the other hand, first completes    tion of missing modalities, but the number of parameters
+predictions for each modality independently and then com­   grows exponentially with the number of modalities. Guo et
+bines the outputs using weighted aggregation. Early works     al. [23] introduced a triple-prompt framework (generative
+used fixed weights [15], while recent studies have focused    prompts + missing-signal prompts + missing-type prompts),
+more on dynamic weight estimation. For example, Yao et    reducing trainable parameters to only 5% of the backbone
+al. [16] updated voting coefficients in real time based on    network while improving performance under six missing-
+the validation accuracy of each modality during training,    modality scenarios. Nevertheless, these prompts are  still
+and Sun et al. [17] used canonical correlation analysis to     static templates and fail to dynamically adapt to the quality
+align modality distributions at the decision level. Decision-    of individual input samples.
+level fusion inherently possesses strong robustness to miss­       In addition, test-time adaptation (TTA) techniques have
+ing modalities, as it can simply set the weight of a missing    been explored in the context of missing modalities. Guo et
+modality to zero and continue operating. However, due to     al. [24] employed a “modality random dropping    con­limited inter-modal interaction, its performance ceiling is     trastive adaptation     stable pseudo-labeling” strategyinline-eq-IEq4    togenerally lower than that of feature-level fusion. There­    enhance cross-domaininline-eq-IEq5 robustness. However, its core focus is
+fore, one of the core challenges this paper aims to resolve   on domain shift rather than modality missing, and its multi-
+is how to balance high expressive capability with robust­    round iterative optimization limits real-time applicability.
+ness to missing modalities. Mustaqeem et al. [18] proposed
+a lightweight temporal Transformer architecture for sequen­    2.3  Modality quality estimation and confidence
+tial emotion modeling. By utilizing multi-head self-cross    learning
+attention and temporal shift mechanisms to optimize tradi­
+tional attention structures, the model reduces computational    In addition to detecting missing modalities, finer-grained
+overhead remarkably without impairing the temporal mod­    modality quality estimation has received increasing atten­
+eling performance of emotional features. Their lightweight    tion in recent years. Its goal is to dynamically assess “how
+temporal attention design provides important enlightenment    useful each modality is for a given sample” so as to guide
+for the Transformer-based reconstruction module we con­    subsequent fusion strategies. For example, Zhao et al. [25]
+structed to repair missing modalities.                              utilizes Monte Carlo dropout to obtain uncertainty vectors
+                                                     and assigns higher attention weights to frames with lower
+                                                                 uncertainty. Ma et al. [26] employs Bayesian meta-learning
+
+                                                                1 3
+
+=== PDF PAGE 4 ===
+633   Page 4 of 18                                                                                                                                                                           J. Wang et al.
+
+to predict posterior distributions for missing modalities,    adjustment and rarely forms a closed loop with enhance­
+enabling more optimal decision-making under uncertainty.   ment  or  reconstruction mechanisms. To  address  these
+However, these methods primarily use quality or uncertainty     issues, this paper proposes MQA-MSA, which implements
+scores as fusion weights, without further “reconstructing”    an adaptive missing-modality handling framework through
+or “enhancing” the corresponding modalities. Zhang et al.    a confidence-driven three-level strategy. This approach pro­
+[27] is among the first to directly integrate quality scores    vides a new solution for enhancing the robustness of MSA
+into fusion weight calculations within an end-to-end frame­    in real-world scenarios.
+work, but its weight allocation still relies on manually tuned
+hyperparameters, which limits full automation of the opti­
+mization process. Recently, Wang et al. [28] proposed an    3  Method
+efficient uncertainty estimation fusion network for reliable
+multimodal sentiment analysis. This method adopts Dirich­    In  this section, we will introduce our proposed model
+let distribution, Dempster-Shafer evidence theory and sub­   MQA-MSA. The model comprises four components: uni­
+jective logic to quantify the uncertainty of each modality,   modal feature extraction(UFE), modality assessment and
+and calculates adaptive fusion weights according to the esti­    repair(MAR), hierarchical adaptive fusion(HAF), and senti­
+mated uncertainty. Similar to our confidence-based quality   ment prediction(SP), as illustrated in Fig. 1. Among them,
+evaluation and dynamic fusion mechanism, this work also    the UFE component  is used to obtain high-quality fea­
+focuses on distinguishing differences in modality quality.    ture representations from the three modalities. The MAR
+Nevertheless, it only completes decision-level fusion based   component optimizes modality feature representations by
+on uncertainty results, and does not combine uncertainty    assessing modality quality and adopting different strate­
+assessment with modality reconstruction and enhancement.    gies according to their quality. The HAF adaptively fuses
+This is also the key innovation of our proposed MQA-MSA    the modality features to balance accuracy and robustness.
+framework.                                                       Finally, the SP component predicts the sentiment polarity of
+  Although  existing MSA research has made  signifi­    the sample through a fully connected network.
+cant progress in fusion depth and robustness to missing
+modalities, several limitations remain. Feature-level and    3.1  Unimodal feature encoding
+decision-level methods have complementary strengths and
+weaknesses, yet balanced intermediate solutions are  still    In multimodal sentiment analysis tasks, unimodal feature
+scarce. Missing-modality completion often depends on high-    encoding serves as the foundation of the entire framework.
+complexity generative networks or extensive prompting,     Its purpose is to extract high-quality feature representations
+leading to substantial computational and storage overhead.   from three modalities: text, visual, and acoustic. These fea­
+Moreover, quality estimation is mostly limited to weight    tures serve as inputs for subsequent modality fusion and
+
+Fig. 1  The overall framework of the
+model
+
+
+
+
+
+1 3
+
+=== PDF PAGE 5 ===
+Hierarchical fusion based quality-aware multimodal sentiment analysis for missing modalities                              Page 5 of 18  633
+
+sentiment prediction, making their accuracy and robustness    denoted as        We then model these features usingcritical.                                                   a TCN to captureinli      e-eq-IEq11.temporal dependencies in the acoustic:                                               n
+3.1.1  Text modality encoding                                                                                             (2)                                                                                                        disp l ay-eq-Equ2
+The text modality is one of the most direct and informa­     3.1.4  Feature normalization
+tion-rich sources in sentiment analysis. To  fully lever­
+age the semantic information in text, we employ BERT   To ensure comparability among features from  different
+[29] as the text encoder. Specifically, given a segment of    modalities during subsequent fusion, we normalize the
+                                 , where n represents the total number    extracted sequential  features.  Specifically,  for the  text,inof ltokens,q-IEweq first6    feed the text into the BERT model to     visual, and acoustic features    (where            weobtainine-ethe token-level contextual sequence representation    apply L2 normalization to eachinline-eq-IEq12 time-stepinfeature:l      eq-          where d is the dimensionality of the hidden                                                           ine-     IEq13),inlilayer. e-eq-IEq7,                                                                                                                            (3)                                                                                                            ay-e  n                                                                                         disp l                                                                                   q-Equ33.1.2  Visual modality encoding
+                                                    where      denotes the L2 norm. The normalized featuresThe visual modality provides rich non-linguistic emotional    share thei sameline-eq-IEq14    scale, which facilitates subsequent modalitycues, such as facial expressions and head poses. To extract    fusion andn  sentiment prediction.
+this information, we employ the pre-trained visual model
+OpenFace [30] as the visual encoder. Before feature extrac­    3.2  Adaptive modality reconstruction and
+tion, in order to balance the preservation of key visual   enhancement
+dynamics and computational cost, we  first downsample
+the original videos. Specifically, all videos are uniformly    In multimodal sentiment analysis, the quality of different
+downsampled to a fixed frame rate of 5 frames per second    modalities often varies. Certain modalities may be partially
+(fps). On the one hand, this significantly reduces the num­    or completely missing due to data acquisition issues or
+ber of frames to be processed, lowering the burden of fea­    environmental interference. To fully leverage the informa­
+ture extraction and subsequent model training. On the other    tion from each modality, we propose an adaptive modality
+hand, a sampling rate of 5 fps is sufficient to capture macro-    reconstruction and enhancement method, which evaluates
+level changes in emotional expressions (e.g., transitions    modality quality and adopts corresponding strategies to
+in facial expressions and head movements) while filtering    optimize the modality feature representations based on their
+out redundant inter-frame information. After downsam­     quality.
+pling, we use OpenFace to process each video frame i and
+obtain a visual feature vector    In this way, each video     3.2.1  Modality quality assessment and gradingclip is converted into a shortenedinline-eq-IEq8. visual feature sequence
+                                , where s is the total number of frames     First, we compute a confidence score     for each modal­inliaftern sampling.IEq9  We then model these features using a Tem­     ity to assess its quality. The confidenceinline-eq-IEq15score is calculatedporal e-eq-Convolutional Network (TCN) to capture temporal    based on the completeness and reliability of the modal­
+dependencies in the video:                                          ity features. Specifically, for the text, visual, and acoustic
+                                                                modalities, we compute their confidence scores       and                                                          (1)         respectively. The confidence score is definedinline-eq-IEq16,as follows:inline-eq-IEq17,disp l ay-eq-Equ1                                                                                                                                                                                                                                                                                              inline-eq-IEq18,
+                                                            -eq                                            (4)3.1.3  Acoustic modality encoding                                                                                     disp l a y     -EquThe acoustic modality provides prosodic and tonal infor­                                 4                                                                                                              u5                                                  dis                                                      (5)mation for sentiment analysis. To extract this information,              -                                                                                           play-e q                                            𝑚𝑚we adopt a pre-trained acoustic model Wav2Vec 2.0 [31]                  Eq
+as the acoustic encoder. Specifically, given an acoustic seg­
+ment                                , where k is the total number of   where    is a tuning parameter that controls the sensitivitysegments,in l we firstq-IE qfeed1 0  the acoustic into the Wav2Vec 2.0    of the confidenceinline-eq-IEq19          score, We set      which is selected viamodel to obtainine-e  a feature representation for each segment,    grid search from           oninthel     ine-eq-IEq20,validation set of CMU-                                              MOSI.      wouldinmakee- eq the confidence function change                                                                                                        in l       ine-eq-IEq22    inl                 -IEq21
+
+                                                                1 3
+
+=== PDF PAGE 6 ===
+633   Page 6 of 18                                                                                                                                                                           J. Wang et al.
+
+too slowly and fail to distinguish feature quality differences    assumption, the expected feature variance decreases mono­
+effectively, while      makes confidence overly sensitive    tonically with the growth of missing proportion[34].to trivial feature noise.in l       ine-eq-IEq23 Therefore we adopt the above can­      Based on the computed confidence scores, we estab­
+didate set. Among all candidates,       achieves the best     lish a three-level processing strategy. Using the low-confi­validation performance on MOSI. inWel furtherine-eq-IEq24      validate this    dence threshold        and the high-confidence thresholdconfiguration on CMU-MOSEI and CH-SIMS validation         we categorizeinli n  e-eq-IEq31modality quality into three grades:sets and observe stable results, so        is fixed for all three      inl i  ne-eq-IEq32,datasets.         is the variance ofinthel       ine-eq-IEq25feature    and N is   ● Low                  the modality quality is very poor,the length of the feature     with     being inline-eq-IEq27,the i-th ele­        essentiallyquality(inliequivalentn  e-eq-IEq33): to being completely missing, andment of theinline-eq-IEq26feature and             inline-eq-IEq28,the mean   inline-eq-IEq29of the feature. This for­        thus requires regeneration.mulation ensures that wheninline-eq-IEq30   the modality variance is 0, the   ●  Medium                       the modality is partiallyconfidence score is exactly 0; as the variance increases, the       missing andquality(inlirequires enhancemente-eq - IEq34):   or supplementation.confidence score grows smoothly from 0 and asymptotically   ●  High       n    the modality is complete andapproaches 1.                                               does notquality(inlirequire anye-eq-IEq35):generation or enhancement.  We  further provide  theoretical  interpretation  for the             n
+rationality of variance-based confidence calculation from     3.2.2  Modality reconstruction and enhancement strategies
+information  theory,  signal  decomposition and  missing
+mechanism:(1) Information theory: For features follow­   We simulate missing modalities by random feature mask­
+ing Gaussian  distribution,  differential entropy increases    ing during training with three typical missing ratios of 20%,
+monotonically with feature variance, namely larger vari­   40% and 60%. Based on the grading of modality quality, we
+ance indicates richer valid information of modalities[32].    adopt different strategies to reconstruct or enhance modality
+(2) Signal decomposition: We split feature into valid emo­    features.
+tional signal, environmental noise and speaker-style inter­
+ference. Modality missing mainly causes sharp drop of valid     1. Reconstruction of Low-Quality Modalities
+signal’s variance, while steady environmental noise and
+individual speaking habit only bring stable and limited vari­    For low-quality modalities         we employ a Trans­ance fluctuation[33].(3) Missing data theory: Under MCAR    former-based architecture for(inli modalityn  e-eq-IEq36),   reconstruction, as
+                                                                      illustrated in Fig. 2. Specifically, we use the encoder part
+                                                             of the Transformer to generate features     for the missing                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ne-eq-IEq37                                                             modality. The core of the Transformer inli[35] is the Multi-
+                                                Head Self-Attention (MHSA) mechanism [36], which can
+                                                             capture relationships between different positions in the input
+                                                           sequence. We use the features of the other two higher-qual­
+                                                                        ity modalities as input and generate features for the missing
+                                                         modality through the Transformer encoder.
+                                                  Assume that the current modality m is of low quality, and
+                                                               the other two modalities are    and    whose confidence                                                             scores     and      are bothinline-eq-IEq38greater inline-eq-IEq39,than 0.3. We use                                                     and              inline-eq-IEq40as input inline-eq-IEq41features. The features of these two modali­inline-eq-IEq42                                                                         ties areinline-eq-IEq43 fused into a single input sequence:
+
+                                                                                   splay   eq-Equ                                         (6)                                                                                        di   -         6
+                                                    where           denotes concatenating the two sequential
+                                                                features along the temporal dimension.                                                   To captureinline-eq-IEq44feature relationships in different subspaces,
+                                                               the multi-head self-attention mechanism divides the input
+                                                                features into multiple heads, computes the attention weights
+                                                                  separately, and then concatenates the results. First, for the
+                                                                         i-th attention head                the input feature        is                                                              projected through weightin l    matrices-e q -    to generate the queryinline-eq-IEq46                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ne-eq-IEq47                                                                                      ine          IEq45,                             inli
+Fig. 2  Transformer Encoder Section
+
+1 3
+
+=== PDF PAGE 7 ===
+Hierarchical fusion based quality-aware multimodal sentiment analysis for missing modalities                              Page 7 of 18  633
+
+, key      , and value      , respectively. The specific formulas                                                         (15)                                                                                                                                                                                                                                        -E𝑄qu15are asinlifollows:ne-eq-IEq48                 inline-eq-IEq49                                                 dis p lay-eq
+                                                                                                                  (16)                                                                                                                                       u1𝐾6                                                          (7)     dis p lay-eq-Eqdispla y -eq-Equ7                                                                                                     (17)                                                                                                                                      u1𝑉7                                                          (8)      dis p lay-eq-Eqdispla y -eq-Equ8
+                                                                                                                  (18)                                                          (9)                                           𝑄𝑄                                                                                                                       display-eq-Equ18displa y -eq-Equ9
+where        ,        , and      are independent and learnable   where           and      are independent and learnableweight inlimatrices.ne-eq-IEq50   inline-eq-IEq51        inline-eq-IEq52                                 weightinmatrices.line-eq-IEq63, in   line-eq-IEq64,    in   line-eq-IEq65
+   Next, the scaled dot-product attention is independently       Calculate the contextual featurecomputed for each head to obtain the output of the i-th head                                                                                                                                                                                                                                       inline-eq-IEq66:
+                                                                                                                  (19)                                                                                                                                         disp l ay-eq-Equ19inline-eq-IEq53:
+                                                      Fuse                                                                    the                                                                      contextual                                                                                    feature                                                                                    with the original feature        -eq-Equ10                                     (10)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            inline-eq-IEq68                                                             obtain                                                                     the                                                               enhanced                                                                                     featureinline-eq-IEq67displa y                                                                                                                                                           inline-eq-IEq69:                           to
+where    is the dimensionality of the key vectors and is used                                                         (20)                                                                                                            displa y -eq- E qu20for scalinginline-eq-IEq54  to prevent excessively large dot-product values.
+   Finally, the outputs of all heads are concatenated and    3.3  Hierarchical adaptive fusion
+passed through an additional linear projection matrix     to                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           line-eq-IEq55obtain the final output of the multi-head attention:   in        After modality quality assessment and repair, we obtain the
+                                                             adjusted features for each modality. To achieve final inte­
+                                                      (11)    gration in a unified semantic space, this section proposesdisplay-eq-Equ11                       𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶       ℎ𝑒𝑒𝑒𝑒𝑒𝑒                                                         a fusion paradigm that combines “macro-weighting and
+The Transformer encoder layer consists of a multi-head    micro-interaction” in parallel. This paradigm uses modality
+self-attention mechanism and a feed-forward neural net­    quality scores as a unified lever to ensure high expressive­
+work (FFN) [37], with each sub-layer incorporating resid­    ness while suppressing noise diffusion caused by low-
+ual connections and layer normalization. FFN is a two-layer    quality modalities, achieving adaptive fusion that balances
+fully connected network. The final generated feature      is    accuracy and robustness.                                                                                                                                                                                                                                                                                                                                                                                                   ne-eq-IEq56obtained as follows:                                                      inli
+                                                                       3.3.1  Macro-fusion
+  play  eq-Equ12                                    (12)dis  -                                            The goal of macro-fusion(MaF) is to dynamically adjust
+          u13                                   (13)    the contribution of each modality at the global feature leveldisplay-eq-E q                                            based on modality quality. The core idea is that high-quality
+     Leq-Equ1                                     (14)    modalities should be assigned higher weights, while the  ladisp y                4                                           influence of low-quality modalities should be weakened.
+Here,           and   are learnable weights and biases.      To this end, we first multiply the quality score    of each                          inline-eq-IEq57,    inline-eq-IEq58,   inline-eq-IEq59,                                  inline-eq-IEq60                                   modality by a learnable scalar parameter     to inline-eq-IEq70obtain the2. Enhancement of Medium-Quality Modalities                  final weight     for that modality:                                                  inline-eq-IEq71                                                                                                                                                                                                                                                                                                                                                      inline-eq-IEq72
+For medium-quality                    we adopt                                                         (21)                                                                            disp l ay-e q -Equ21a cross-modal attentionmodalities(inlmechanism [38]ne-e forq -IEq61),enhancement.The core idea of the cross-modal attentioni    mechanism is to   Where,      is optimized together with other parts of theutilize information from other modalities to supplement the   model duringinline-eq-IEq73    training, allowing the model to learn how
+missing parts of the current modality. We select the modality    to best utilize the confidence score information. To retain
+with the highest confidence score as the reference modality,    the inherent physical meaning of confidence estimation
+denoted as     The calculation process of the cross-modal    and avoid the optimized    counteracting or reversing theattention mechanisminline-eq-IEq62.      is as follows:                             contribution trend of                           inline-eq-IEq74we impose a positivity constraint                                                   on    in the training  inline-eq-IEq75,phase. After every gradient update in                                                                                                                                                                                                                                                                                                                                                                                                    inline-eq-IEq76
+
+                                                                1 3
+
+=== PDF PAGE 8 ===
+633   Page 8 of 18                                                                                                                                                                           J. Wang et al.
+
+backpropagation, a  inline-eq-IEq77 truncation is operated on     to     3.3.2  Micro-fusionrestrict       throughout the whole training process. inline-eq-IEq78Sucha constraintinli neliminatese-eq-IEq79        the risk that negative   would invert   The purpose of micro-fusion(MiF)  is to further capturethe weighting logic, and guarantees the expectedinline-eq-IEq80  monotonic    fine-grained information between different modalities to
+relation: higher confidence    corresponds to larger modal    enhance feature representation. In this module, we ensureweight                                                                                                        inline-eq-IEq81                                   that the text modality plays a leading role [39], guiding the   Subsequently,inline-eq-IEq82.    we normalize the weights of all modali­   model to extract relevant information from other modalities,
+ties using softmax to ensure that the sum of all weights is 1,    as shown in Fig. 3. We adopt a cross-modal attention mech­
+making it a valid probability distribution:                    anism, using the text feature    as the query and the visual                                                     and acoustic features as the inlikeysne-eq-IEq88   and values. This design
+                                                     (22)    forces the model to use the text as the starting point at eachdisplay -eq-Eq u22                                                         time step to “query” the acoustic and visual information.
+Finally, we apply the normalized weight     to the globalfeature after quality repair to obtain the inlweightedine-eq-IEq83       feature     1. Text-Visual Interaction: The model learns to align each
+    for each modality, and then sum them to obtain the final       token in the text sequence with the most relevant frameinlimacro-fusionne-eq-IEq84           feature                                               in the visual sequence:                                                                                               inline-eq-IEq85:
+                                                     (23)displa y -eq-E q u23                                                                           dis p lay-eq -E qu𝑄
+                                                                                                                  (25)                                                     (24)      25             𝐾disp l       y-eq-Equ24                                                                                          𝑉
+Here,                           represents                                      the                                                 final feature of  a                                                                                                                                          𝑡𝑡                        𝐶𝐶modality            inline m  after86 modality                                retention,                                         reconstruction,                                                       orenhancement.- eq-IEqIn this way, the resulting     is a comprehen­        Here,           and      are three learnable weightsive feature representation dynamically  inline-eq-IEq87generated based on        matricesin specificallyline-eq-IEq89, in   line-eq-IEq90,  forintext-visualline-eq-IEq91       interaction.
+the real-time quality of modalities, effectively avoiding out­
+put instability caused by quality fluctuations.                    2. Text-Acoustic Interaction: The model learns to align
+                                                          each token with the most relevant segment in the audio
+                                                             sequence:
+                                                                          dis p lay-eq -E qu𝑄
+                                                                                                                  (26)                                                                               26            𝐾                                                                                   𝑉                                                                                                                               𝑡𝑡                        𝐶𝐶
+                                                              Here,           and      are three learnable weight                                                                matricesin specificallyline-eq-IEq92, in   line-eq-IEq93,  forintext-acousticline-eq-IEq94          interaction.
+
+                                                            After completing the micro-interactions, we combine the
+                                                                  resulting contextual features with the original text features
+                                                     and perform deep refinement through a FFN to obtain a
+                                                           fused sequence rich in cross-modal information:
+
+                                       y-e                                           (27)                                                                                         displ a         q-Equ27
+                                                                    Finally, we apply mean pooling along the time dimension to
+                                                                       this fused sequence to obtain the final micro-fusion feature
+                                                             vector                                                                                                                                                                                                                                                                                                          inline-eq-IEq95:
+                                                                                                                  (28)                                                                                         disp l ay-eq-Equ28
+
+Fig. 3  Text-dominant cross-modal attention
+
+1 3
+
+=== PDF PAGE 9 ===
+Hierarchical fusion based quality-aware multimodal sentiment analysis for missing modalities                              Page 9 of 18  633
+
+3.3.3  Final fusion and representation                       4  Experiments
+
+To integrate information from both the macro and micro    4.1  Experimental setup
+levels, we first concatenate the MaF feature     with theMiF feature     along the feature dimension,inline-eq-IEq96forming a     4.1.1  Datasetscombined featureinline-eq-IEq97  vector                                                                                                                      inline-eq-IEq98:                           To validate the effectiveness of our proposed method, we
+    ay-eq-                                        (29)    designed a series of experiments. The datasets used in thedisp l            Equ29                                          experiments include CMU-MOSI, CMU-MOSEI, and the
+Subsequently, to allow deep interaction between the two    Chinese dataset CH-SIMS [40]. All three datasets contain
+types of features and extract the most critical information    three modalities–text, acoustic, and visual–along with cor­
+for sentiment prediction, we feed    into a fully connected    responding sentiment labels. Table 1 shows the statistics oflayer with a ReLU activation function,inline-eq-IEq99    obtaining the final    the datasets.
+refined feature representation F:                      CMU-MOSI This dataset contains 2,199 video clips from
+                                                   93 YouTube videos. These video clips are manually anno­
+                                                     (30)    tated with sentiment scores in the range of [-3, 3], where -3di s play-eq -Equ30                                                                 indicates highly negative sentiment and 3 indicates highly
+Here,     and    are the learnable weights and bias of this    positive sentiment.fully connectedin   line-eq-IEq100                         inline-eq-IEq101layer.                             CMU-MOSEI This dataset  is an extended version of
+                                           CMU-MOSI, featuring more data and richer annotations. It
+3.4  Sentiment prediction                                 contains 22,856 manually annotated utterance-level video
+                                                                    clips from 1,000 different speakers and 250 different top­
+After completing feature fusion, we use the fused feature     ics. The samples are labeled with sentiment intensity in the
+F for sentiment prediction. The SP module is typically a    range [-3, 3] and six basic emotions.
+simple fully connected network. To obtain a continuous     CH-SIMS This dataset is a Chinese unimodal and multi­
+sentiment prediction value, the output layer is a linear layer   modal sentiment analysis dataset. It contains 2,281 refined
+without any activation function, with an output dimension    video clips from various movies, TV dramas, and variety
+of 1:                                                    shows. Each sample is assigned a sentiment score ranging
+                                                    from -1 (extremely negative) to 1 (extremely positive).
+                                                     (31)display-eq-Equ31                                                              4.1.2  Evaluation metrics
+Here,    and    are the learnable weights and bias. pre­dictioninline-eq-IEq102is the continuousinline-eq-IEq103        sentiment score predicted by the   To comprehensively measure the model’s classification and
+model.                                                       regression performance, this paper selects the following
+  To train the entire model, we use the Mean Absolute    metrics: binary classification accuracy (Acc-2), five-class
+Error (MAE), commonly used in regression tasks, as the     classification accuracy (Acc-5), seven-class classification
+loss function. It calculates the average of the absolute dif­    accuracy (Acc-7), F1-score, Mean Absolute Error (MAE),
+ferences between the model’s predicted values and the true    and Pearson Correlation Coefficient (Corr). Among them,
+sentiment scores     Its expression is:                        Acc-2, Acc-5, Acc-7, and the F1-score are used to evalu­                                                                                                              inline-eq-IEq104.                                             ate the model’s performance in positive–negative sentiment
+                                                     (32)     classification, while MAE and Corr reflect the model’s abil­     ldi s p  - e         -Equ32                                                    ity in regression prediction of sentiment intensity.     indi­        ay                                                                cates that a higher value corresponds to better performance.“inline-eq-IEq105”   q
+Where B is the batch size. By minimizing this loss, the        indicates that a lower value corresponds to better perfor­model is optimized to make its predicted sentiment scores                      “inline-eq-IEq106”mance. Bold is the best. All results of baseline models are
+as close as possible to the ground-truth values.               reproduced under our unified experimental environment.
+
+                                                                       4.1.3  Experimental environment and parameter settings
+Table 1  Statistics of the Three Datasets
+Dataset             Train        Valid        Test         Total       All experiments were completed on an NVIDIA RTX 3090
+CMU-MOSI       1,284       229       686        2,199                                      GPU using the PyTorch deep learning framework for model
+CMU-MOSEI      16,326       1,871       4,659      22,856                                                         implementation and training. During model training, theCH-SIMS          1,368       456       457        2,281
+
+                                                                1 3
+
+=== PDF PAGE 10 ===
+633   Page 10 of 18                                                                                                                                                                         J. Wang et al.
+
+Adam optimizer was selected, with an initial learning rate      SMIL. The SMIL [26] constructs a meta-learning frame­
+set to 1e-4, weight decay set to 1e-5, and the batch size   work for severely incomplete multimodal data. It utilizes
+configured according to the dataset scale as follows: set to   modal prior clustering and uncertainty regularization to
+32 on CMU-MOSI and CH-SIMS, and set to 16 on CMU-    recover missing features under scarce complete training
+MOSEI. To prevent overfitting and automatically determine    samples.
+the optimal number of training epochs, an Early Stopping      CENet. The CENet [42] proposes a cross-modal repre­
+strategy was adopted: the maximum number of epochs was    sentation enhancement mechanism that transforms emo­
+set to 50, and the F1-score on the validation set was con­    tional cues from non-linguistic modalities into text-oriented
+tinuously monitored during training. If the F1-score did not    enhancement vectors, enabling accurate discrimination of
+improve for 10 consecutive epochs, training was automati­    sentiment semantics in complex contexts.
+cally halted, and the best-performing model was saved as     ALMT. The ALMT  [43]  designs a language-guided
+the final result.                                            hypermodality learning module, which uses textual infor­
+  The optimal values for thresholds   and   were deter­    mation to automatically adjust emotional cues in non-lin­mined through a grid search on the CMU-MOSIinline-eq-IEq107                                       inline-eq-IEq108  validation    guistic modalities, generating a cleaner and more effective
+set. The search range for   was {0.1, 0.2, 0.3, 0.4}, and    comprehensive signal.for   was {0.6, 0.7, 0.8}.inline-eq-IEq109Experimental results indicated    CMHFM. The CMHFM [44] proposes a “Cross-Modalthat inline-eq-IEq110the model performance was optimal when        and    Hierarchical Fusion” framework that integrates unimodal,          therefore, this configuration was appliedinli n  e-eq-IEq111to all    bimodal,  and  trimodal  prediction  tasks  hierarchicallyinlexperimentsi  ne-eq-IEq112;     after extra validation on CMU-MOSEI and    through multi-task learning to assist and optimize the final
+CH-SIMS validation sets confirmed stable grading perfor­    multimodal sentiment analysis.
+mance across datasets.                               TMBL. The TMBL [45] proposes a modality-binding
+                                                              learning framework.  It employs a cooperative  training
+4.2  Baseline models                                mechanism between bimodal and trimodal tasks, extracting
+                                                              modality-specific and modality-invariant features within an
+To comprehensively evaluate the effectiveness of the pro­    optimized Transformer architecture, thereby suppressing
+posed method, we selected representative mainstream base­    noise while enhancing the discriminative power of multi­
+line models from recent years in the field of multimodal   modal sentiment representations.
+sentiment analysis for comparison. These baselines cover     EMOE. The EMOE [46] proposes a dynamic Mixture of
+various latest technical routes, including missing modality    Experts framework for modalities. It uses a sample-aware
+robustness, dynamic fusion, quality awareness, and prompt    routing network to dynamically assign weights to each
+learning.                                                 modality for a given input and incorporates the predictive
+  MCTN. The MCTN [21] proposes a cyclic translation   power of each modality into the fused features using uni­
+framework, which leverages Seq2Seq structure and cycle-   modal distillation.
+consistency loss to build bidirectional cross-modal map­     MMLN. The MMLN [47] proposes a hierarchical collab­
+ping. It learns modal transformation from full paired data    orative learning framework that explicitly models and fuses
+and extracts joint representation from single input for senti­    features from different depths (levels) of the neural network,
+ment analysis.                                              achieving a more comprehensive and robust perception of
+  MISA. The MISA [9] proposes a representation disentan­    multimodal sentiment.
+glement framework, which learns both modality-invariant
+and modality-specific representations for each modality,    4.3  Experimental results and analysis
+optimizing the input for multimodal fusion in a more fun­
+damental way.                                                       4.3.1  Overall performance on complete datasets
+  Self-MM. The Self-MM [41] proposes a self-supervised
+multi-task learning framework that dynamically generates    Data from Tables 2, 3, and 4 show that the MQA-MSA
+unimodal supervision signals, effectively guiding the model   model demonstrates competitive performance across  all
+to learn modality-specific representations without requiring    three datasets. This preliminarily validates the effectiveness
+additional annotations.                                       of the quality-aware missing-modality adaptation frame­
+  MMIN. The MMIN [20] builds a missing-modal imagi­   work proposed in this paper. Namely, dynamically assessing
+nation network based on cascaded residual autoencoder.    modality quality through confidence scores and adopting
+Combined with cyclic constraint, it reconstructs latent fea­    corresponding strategies for feature enhancement or recon­
+tures of missing modalities and adapts all random missing    struction helps improve the model’s sentiment analysis
+situations with one unified model.                              capability in complex scenarios.
+
+1 3
+
+=== PDF PAGE 11 ===
+Hierarchical fusion based quality-aware multimodal sentiment analysis for missing modalities                             Page 11 of 18  633
+
+Table 2  The performance of the model on the CMU-MOSI dataset
+             CMU-MOSI
+Model                                                                                                            SourceMCTN                            Acc-2(%)inline-eq-IEq11379.8                                    Acc-5(%)inline-eq-IEq11448.1                                    Acc-7(%)inline-eq-IEq11540.7                                              F1(%)inline-eq-IEq11679.9                              MAEinline-eq-IEq1170.814                                     Corrinline-eq-IEq1180.705       AAAI 2019
+MISA             81.8               47.0               41.3               81.8          0.776          0.778      ACM 2020
+Self-MM          82.9               52.8               46.4               82.8          0.717          0.793       AAAI 2021
+MMIN            82.2               51.3               43.6               82.1          0.766          0.745      ACL 2021
+SMIL             82.2               51.7               44.3               82.2          0.748          0.764       AAAI 2021
+CENet            83.0               50.4               44.7               83.0          0.745          0.792     TMM 2022
+ALMT            83.2               50.4               44.9               83.3          0.729          0.788      ACL 2023
+CMHFM          79.4               47.0               42.1               79.3          0.822          0.723       IPM 2024
+TMBL            81.7               48.3               36.3               82.4          0.867          0.762       KBS 2024
+EMOE            83.5               51.8               45.8               83.4          0.725          0.792       CVPR 2025
+MMLN           83.3               54.2               47.8               83.6          0.707          0.797      ESWA 2026
+Ours              84.2               54.3               47.6               84.1          0.701          0.802
+Bold values denote the best performance in each column
+
+Table 3  The performance of the model on the CMU-MOSEI dataset
+             CMU-MOSEI
+Model                                                                                                            SourceMCTN                            Acc-2(%)inline-eq-IEq11980.2                                    Acc-5(%)inline-eq-IEq12053.9                                    Acc-7(%)inline-eq-IEq12151.7                                              F1(%)inline-eq-IEq12280.3                              MAEinline-eq-IEq1230.548                                     Corrinline-eq-IEq1240.722       AAAI 2019
+MISA             80.6               53.6               52.0               81.1          0.557          0.751      ACM 2020
+Self-MM          82.4               55.4               53.6               82.8          0.533          0.766       AAAI 2021
+MMIN            81.9               54.6               53.2               82.0          0.547          0.766      ACL 2021
+SMIL             82.1               54.2               53.6               82.1          0.544          0.769       AAAI 2021
+CENet            81.6               55.5               53.8               82.2          0.539          0.770     TMM 2022
+ALMT            82.6               53.6               51.5               82.3          0.549          0.772      ACL 2023
+CMHFM          84.3               54.3               52.6               84.1          0.548          0.747       IPM 2024
+TMBL            84.2               54.8               52.4               84.8          0.545          0.766       KBS 2024
+EMOE            82.2               55.0               53.1               82.4          0.543          0.759       CVPR 2025
+MMLN           85.3               56.0               54.6               85.3          0.530          0.773      ESWA 2026
+Ours              85.6               55.9               54.8               85.5          0.528          0.776
+Bold values denote the best performance in each column
+
+Table 4  The performance of the model on the CH-SIMS dataset         outperforming all listed baseline models, including Self-
+         CH-SIMS                    MM (82.9%/82.8%), CENet (83.0%/83.0%), and EMOE
+Model                                           Source                                                        (83.5%/83.4%). This indicates that the model’s overall per­MCTN            Acc-2(%)inline-eq-IEq12576.7                               F1(%)inline-eq-IEq12676.5            MAEinline-eq-IEq1270.452               Corrinline-eq-IEq1280.560   AAAI 2019                                                      formance in sentiment polarity discrimination is more reli­
+MISA      76.5         76.6    0.447    0.563  ACM 2020                                                                   able. In the more fine-grained five-class classification task
+Self-MM   78.6         78.6    0.411    0.601   AAAI 2021                                                             (Acc-5), our model achieves a score of 54.3%, which isMMIN     77.7         77.8    0.439    0.591   ACL 2021
+                                                       comparable to the current best-performing MMLN modelSMIL      78.1         78.0    0.436    0.596   AAAI 2021
+                                                          (54.2%), demonstrating its ability not only to accuratelyCENet      77.9         77.5    0.470    0.539  TMM 2022
+ALMT     79.4         79.6    0.420    0.594   ACL 2023      judge the positive/negative direction of sentiment but also
+TMBL     79.1         78.7    0.429    0.592   KBS 2024       to effectively distinguish between different intensity levels
+EMOE     75.7         75.9    0.449    0.519   CVPR 2025      of emotional states. In the regression task measuring sen­
+MMLN     80.7         80.9    0.406    0.602   ESWA 2026     timent intensity prediction, our model achieves the lowest
+Ours       81.1         80.9    0.410    0.605              Mean Absolute Error (MAE, 0.701) and the highest correla­
+Bold values denote the best performance in each column               tion coefficient (Corr, 0.802). This result is particularly cru­
+                                                                           cial, as it directly proves the core value of the quality-aware
+  On the CMU-MOSI dataset, the proposed model dem­    mechanism: by dynamically assessing the reliability of each
+onstrates significant advantages across multiple key evalu­    modality’s data through confidence scores and performing
+ation metrics, validating the effectiveness of its design. In    targeted enhancement or reconstruction of low-quality or
+the binary sentiment classification task, our model achieves    missing modalities, this mechanism effectively suppresses
+an accuracy (Acc-2) of 84.2% and an F1-score of 84.1%,    noise, thereby making the model’s predicted sentiment
+
+                                                                1 3
+
+=== PDF PAGE 12 ===
+633   Page 12 of 18                                                                                                                                                                         J. Wang et al.
+
+intensity values closer to the true distribution and the output    model’s suppression of missing modalities and reinforce­
+results more stable and accurate. A horizontal comparison   ment of high-quality information.
+shows that the comprehensive performance of our model     On the Chinese dataset CH-SIMS, the model also dem­
+surpasses that of earlier architectures such as MISA, ALMT,    onstrates promising performance. This  dataset contains
+and CENet, and is generally superior or comparable to the     clips from movies and TV series, whose emotional expres­
+latest MMLN model across various metrics. This fully illus­    sion styles and noise patterns differ significantly from Eng­
+trates that addressing the fundamental issue of “modality     lish speech videos. Even so, the model achieves the best
+quality” with an adaptive, non-one-size-fits-all processing     result among all compared models in Acc-2 (81.1%) and
+strategy is more effective than merely designing complex    also leads in Corr (0.605), which measures prediction con­
+fusion networks for enhancing the model’s robustness and    sistency, directly validating the effectiveness of the model’s
+accuracy in real-world complex scenarios.                    core framework. Importantly, the model’s excellent perfor­
+  On the CMU-MOSEI dataset, the model performs par­   mance is achieved while maintaining an MAE (0.410) com­
+ticularly well in binary sentiment classification. It achieves    parable to the best model, indicating that its performance
+an accuracy (Acc-2) of 85.6% and an F1-score of 85.5%,    improvement does not come at the cost of prediction sta­
+which reflect its strong sentiment polarity discrimination     bility. Compared to both earlier and recent models, MQA-
+ability. This confirms the core design intention of the model:  MSA shows strong competitiveness on this Chinese dataset,
+by introducing a modality quality awareness mechanism    suggesting that the model is equally accurate in handling
+to dynamically evaluate and repair low-quality or missing    sentiment  intensity  variations within Chinese  contexts.
+modality information, it can make more robust judgments in    These results preliminarily show that our framework can
+real-world scenarios where modality information is incom­    achieve effective and stable performance on Chinese data­
+plete. Compared to earlier models based on simple feature     sets. The core confidence estimation mechanism does not
+concatenation or adversarial learning (such as MISA and    rely on a specific language but directly assesses data quality
+Self-MM), MQA-MSA shows a significant improvement of   from the features themselves, thus enabling our framework
+over 2 percentage points in both Acc-2 and F1, demonstrat­    to effectively handle modality quality fluctuations in this
+ing the importance of addressing modality quality issues. In    Chinese scenario.
+the more fine-grained sentiment intensity recognition tasks
+(Acc-5 and Acc-7), the model also exhibits strong competi­     4.3.2  Robustness under different missing rates
+tiveness. Particularly in the seven-class accuracy (Acc-7),
+our model achieves the best result of 54.8%. This indicates   To verify the effectiveness of the proposed confidence-
+that the quality awareness mechanism not only aids macro-    based three-stage missing modality processing strategy, we
+level sentiment polarity judgment but also helps capture    conduct robustness comparison experiments under incom­
+more subtle changes in sentiment intensity by enhancing    plete multimodal inputs. Incomplete data is simulated by
+reliable feature cues. Regarding the regression task met­    randomly discarding partial modal features, and three ran­
+rics, our model achieves the lowest Mean Absolute Error   dom missing ratios (20%, 40% and 60%) are configured.
+(MAE, 0.528) and the highest correlation coefficient (Corr,    Four representative multimodal baselines including MCTN,
+0.776). This directly verifies that the model’s predicted val­   MMIN, SMIL and EMOE are introduced for performance
+ues have higher consistency with the true sentiment labels.    comparison.
+The significant reduction in MAE indicates smaller predic­        First, experiments are conducted on the English CMU-
+tion deviations of the model, while the improvement in Corr   MOSEI dataset with Acc-2 and Acc-7 adopted as evaluation
+signifies that the model can better capture the continuous    metrics, and the corresponding results are summarized in
+changing trend of sentiment intensity, which stems from the    Table 5. As illustrated in Table 5, the performance of all base­
+                                                                    line models degrades gradually as the modal missing ratio
+                                                                 increases. Under all missing configurations, the proposed
+Table 5  Performance comparison under different modality missing  MQA-MSA achieves superior Acc-2 and Acc-7 scores with
+ratios on CMU-MOSEI (%)                                     milder performance fluctuation compared with alternative
+         CMU-MOSEI                                    approaches. Benefiting from the confidence-driven three-
+Model     20% Missing     40% Missing     60% Missing      level adaptive regulation strategy, the model autonomously
+MCTN       81.0/51.2          80.3/49.1          76.5/46.9         assesses the quality of individual modalities and adaptively
+MMIN       81.3/52.1          79.9/49.2          77.4/47.5        implements  feature  retention, enhancement  or  missing
+SMIL        82.1/51.7          80.6/50.5          77.9/48.2         reconstruction, thereby effectively alleviating performance
+EMOE       81.6/52.5          80.1/50.9          78.3/47.8        degradation caused by incomplete input information.
+Ours         84.9/53.8          83.2/52.0          81.6/50.7
+Bold values denote the best performance in each column
+
+1 3
+
+=== PDF PAGE 13 ===
+Hierarchical fusion based quality-aware multimodal sentiment analysis for missing modalities                             Page 13 of 18  633
+
+  To further verify the cross-dataset generalization capabil­     Table 6  Performance comparison under different modality missing
+                                                                                 ratios on CH-SIMS(%)ity of the missing-modality processing module, supplemen­                                                              CH-SIMS
+tary experiments are carried out on the Chinese CH-SIMS                                                         Model     20% Missing     40% Missing     60% Missing
+dataset under identical missing ratios and baseline settings,                                          MCTN       73.5               71.6               69.2
+where Acc-2 is employed for quantitative evaluation, as   MMIN       72.3               70.7               68.3
+listed in Table 6. Similar performance deterioration against   SMIL        72.4               71.8               69.5
+rising missing rates is observed for all baseline methods on   EMOE       73.9               72.1               70.0
+CH-SIMS. Even for Chinese corpus with distinct linguistic    Ours         80.2               79.4               77.6
+characteristics and data distributions, our proposed model    Bold values denote the best performance in each column
+retains stable performance advantages consistently.
+                                                                      Table 7  Comparison of Complexity and Inference Efficiency on
+4.3.3  Complexity and inference efficiency                CMU-MOSI Dataset
+                                                            CMU-MOSI
+                                                         Model                                       Runtime(ms) ↓In  this subsection, we conduct complexity comparison                                          EMOE                          Params(M)inline-eq-IEq1293.76                         FLOPs(G)inline-eq-IEq1307.42           12.6experiments between our proposed model and two state-
+                                       MMLN           4.18           8.05           14.1of-the-art baselines, EMOE and MMLN. All comparative
+                                                              Ours              2.29           6.18            9.7experiments are carried out under identical experimental                                                              Bold values denote the best performance in each column
+settings to guarantee fair evaluation. We evaluate the total
+number of trainable parameters, inference FLOPs and aver­                                                                      Table 8  Results of the ablation study
+age single-sample inference runtime on the CMU-MOSI                                                                          Methods
+dataset.                                                      MQA-MSA     Acc-2(%)inline-eq-IEq13284.2                                 F1(%)inline-eq-IEq13384.1         MAEinline-eq-IEq1340.701            Corrinline-eq-IEq1350.802
+  As illustrated in Table 7, our model achieves prominent                                                                      Contribution 1   w/o TP       81.9         81.6   0.731   0.779
+advantages across all three evaluation metrics. In terms of                                                                          w/o MR      82.8         82.7   0.720   0.784
+parameter size, the proposed model only has 2.29M param­                  w/o ME      83.7         83.2   0.713   0.795
+eters, considerably fewer than EMOE and MMLN. Benefit­     Contribution 2   w/o HF      82.1         82.6   0.719   0.788
+ing from the confidence-guided hierarchical fusion strategy,                  w/o MaF     82.6         82.2   0.711   0.790
+redundant feature computations are eliminated, reducing the                  w/o MiF     83.8         83.6   0.708   0.799
+model’s FLOPs to 6.18G. Meanwhile, the average single-     Note: “w/o” denote “without the module”
+sample inference latency is only 9.7 ms, outperforming the    Bold values denote the best performance in each column
+compared baseline methods in inference speed.
+                                                                or missing modality information to avoid information
+4.4  Ablation studies                                          gaps, while feature enhancement further improves per­
+                                                         formance on this basis.
+To verify the effectiveness of each module in our proposed     2. Effectiveness  of  the Confidence-Driven  Hierarchical
+MQA-MSA framework, we designed and conducted a series       Fusion Mechanism When we replaced the entire Hier­
+of ablation experiments on the CMU-MOSI dataset, as       archical Fusion (HF) mechanism with simple feature
+shown in Table 8.                                               concatenation, the model performance decreased sig­
+                                                                          nificantly. This demonstrates that our designed fusion
+1. Effectiveness of the Quality-Aware Tri-level Processing        architecture is far superior to traditional methods in cap­
+  Mechanism When the entire Tri-level Processing (TP)       turing complex multimodal interactions. To investigate
+  mechanism was removed, such that the original features       the mechanisms within the hierarchical structure, we
+   of all modalities were directly fed into the fusion module,       separately removed the Macro-level Fusion and Micro-
+   the model performance experienced the most significant        level Fusion components. After removing the macro-
+   decline. This strongly supports our core argument that        level  confidence  weighting,  performance  decreased
+   performing adaptive preprocessing on modalities of dif­       noticeably. In contrast, when only the micro-level self-
+   ferent qualities before fusion is key to improving model        attention refinement was removed, the performance drop
+   robustness. We further validated the contributions of its      was relatively smaller. This comparison clearly indicates
+   key internal operations separately. The performance drop        that the macro-level confidence weighting plays a more
+   caused by removing the Modal Reconstruction (MR)      fundamental and dominant role in achieving “high-con­
+  module was far greater than that caused by removing       fidence dominance, low-confidence assistance”, while
+   the Modal Enhancement (ME) module. This highlights       the micro-level self-attention provides an effective and
+   the critical importance of actively repairing low-quality       refined supplement on this basis.
+
+                                                                1 3
+
+=== PDF PAGE 14 ===
+633   Page 14 of 18                                                                                                                                                                         J. Wang et al.
+
+
+
+
+
+Fig. 4  Confusion matrices on the MOSI and MOSEI datasets
+
+4.5  Visualization analysis
+
+4.5.1  Overall performance
+
+We conducted seven-class sentiment intensity prediction
+experiments on the CMU-MOSI and CMU-MOSEI datasets
+and visualized the results using confusion matrices. From
+Fig. 4, it can be observed that the vast majority of predic­
+tions are concentrated on the main diagonal, indicating that
+our model achieves high classification accuracy on both
+English datasets. Most misclassifications by the model occur
+between adjacent sentiment intensity levels. For example,      Fig. 5  Confusion matrices on the CH-SIMS dataset
+in the CMU-MOSI dataset, when the true label is “Nega­
+tive”, 12% are misclassified as “Strong negative” and 26%    tending to express emotions in an exaggerated manner in
+as “Weak negative”, but almost none are misclassified into    these extreme situations.
+any positive category. Similarly, on CMU-MOSEI, 23% of     To further examine our model’s cross-lingual applica­
+samples with the true label “Positive” are misclassified as     bility, we applied it to the Chinese dataset CH-SIMS and
+“Weak positive”. This demonstrates the robustness of our    evaluated its performance on the binary classification (posi­
+model. In real-world scenarios, distinguishing subtle differ­    tive/negative) task, as shown in Fig. 5. The model achieved
+ences such as “very poor” versus “extremely poor” often    excellent performance on the CH-SIMS dataset, with a pre­
+relies on high-quality modality information (e.g., a subtle    diction accuracy of 88% for negative sentiment and 86%
+frown or a slight sigh). When such modality information is    for positive sentiment. This directly demonstrates the core
+missing, our quality-aware mechanism adaptively reduces    advantage of our quality-aware mechanism:  it does not
+its weight or performs reconstruction. While this might lead    rely on specific linguistic rules but calculates confidence
+to minor deviations in judging sentiment intensity, it suc­    scores by assessing the variance of the features themselves.
+cessfully preserves the core polarity of the sentiment. The   Whether the input is English or Chinese, when the quality
+model performs excellently on the “Neutral” category (75%    of a modality (e.g., acoustic) degrades due to various issues,
+on MOSI, 70% on MOSEI), indicating its ability to correctly    our model can consistently identify such degradation and
+identify samples without strong emotional cues and avoid    reduce the weight of that modality, relying instead on more
+over-interpretation. Furthermore, a certain degree of confu­     reliable modalities. Additionally, the model’s slightly higher
+sion exists between the “Strong positive” and “Negative”    recognition rate for negative sentiment compared to positive
+labels in both datasets, which might be due to individuals
+
+1 3
+
+=== PDF PAGE 15 ===
+Hierarchical fusion based quality-aware multimodal sentiment analysis for missing modalities                             Page 15 of 18  633
+
+Fig. 6  Three Real Cases from the
+CMU-MOSI Test Set
+
+
+
+
+
+sentiment might be because the number of negative samples    a typical multimodal sarcasm or contrast scenario. The text
+slightly exceeds that of positive samples in this dataset.      “And um while the trailer made the film look real nice and
+                                                                 cute.” is literally positive, and the model assigned it a very
+4.5.2  Case studies                                         high confidence score of 0.96. However, the confidence
+                                                            score for the acoustic modality was extremely low (0.28),
+To more intuitively demonstrate the internal workings of   below our set low-confidence threshold of 0.3, indicating
+the proposed framework, we selected three typical cases     that the acoustic signal might be full of noise or completely
+from the test set for visual analysis. As shown in Fig. 6, we    invalid. The visual modality’s confidence was medium
+present the multimodal input for each case, the confidence    (0.46). The model’s final prediction was −1.52, a clear nega­
+scores calculated by the model for the text, visual, and     tive sentiment, very close to the true sentiment label of −1.6.
+acoustic modalities, the model’s final sentiment prediction,    This reveals the model’s complex reasoning process: first, it
+and the true label. These cases clearly reveal how the model    identified and triggered the reconstruction mechanism for
+dynamically adjusts its reliance on multimodal information    the low-quality acoustic modality, avoiding noise interfer­
+through quality awareness to make more robust and accu­    ence; second, at the micro-fusion level, the high-confidence
+rate judgments.                                                    text features served as the “query”, actively interacting with
+  Case 1: Visual and Acoustic Modalities Dominate, Com­    the medium-quality visual features (which might contain
+pensating for Insufficient Text Information. In the first case,    sarcastic expressions or dismissive glances). The visual
+the input text is “But um I just in whole ** this movie”,    information corrected the positive judgment derived solely
+where “**” indicates missing or unclear text information.   from the text and successfully resolved the challenge of
+Our model accurately captured this and assigned a relatively    inconsistent multimodal information.
+low confidence score (0.37) to the text modality, which falls      Case 3: Multimodal Collaboration, Achieving “High-
+into the medium-quality range, indicating that the text infor­    Confidence  Dominance,  Low-Confidence  Assistance”.
+mation needs enhancement. Meanwhile, the model judged    This case presents a scenario where multimodal informa­
+the visual modality (confidence = 0.89) and the acoustic    tion collaborates effectively. The text “Its extremely **
+modality (confidence = 0.76) to be of high quality. There­    made.” has a medium-high confidence score (0.61) and
+fore, during the fusion stage, the model dynamically reduced    serves as the primary basis for decision-making; the visual
+its reliance on the text information and focused on the high-    modality’s confidence is medium (0.35), providing effec­
+quality visual (e.g., disappointed expression) and acoustic     tive supplementary information; while the acoustic modal­
+(e.g., low tone) cues. Ultimately, the model produced a pre­     ity’s confidence is very low (0.19), identified as unreliable
+diction of −2.03, which closely matches the true label of    information. According to our framework design, the model
+−2.2. This demonstrates that our framework can effectively    assigns the highest weight to the text during macro-fusion,
+identify and handle situations where the information qual­    while the weight of the acoustic is significantly reduced.
+ity of a single modality is poor, avoiding interference from    Ultimately, the model integrates the multimodal informa­
+missing information on the final result.                          tion and produces a strong positive prediction of 2.90, very
+  Case  2: Text Modality Dominates, Handling Cross-    close to the true label of 2.8. This case proves the effec­
+Modal Conflict and Low-Quality Audio. The second case is    tiveness  of our proposed  “high-confidence dominance,
+
+                                                                1 3
+
+=== PDF PAGE 16 ===
+633   Page 16 of 18                                                                                                                                                                         J. Wang et al.
+
+low-confidence assistance” fusion strategy: the model relies    feature reconstruction. During the fusion stage, we further
+on the most reliable modality for judgment, utilizes second­    propose a confidence-driven hierarchical fusion mecha­
+ary modalities for fine-tuning, and effectively suppresses the    nism, which uses confidence scores to weight modality
+negative impact of low-confidence modalities, achieving    contributions at the macro level and employs self-attention
+accurate sentiment intensity regression. This case strongly   mechanisms to capture deep interactions at the micro level,
+demonstrates our model’s adaptability and fault tolerance    thereby achieving progressive sentiment reasoning guided
+when facing severe modality corruption.                   by the principle of “high-confidence dominance, low-confi­
+  From the above three representative cases, we can see    dence assistance”. Experimental results on the public bench­
+that the model achieves promising results on common sce­   mark datasets CMU-MOSI, CMU-MOSEI, and the Chinese
+narios. To further present the overall performance com­    dataset CH-SIMS demonstrate robustness and superiority.
+prehensively, we conduct  statistical analysis on  all  test    Ablation studies further systematically validate the neces­
+samples. We divide the samples into high-confidence group     sity of each core module within the quality-aware process­
+          and  low-confidence  group           The    ing framework and the hierarchical fusion mechanism.(inliaveragen  e-eq-IEq136)MAE of the high-confidence group(inli isn  e-eq-IEq137).0.32, and      Although the proposed MQA-MSA framework has made
+the average MAE of the low-confidence group is 0.55. It    progress in adaptively handling modality quality and miss­
+can be concluded that the model performs much better on    ingness issues, the design of its core mechanism still has
+complete and high-quality multimodal data. Although the     limitations. For example, the model can identify that a seg­
+prediction error increases when facing missing or noisy   ment of acoustic is of poor quality and reduce its weight, but
+modalities, the proposed three-level processing strategy      it cannot infer whether this quality degradation stems from
+effectively restrains sharp performance degradation, which    the speaker’s internal emotional state (such as hesitation or
+fully verifies the robustness of our MQA-MSA. Meanwhile,    sarcasm) or merely from external environmental noise. This
+the above cases further demonstrate the rationality of using    distinction is crucial for achieving deeper emotional under­
+feature variance to construct the confidence score. The con­    standing, as it directly relates to whether the missingness
+fidence score calculated via feature variance can effectively    of modality information itself carries an emotional signal.
+reflect the completeness and quality of each modality. Low-   We believe the potential of this framework is far from fully
+quality or missing modalities always present small variance    exploited. A key future direction involves migrating and
+and low confidence scores, while complete and informative    applying its core mechanism to other information fusion
+modalities correspond to relatively large variance and high    domains, such as multi-sensor fusion in autonomous driving
+confidence scores. This further verifies that the designed    and multimodal report analysis in medical diagnosis.
+confidence score based on feature variance is effective for
+modality quality assessment.                                   Author contributions  Wang Jiali (W.J.) was responsible for the al­
+                                                                     gorithmic implementation, experimental design, data generation, and
+                                                                                          initial drafting of the manuscript. Zhang Huanxiang (Z.H.) formulated
+                                                                          the research concept, supervised the experimental framework and
+5  Conclusion                                                 manuscript composition, and oversaw the entire research process. Li
+                                                                         Jianjun (L.J.) contributed to experimental execution and participated
+                                                                             in the revision and refinement of the manuscript. Zhang Jing (Z.J.)In real-world scenarios, MSA tasks often face challenges of                                                                          validated the rationality of the proposed innovations and assisted in
+partial or complete modality missingness caused by sensor     linguistic polishing of the article. Xu Weili (X.W.) supported data col­
+failures, environmental noise, or user behavior. Traditional     lection and analysis, and contributed to the preparation of figures and
+methods typically employ uniform completion strategies,     tables. All authors have read and approved the final manuscript.
+which not only ignore the differences in modality quality
+                                                                   Funding  This work was supported by the Natural Science Foundationacross samples but may also amplify noise by introducing                                                                        of Inner Mongolia Autonomous Region (Grant No. 2025MS06014).
+inaccurate generated information. To address this challenge,
+this paper proposes a Hierarchical Fusion Based Quality-    Data availability  No datasets were generated or analysed during the
+Aware Multimodal Sentiment Analysis for Missing Modali­     current study.
+ties framework (MQA-MSA). First, we design a confidence
+assessment network to quantify the reliability of each input    Declarations
+modality in real time. Based on this confidence score, we
+construct an innovative  tri-level processing framework     Conflict of interest  The authors declared that they have no conflict of                                                                                  interest to this work.
+that performs differentiated operations on modalities of
+different  qualities: high-quality modalities are  retained,     Ethics approval and consent to participate  This research adhered to
+medium-quality modalities undergo feature enhancement,     the highest ethical standards and obtained informed consent from all
+and low-quality or completely missing modalities undergo     participants involved in the study.
+
+1 3
+
+=== PDF PAGE 17 ===
+Hierarchical fusion based quality-aware multimodal sentiment analysis for missing modalities                             Page 17 of 18  633
+
+References                                                        21. Pham, H., Liang, P.P., Manzini, T., Morency, L.-P., Póczos, B.:
+                                                               Found in Translation: Learning Robust Joint Representations by
+                                                                          Cyclic Translations between Modalities. AAAI, pp. 6892–6899.1.   Chen, Z., Lu, C., Wang, Y.: Self-attention mechanism prior to                                                                        (2019)     modality fusion for multimodal sentiment analysis. Multimed.                                                                        22.  Lee, Y-L., Tsai, Y-H., Chiu, W-C., Lee, C-Y.: Multimodal Prompt­     Syst. 31, 307 (2025)                                                                           ing with Missing Modalities for Visual Recognition. CVPR,2.  Wang, S., Shibghatullah, A.S., Iqbal, T.J., et al.: A review of mul­                                                                14943–14952 (2023)     timodal-based emotion recognition techniques for cyberbullying                                                                        23.  Guo, Z., Jin, T., Zhao, Z.: Multimodal Prompt Learning with     detection in online social media platforms. Neural Comput. &                                                                      Missing Modalities for Sentiment Analysis and Emotion Recog­    Appl. 36, 21923–21956 (2024)                                                                                       nition. ACL, pp. 1726–1736. (2024)3.   Chen, G., Chen, L., Jiao, S., Tan, L.: A low heterogeneity missing                                                                        24.  Guo, Z., Jin, T., Xu, W., Lin, W., Wu, Y.: Bridging the Gap     modality recovery learning for speech-visual emotion recogni­                                                                                  for Test-Time Multimodal Sentiment Analysis. AAAI-25, pp.      tion. Expert Syst. Appl. 266, 126070 (2025)                                                                   16987–16995. (2025)4.   Gulanbaier, T., Hao, W., Mairidan, W.: Multimodal sentiment                                                                        25.  Zhao, F., Li, C., Wu, Z., Ouyang, Y., Zhang, J., Dai, X.: M2DF:     analysis based on dual perspective modeling. Multimed. Syst. 32,                                                                           Multi-grained Multi-curriculum Denoising Framework for Mul­    154 (2026)                                                                         timodal Aspect-based Sentiment Analysis. EMNLP, 9057–90705.   Zhu, H., Shen, Z., Dai, C., Yu, Z.: Multimodal large language                                                                        (2023)    model enhancement network for multimodal sentiment analysis.                                                                        26. Ma, M., Ren, J., Zhao, L., Tulyakov, S., Wu, C., Peng, X.: SMIL:    Multimed. Syst. 31, 335 (2025)                                                                    Multimodal Learning with Severely Missing Modality. AAAI,6.   Zadeh, A., Chen, M., Poria, S., Cambria, E., Morency, L.-P.: Ten­                                                                             pp. 2302–2310. (2021)     sor Fusion Network for Multimodal Sentiment Analysis. EMNLP,                                                                        27.  Zhang, Q., Wu, H., Zhang, C., Hu, Q., Fu, H., Zhou, J., Peng,     pp. 1103–1114. (2017)                                                                             X.: Provable Dynamic Fusion for Low-Quality Multimodal Data.7.   Liu, Z., Shen, Y., Lakshminarasimhan, V.B., Liang, P.P., Zadeh,                                                          ICML, 41753–41769 (2023)     A., Morency, L.-P.: Efficient Low-rank Multimodal Fusion With                                                                        28. Wang, S., Ratnavelu, K., Bin Shibghatullah, A.S.: UEFN: Effi­     Modality-Specific Factors. ACL, pp. 2247–2256. (2018)                                                                                  cient uncertainty estimation fusion network for reliable multi­8.   Tsai, Y.-H., Bai, S., Liang, P.P., Kolter, J.Z., Morency, L.-P., Sal­                                                                modal sentiment analysis. Appl. Intell. 55, 171 (2025)     akhutdinov, R.: Multimodal Transformer for Unaligned Multi­                                                                        29.  Li, T., Liu, D.: MPID: A Modality-Preserving and Interaction-    modal Language Sequences. ACL, pp. 6558–6569. (2019)                                                                     Driven Fusion Network for Multimodal Sentiment Analysis.9.   Hazarika, D., Zimmermann, R., Poria,  S.: MISA: Modality-                                                        COLING, 4313–4322 (2025)     Invariant and -Specific Representations for Multimodal Senti­                                                                        30. Wu, S., He, D., Wang, X., Wang, L., Dang, J.: Enriching Multi­    ment Analysis. MM, pp. 1122–1131. (2020)                                                                modal Sentiment Analysis Through Textual Emotional Descrip­10.  Fan, Y., Xu, W., Wang, H., Wang, J., Guo, S.: PMR: Prototypi­                                                                                  tions of Visual-Audio Content. AAAI-25, 1601–1609 (2025)     cal Modal Rebalance for Multimodal Learning. CVPR, 20029–                                                                        31.  Li, F., Luo, J., Xia, W.: WavFusion: Towards Wav2vec 2.0 Multi­    20038 (2023)                                                                modal Speech Emotion Recognition, pp. 325–336. MMM (2025)11.  Zhao, X., Chen, Y., Li, W., Gao, L., Tang, B.: MAG+: An                                                                        32.  Bishop, C.M., Nasrabadi, N.M.: Pattern Recognition and Machine    Extended Multimodal Adaptation Gate for Multimodal Sentiment                                                                           Learning, vol. 4, Springer (2006)     Analysis. ICASSP, 4753–4757 (2022)                                                                        33.  Schuller, B., Batliner, A., Steidl, S., Seppi, D.: Recognising real­12. Wang, P., Zhou, Q., Wu, Y., Chen, T., Hu, J.: DLF: Disentangled-                                                                                                istic emotions and affect in speech: State of the art and lessons    Language-Focused Multimodal Sentiment Analysis. AAAI-25,                                                                                    learnt from the first challenge. Speech Commun. 53, 1062–1087     pp. 21180–21188. (2025)                                                                         (2011)13.  Mustaqeem, K., S.: Speech emotion recognition based on deep                                                                        34.  Little, R.J.A., Rubin, D.B.: Statistical Analysis with Missing     networks: A review. In: Annual Conference of KIPS, pp. 331–                                                                           Data. John Wiley & Sons (2019)     334. (2021)                                                                        35. Wang, H., Ren, C., Yu, Z.: Multimodal sentiment analysis based14.  Khan, M., Ishaq, M., Swain, M., Kwon, S.: Advanced sequence                                                                on multiple attention. Eng. Appl. Artif. Intell. 140, 109731 (2025)     learning approaches for emotion recognition using speech sig­                                                                        36. Wang, B., Wang, C., Li, J., Song, D., Liu, Y.: MMI-FM: Mul­     nals. In: Intelligent Multimedia Signal Processing for Smart Eco­                                                                         timodal Interaction and Fusion Mechanism for Video Anomaly     systems, pp. 307–325. Springer (2023)                                                                             Detection. Appl. Intell. 55(16), 1086 (2025)15.  Poria, S., Cambria, E., Hazarika, D., Majumder, N., Zadeh, A.,                                                                        37.  Zhu, A., Hu, M., Wang, X., Yang, J., Tang, Y., An, N.: Proxy-    Morency, L.-P.: Context-Dependent Sentiment Analysis in User-                                                                     Driven Robust Multimodal Sentiment Analysis with Incomplete    Generated Videos. ACL, pp. 873–883. (2017)                                                                           Data. ACL, pp. 22123–22138. (2025)16.  Yao, R., Xiong, S., Zhao, Y., Rong, Y.: Visual Grounding with                                                                        38.  Khan, R.F., Lee, M.S., Lee, B.-D.: Harnessing transformer-based    Multi-modal  Conditional  Adaptation. MM,  pp.  3877–3886.                                                                                  attention mechanisms for multi-scale feature fusion in medical     (2024)                                                                 image segmentation. Appl. Intell. 55(17), 1120 (2025)17.  Sun, Z., Sarma, P.K., Sethares, W.A., Liang, Y.: Learning Rela­                                                                        39.  Huang, X., Sun, H., Liu, X., Wu,  J., He, L.: Text-Dominant     tionships between Text, Audio, and Video via Deep Canonical                                                                   Speech-Enhanced for Multimodal Aspect-Based Sentiment Anal­     Correlation for Multimodal Language Analysis, pp. 8992–8999.                                                                                  ysis network. Inf. Fusion 126, 103543 (2026)   AAAI (2020)                                                                        40.  Yu, Y., Zhao, M., Qi, S., Sun, F., Wang, B., Guo, W., Wang, X.,18.  Khan, M., El Saddik, A., Deriche, M., Gueaieb, W.: STT-Net:                                                                     Yang, L., Niu, D.: ConKI: Contrastive Knowledge Injection for     Simplified temporal transformer for emotion recognition. IEEE                                                                    Multimodal Sentiment Analysis. ACL, 13610–13624 (2023)    Access 12, 86220–86231 (2024)                                                                        41.  Yu, W., Xu, H., Yuan, Z., Wu, J.: Learning Modality-Specific19.  Xi, Z., Yu, B., Zhao, S., Yang, S.: Bridging the gaps: A hierarchi­                                                                           Representations with Self-Supervised Multi-Task Learning for     cal distillation approach to multimodal sentiment analysis with                                                                    Multimodal Sentiment Analysis. AAAI, 10790–10797 (2021)     missing modalities. Inf. Fusion 127, 103838 (2026)                                                                        42. Wang, D., Liu, S., Wang, Q., Tian, Y., He, L., Gao, X.: Cross-20.  Zhao, J., Li, R., Jin, Q.: Missing Modality Imagination Network                                                             Modal Enhancement Network for Multimodal Sentiment Analy­     for Emotion Recognition with Uncertain Missing Modalities.                                                                                                  sis. IEEE Trans. Multim. 25, 4909–4921 (2023)    ACL/IJCNLP, 2608–2618 (2021)
+
+                                                                1 3
+
+=== PDF PAGE 18 ===
+633   Page 18 of 18                                                                                                                                                                         J. Wang et al.
+
+43.  Zhang, H., Wang, Y., Yin, G., Liu, K., Liu, Y., Yu, T.: Learning          decision learning network for multimodal sentiment analysis.
+    Language-guided Adaptive Hyper-modality Representation for         Expert Syst. Appl. 297, 129341 (2026)
+    Multimodal Sentiment Analysis. EMNLP, 756–767 (2023)
+44. Wang, L., Peng, J., Zheng, C., Zhao, T., Zhu, L.: A cross modal     Publisher's Note  Springer Nature remains neutral with regard to juris­
+     hierarchical fusion multimodal sentiment analysis method based     dictional claims in published maps and institutional affiliations.
+    on multi-task learning. Inf. Process. Manag. 61(2), 103675 (2024)
+45.  Huang, J., Zhou, J., Tang, Z., Lin, J., Chen, CY-C.: TMBL: Trans­                                                                      Springer Nature or its licensor (e.g. a society or other partner) holds
+     former-based multimodal binding learning model for multimodal                                                                        exclusive rights to this article under a publishing agreement with the
+     sentiment analysis. Knowl. Based Syst. 285, 111346 (2024)                                                                           author(s) or other rightsholder(s); author self-archiving of the accepted
+46.  Fang, Y., Huang, W., Wan, G., Su, K., Ye, M.: EMOE: Modality-                                                                    manuscript version of this article is solely governed by the terms of
+     Specific Enhanced Dynamic Emotion Experts. CVPR, 14314–                                                                 such publishing agreement and applicable law.
+    14324 (2025)
+47.  Li, X., Dong, Z., Cheng, X., Miao, D., Zhang, H., Wang, T.,
+    Zhang, X., Li, Z.: A multi-scale representation and multi-level
+
+
+
+
+
+1 3

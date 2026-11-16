@@ -1,0 +1,15 @@
+[
+  {
+    "route": "existing_environment",
+    "http_status": 206,
+    "bytes": 1048576,
+    "seconds": 7.575782056897879,
+    "MB_per_second": 0.13841158472150789,
+    "content_range": "bytes 0-1048575/4683341880"
+  },
+  {
+    "route": "direct",
+    "error_type": "ConnectTimeout",
+    "seconds": 5.0090512447059155
+  }
+]

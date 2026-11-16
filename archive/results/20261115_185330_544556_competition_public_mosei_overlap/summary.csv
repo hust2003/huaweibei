@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_185330_544556_competition_public_mosei_overlap,succeeded,,,none,source_dataset_overlap_audit,12.503308579325676,0,bab6f36010bdb0a196140864dd4acf1a9393cd8d855a79be458037a9f181e35f

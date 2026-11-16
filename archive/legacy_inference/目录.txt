@@ -1,0 +1,28 @@
+华为杯E题_完整版附件/
+├── 说明.md                          本包唯一说明
+├── 目录.txt                         本文件
+├── ensemble.json                    3-seed 集成权重与校准
+├── infer_attachment3.py             问题2：附件3推理
+├── infer_and_explain.py             问题3：附件4推理+可解释
+├── hf/bert-large-uncased/           BERT 结构与分词（无预训练 bin）
+│   ├── config.json
+│   ├── tokenizer_config.json
+│   ├── tokenizer.json
+│   └── vocab.txt
+├── src/
+│   ├── __init__.py
+│   ├── checkpoint.py                从 .pt 加载模型
+│   ├── model.py                     HighAccuracyMSA
+│   ├── data.py                      读单个附件 pkl
+│   ├── ensemble.py                  加权与校准
+│   ├── metrics.py
+│   ├── utils.py
+│   ├── explain.py                   Shapley / 时序遮挡
+│   └── video_utils.py               可选关键帧
+└── weights/
+    ├── seed_1111/
+    │   ├── best_classification.pt
+    │   ├── best_regression.pt
+    │   └── best_joint.pt
+    ├── seed_1112/                   同上三个 .pt
+    └── seed_1113/                   同上三个 .pt

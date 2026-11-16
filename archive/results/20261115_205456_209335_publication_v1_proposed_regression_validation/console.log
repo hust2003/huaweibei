@@ -1,0 +1,27 @@
+$ .venv/bin/python -u scripts/validate_publication_proposed.py --output /root/expp/result/20261115_205456_209335_publication_v1_proposed_regression_validation
+Some weights of the model checkpoint at /root/autodl-tmp/expp/data/pretrained/bert-base-uncased were not used when initializing BertModel: ['cls.predictions.bias', 'cls.predictions.decoder.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.bias', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+{
+  "passed": true,
+  "loss": 2.553497314453125,
+  "loss_components": {
+    "clean": 1.970190405845642,
+    "corrupt": 1.5325276851654053,
+    "consistency": 0.7239028215408325,
+    "imputation": 0.5014247298240662
+  },
+  "gradient_norms": {
+    "bert.embeddings.word_embeddings.weight": 3.6259870529174805,
+    "bert.encoder.layer.0.attention.self.query.weight": 0.7393186688423157,
+    "bert.encoder.layer.11.output.dense.weight": 2.3851611614227295,
+    "imp_t.net.3.weight": 0.5282739996910095,
+    "router.4.weight": 0.07412636280059814,
+    "reg.weight": 8.75558853149414
+  },
+  "variance_output_grad_norm": 0.0009185216040350497,
+  "optimizer_updates": 0,
+  "test_evaluated": false
+}

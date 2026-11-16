@@ -1,0 +1,905 @@
+{
+  "dataset": "mosei",
+  "split": "valid",
+  "n": 1871,
+  "mask_seed": 20261115,
+  "modalities": [
+    "text",
+    "audio",
+    "vision"
+  ],
+  "conditions": [
+    {
+      "condition_id": "clean",
+      "pattern": "NONE",
+      "rate": 0.0,
+      "mechanism": "none",
+      "distribution": "clean"
+    },
+    {
+      "condition_id": "single_block_T_10",
+      "pattern": "T",
+      "rate": 0.1,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_T_20",
+      "pattern": "T",
+      "rate": 0.2,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_T_30",
+      "pattern": "T",
+      "rate": 0.3,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_T_40",
+      "pattern": "T",
+      "rate": 0.4,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_T_50",
+      "pattern": "T",
+      "rate": 0.5,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_T_60",
+      "pattern": "T",
+      "rate": 0.6,
+      "mechanism": "single_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "single_block_A_10",
+      "pattern": "A",
+      "rate": 0.1,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_A_20",
+      "pattern": "A",
+      "rate": 0.2,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_A_30",
+      "pattern": "A",
+      "rate": 0.3,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_A_40",
+      "pattern": "A",
+      "rate": 0.4,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_A_50",
+      "pattern": "A",
+      "rate": 0.5,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_A_60",
+      "pattern": "A",
+      "rate": 0.6,
+      "mechanism": "single_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "single_block_V_10",
+      "pattern": "V",
+      "rate": 0.1,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_V_20",
+      "pattern": "V",
+      "rate": 0.2,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_V_30",
+      "pattern": "V",
+      "rate": 0.3,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_V_40",
+      "pattern": "V",
+      "rate": 0.4,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_V_50",
+      "pattern": "V",
+      "rate": 0.5,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_V_60",
+      "pattern": "V",
+      "rate": 0.6,
+      "mechanism": "single_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TA_10",
+      "pattern": "TA",
+      "rate": 0.1,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TA_20",
+      "pattern": "TA",
+      "rate": 0.2,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TA_30",
+      "pattern": "TA",
+      "rate": 0.3,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TA_40",
+      "pattern": "TA",
+      "rate": 0.4,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TA_50",
+      "pattern": "TA",
+      "rate": 0.5,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TA_60",
+      "pattern": "TA",
+      "rate": 0.6,
+      "mechanism": "single_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TV_10",
+      "pattern": "TV",
+      "rate": 0.1,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TV_20",
+      "pattern": "TV",
+      "rate": 0.2,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TV_30",
+      "pattern": "TV",
+      "rate": 0.3,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TV_40",
+      "pattern": "TV",
+      "rate": 0.4,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TV_50",
+      "pattern": "TV",
+      "rate": 0.5,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TV_60",
+      "pattern": "TV",
+      "rate": 0.6,
+      "mechanism": "single_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "single_block_AV_10",
+      "pattern": "AV",
+      "rate": 0.1,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_AV_20",
+      "pattern": "AV",
+      "rate": 0.2,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_AV_30",
+      "pattern": "AV",
+      "rate": 0.3,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_AV_40",
+      "pattern": "AV",
+      "rate": 0.4,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_AV_50",
+      "pattern": "AV",
+      "rate": 0.5,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_AV_60",
+      "pattern": "AV",
+      "rate": 0.6,
+      "mechanism": "single_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TAV_10",
+      "pattern": "TAV",
+      "rate": 0.1,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TAV_20",
+      "pattern": "TAV",
+      "rate": 0.2,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TAV_30",
+      "pattern": "TAV",
+      "rate": 0.3,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TAV_40",
+      "pattern": "TAV",
+      "rate": 0.4,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TAV_50",
+      "pattern": "TAV",
+      "rate": 0.5,
+      "mechanism": "single_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "single_block_TAV_60",
+      "pattern": "TAV",
+      "rate": 0.6,
+      "mechanism": "single_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_T_10",
+      "pattern": "T",
+      "rate": 0.1,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_T_20",
+      "pattern": "T",
+      "rate": 0.2,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_T_30",
+      "pattern": "T",
+      "rate": 0.3,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_T_40",
+      "pattern": "T",
+      "rate": 0.4,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_T_50",
+      "pattern": "T",
+      "rate": 0.5,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_T_60",
+      "pattern": "T",
+      "rate": 0.6,
+      "mechanism": "multi_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_A_10",
+      "pattern": "A",
+      "rate": 0.1,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_A_20",
+      "pattern": "A",
+      "rate": 0.2,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_A_30",
+      "pattern": "A",
+      "rate": 0.3,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_A_40",
+      "pattern": "A",
+      "rate": 0.4,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_A_50",
+      "pattern": "A",
+      "rate": 0.5,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_A_60",
+      "pattern": "A",
+      "rate": 0.6,
+      "mechanism": "multi_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_V_10",
+      "pattern": "V",
+      "rate": 0.1,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_V_20",
+      "pattern": "V",
+      "rate": 0.2,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_V_30",
+      "pattern": "V",
+      "rate": 0.3,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_V_40",
+      "pattern": "V",
+      "rate": 0.4,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_V_50",
+      "pattern": "V",
+      "rate": 0.5,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_V_60",
+      "pattern": "V",
+      "rate": 0.6,
+      "mechanism": "multi_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TA_10",
+      "pattern": "TA",
+      "rate": 0.1,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TA_20",
+      "pattern": "TA",
+      "rate": 0.2,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TA_30",
+      "pattern": "TA",
+      "rate": 0.3,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TA_40",
+      "pattern": "TA",
+      "rate": 0.4,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TA_50",
+      "pattern": "TA",
+      "rate": 0.5,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TA_60",
+      "pattern": "TA",
+      "rate": 0.6,
+      "mechanism": "multi_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TV_10",
+      "pattern": "TV",
+      "rate": 0.1,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TV_20",
+      "pattern": "TV",
+      "rate": 0.2,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TV_30",
+      "pattern": "TV",
+      "rate": 0.3,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TV_40",
+      "pattern": "TV",
+      "rate": 0.4,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TV_50",
+      "pattern": "TV",
+      "rate": 0.5,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TV_60",
+      "pattern": "TV",
+      "rate": 0.6,
+      "mechanism": "multi_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_AV_10",
+      "pattern": "AV",
+      "rate": 0.1,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_AV_20",
+      "pattern": "AV",
+      "rate": 0.2,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_AV_30",
+      "pattern": "AV",
+      "rate": 0.3,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_AV_40",
+      "pattern": "AV",
+      "rate": 0.4,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_AV_50",
+      "pattern": "AV",
+      "rate": 0.5,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_AV_60",
+      "pattern": "AV",
+      "rate": 0.6,
+      "mechanism": "multi_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TAV_10",
+      "pattern": "TAV",
+      "rate": 0.1,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TAV_20",
+      "pattern": "TAV",
+      "rate": 0.2,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TAV_30",
+      "pattern": "TAV",
+      "rate": 0.3,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TAV_40",
+      "pattern": "TAV",
+      "rate": 0.4,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TAV_50",
+      "pattern": "TAV",
+      "rate": 0.5,
+      "mechanism": "multi_block",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "multi_block_TAV_60",
+      "pattern": "TAV",
+      "rate": 0.6,
+      "mechanism": "multi_block",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_T_10",
+      "pattern": "T",
+      "rate": 0.1,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_T_20",
+      "pattern": "T",
+      "rate": 0.2,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_T_30",
+      "pattern": "T",
+      "rate": 0.3,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_T_40",
+      "pattern": "T",
+      "rate": 0.4,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_T_50",
+      "pattern": "T",
+      "rate": 0.5,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_T_60",
+      "pattern": "T",
+      "rate": 0.6,
+      "mechanism": "random_positions",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_A_10",
+      "pattern": "A",
+      "rate": 0.1,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_A_20",
+      "pattern": "A",
+      "rate": 0.2,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_A_30",
+      "pattern": "A",
+      "rate": 0.3,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_A_40",
+      "pattern": "A",
+      "rate": 0.4,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_A_50",
+      "pattern": "A",
+      "rate": 0.5,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_A_60",
+      "pattern": "A",
+      "rate": 0.6,
+      "mechanism": "random_positions",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_V_10",
+      "pattern": "V",
+      "rate": 0.1,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_V_20",
+      "pattern": "V",
+      "rate": 0.2,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_V_30",
+      "pattern": "V",
+      "rate": 0.3,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_V_40",
+      "pattern": "V",
+      "rate": 0.4,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_V_50",
+      "pattern": "V",
+      "rate": 0.5,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_V_60",
+      "pattern": "V",
+      "rate": 0.6,
+      "mechanism": "random_positions",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TA_10",
+      "pattern": "TA",
+      "rate": 0.1,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TA_20",
+      "pattern": "TA",
+      "rate": 0.2,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TA_30",
+      "pattern": "TA",
+      "rate": 0.3,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TA_40",
+      "pattern": "TA",
+      "rate": 0.4,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TA_50",
+      "pattern": "TA",
+      "rate": 0.5,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TA_60",
+      "pattern": "TA",
+      "rate": 0.6,
+      "mechanism": "random_positions",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TV_10",
+      "pattern": "TV",
+      "rate": 0.1,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TV_20",
+      "pattern": "TV",
+      "rate": 0.2,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TV_30",
+      "pattern": "TV",
+      "rate": 0.3,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TV_40",
+      "pattern": "TV",
+      "rate": 0.4,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TV_50",
+      "pattern": "TV",
+      "rate": 0.5,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TV_60",
+      "pattern": "TV",
+      "rate": 0.6,
+      "mechanism": "random_positions",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_AV_10",
+      "pattern": "AV",
+      "rate": 0.1,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_AV_20",
+      "pattern": "AV",
+      "rate": 0.2,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_AV_30",
+      "pattern": "AV",
+      "rate": 0.3,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_AV_40",
+      "pattern": "AV",
+      "rate": 0.4,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_AV_50",
+      "pattern": "AV",
+      "rate": 0.5,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_AV_60",
+      "pattern": "AV",
+      "rate": 0.6,
+      "mechanism": "random_positions",
+      "distribution": "stress_above_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TAV_10",
+      "pattern": "TAV",
+      "rate": 0.1,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TAV_20",
+      "pattern": "TAV",
+      "rate": 0.2,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TAV_30",
+      "pattern": "TAV",
+      "rate": 0.3,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TAV_40",
+      "pattern": "TAV",
+      "rate": 0.4,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TAV_50",
+      "pattern": "TAV",
+      "rate": 0.5,
+      "mechanism": "random_positions",
+      "distribution": "within_training_maximum"
+    },
+    {
+      "condition_id": "random_positions_TAV_60",
+      "pattern": "TAV",
+      "rate": 0.6,
+      "mechanism": "random_positions",
+      "distribution": "stress_above_training_maximum"
+    }
+  ],
+  "rounding": "floor(content_length * requested_rate)",
+  "synchronous_modalities": true,
+  "purpose": "Shared validation perturbations, not model performance results"
+}

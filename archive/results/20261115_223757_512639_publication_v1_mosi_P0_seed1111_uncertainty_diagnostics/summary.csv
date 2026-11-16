@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_223757_512639_publication_v1_mosi_P0_seed1111_uncertainty_diagnostics,failed,1111,20261115,valid,descriptive_uncertainty_and_routing_diagnostics,0.545601986348629,1,

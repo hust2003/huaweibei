@@ -1,0 +1,49 @@
+$ /root/expp/.venv/bin/python -u scripts/train_external_baseline.py --model EMT --seed 1111 --dataset mosei --protocol /root/expp/research/configs/publication_v1.json --output /root/expp/result/20261116_025157_051719_publication_v1_mosei_EMT_seed1111
+Some weights of the model checkpoint at /root/autodl-tmp/expp/data/pretrained/bert-base-uncased were not used when initializing BertModel: ['cls.predictions.bias', 'cls.predictions.decoder.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.bias', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{"epoch": 1, "train_loss": 5.084006933123969, "completed_updates": 508, "skipped_updates": 3, "epoch_seconds": 317.96088856086135, "accuracy": 0.6563335114911811, "macro_f1": 0.48903832823304655, "weighted_f1": 0.5691452608041039, "mae": 0.5761386782681557, "pearson": 0.7129453606794218, "acc2_including_zero": 0.8380545163014431, "weighted_f1_binary_including_zero": 0.8396207825567561, "acc2_excluding_zero": 0.8539638386648123, "weighted_f1_binary_excluding_zero": 0.8516389299134942, "acc7": 0.5034740780331374, "best_epoch": 1, "best_valid_mae": 0.5761386782681557}
+{"epoch": 2, "train_loss": 2.462416602226521, "completed_updates": 1019, "skipped_updates": 3, "epoch_seconds": 292.21767899766564, "accuracy": 0.6515232495991449, "macro_f1": 0.48255292561500057, "weighted_f1": 0.5664887938060027, "mae": 0.5193147390029572, "pearson": 0.7312466058658573, "acc2_including_zero": 0.7985034740780331, "weighted_f1_binary_including_zero": 0.8060822780043965, "acc2_excluding_zero": 0.8477051460361613, "weighted_f1_binary_excluding_zero": 0.847874711337599, "acc7": 0.5451630144307856, "best_epoch": 2, "best_valid_mae": 0.5193147390029572}
+{"epoch": 3, "train_loss": 0.717294301751897, "completed_updates": 1530, "skipped_updates": 3, "epoch_seconds": 299.4670579172671, "accuracy": 0.6515232495991449, "macro_f1": 0.4847289719329992, "weighted_f1": 0.5667299095027991, "mae": 0.5328205714737951, "pearson": 0.7375688737258748, "acc2_including_zero": 0.8038482095136291, "weighted_f1_binary_including_zero": 0.8117639266463956, "acc2_excluding_zero": 0.8477051460361613, "weighted_f1_binary_excluding_zero": 0.8487374012480005, "acc7": 0.5307322287546766, "best_epoch": 2, "best_valid_mae": 0.5193147390029572}
+{"epoch": 4, "train_loss": -0.07948423080266778, "completed_updates": 2040, "skipped_updates": 4, "epoch_seconds": 308.736639726907, "accuracy": 0.6611437733832175, "macro_f1": 0.492135152725891, "weighted_f1": 0.5743948764568998, "mae": 0.5219397349696246, "pearson": 0.7444434343800987, "acc2_including_zero": 0.8204168893639765, "weighted_f1_binary_including_zero": 0.8263465636131213, "acc2_excluding_zero": 0.8602225312934632, "weighted_f1_binary_excluding_zero": 0.8602540090521125, "acc7": 0.5371459112773918, "best_epoch": 2, "best_valid_mae": 0.5193147390029572}
+{"epoch": 5, "train_loss": -0.6820919011399653, "completed_updates": 2550, "skipped_updates": 5, "epoch_seconds": 294.89937787503004, "accuracy": 0.6606092998396579, "macro_f1": 0.4919756336305709, "weighted_f1": 0.573255543484887, "mae": 0.5144866709480433, "pearson": 0.7537921279308912, "acc2_including_zero": 0.831640833778728, "weighted_f1_binary_including_zero": 0.8352277727034423, "acc2_excluding_zero": 0.8595271210013908, "weighted_f1_binary_excluding_zero": 0.8583435503999299, "acc7": 0.5398182789951897, "best_epoch": 5, "best_valid_mae": 0.5144866709480433}
+{"epoch": 6, "train_loss": -1.0275321498564327, "completed_updates": 3060, "skipped_updates": 6, "epoch_seconds": 310.39527383074164, "accuracy": 0.6504543025120256, "macro_f1": 0.4831661826702847, "weighted_f1": 0.5657790916022619, "mae": 0.5314286896537836, "pearson": 0.7495735480208501, "acc2_including_zero": 0.8006413682522715, "weighted_f1_binary_including_zero": 0.8085693020680912, "acc2_excluding_zero": 0.8463143254520167, "weighted_f1_binary_excluding_zero": 0.8471222248477532, "acc7": 0.5339390700160342, "best_epoch": 5, "best_valid_mae": 0.5144866709480433}
+{"epoch": 7, "train_loss": -1.2346979434556788, "completed_updates": 3571, "skipped_updates": 6, "epoch_seconds": 319.5185927860439, "accuracy": 0.6568679850347408, "macro_f1": 0.48835638663135095, "weighted_f1": 0.5705536112851463, "mae": 0.5254452452830122, "pearson": 0.7483597211390878, "acc2_including_zero": 0.8166755745590594, "weighted_f1_binary_including_zero": 0.8224926796042008, "acc2_excluding_zero": 0.8546592489568846, "weighted_f1_binary_excluding_zero": 0.8544928326412927, "acc7": 0.5285943345804383, "best_epoch": 5, "best_valid_mae": 0.5144866709480433}
+{"epoch": 8, "train_loss": -1.3869573532337653, "completed_updates": 4082, "skipped_updates": 6, "epoch_seconds": 294.9395379126072, "accuracy": 0.6488508818813469, "macro_f1": 0.4827240143369176, "weighted_f1": 0.5646900340798722, "mae": 0.5284911326870904, "pearson": 0.7465339011526537, "acc2_including_zero": 0.7985034740780331, "weighted_f1_binary_including_zero": 0.8070843236320222, "acc2_excluding_zero": 0.8442280945757997, "weighted_f1_binary_excluding_zero": 0.8455903855069362, "acc7": 0.5264564404061999, "best_epoch": 5, "best_valid_mae": 0.5144866709480433}
+{"epoch": 9, "train_loss": -1.5112067087207104, "completed_updates": 4593, "skipped_updates": 6, "epoch_seconds": 295.4003347270191, "accuracy": 0.649919828968466, "macro_f1": 0.48147456279809225, "weighted_f1": 0.5652835088995369, "mae": 0.5592356357526359, "pearson": 0.7423453626446768, "acc2_including_zero": 0.7958311063602351, "weighted_f1_binary_including_zero": 0.8037967801433484, "acc2_excluding_zero": 0.8456189151599444, "weighted_f1_binary_excluding_zero": 0.8460233371264234, "acc7": 0.5312667022982362, "best_epoch": 5, "best_valid_mae": 0.5144866709480433}
+{"epoch": 10, "train_loss": -1.622846769036644, "completed_updates": 5104, "skipped_updates": 6, "epoch_seconds": 291.713564556092, "accuracy": 0.6563335114911811, "macro_f1": 0.4881427672566332, "weighted_f1": 0.571473480839406, "mae": 0.5465669451935494, "pearson": 0.7431702743890097, "acc2_including_zero": 0.8001068947087119, "weighted_f1_binary_including_zero": 0.8089537731412028, "acc2_excluding_zero": 0.8539638386648123, "weighted_f1_binary_excluding_zero": 0.8552909956291632, "acc7": 0.5237840726884019, "best_epoch": 5, "best_valid_mae": 0.5144866709480433}
+{"epoch": 11, "train_loss": -1.7136871489399148, "completed_updates": 5615, "skipped_updates": 6, "epoch_seconds": 286.8396264016628, "accuracy": 0.6488508818813469, "macro_f1": 0.4804423710740339, "weighted_f1": 0.5641046159365029, "mae": 0.5251279167675641, "pearson": 0.7465805614387198, "acc2_including_zero": 0.7969000534473544, "weighted_f1_binary_including_zero": 0.8044413537031437, "acc2_excluding_zero": 0.8442280945757997, "weighted_f1_binary_excluding_zero": 0.8443672355124032, "acc7": 0.5312667022982362, "best_epoch": 5, "best_valid_mae": 0.5144866709480433}
+{"epoch": 12, "train_loss": -1.7888142744855866, "completed_updates": 6126, "skipped_updates": 6, "epoch_seconds": 354.4098363481462, "accuracy": 0.6563335114911811, "macro_f1": 0.4891024385999261, "weighted_f1": 0.5699024912787473, "mae": 0.5158502611404814, "pearson": 0.7499819967860331, "acc2_including_zero": 0.8246926777124532, "weighted_f1_binary_including_zero": 0.829534546751933, "acc2_excluding_zero": 0.8539638386648123, "weighted_f1_binary_excluding_zero": 0.8536247528751209, "acc7": 0.5376803848209514, "best_epoch": 5, "best_valid_mae": 0.5144866709480433}
+{"epoch": 13, "train_loss": -1.8650495562700593, "completed_updates": 6637, "skipped_updates": 6, "epoch_seconds": 327.57387744262815, "accuracy": 0.6595403527525387, "macro_f1": 0.4932841324685297, "weighted_f1": 0.5723938696464482, "mae": 0.5497245663545034, "pearson": 0.7471062320865535, "acc2_including_zero": 0.8444681988241582, "weighted_f1_binary_including_zero": 0.8463104005654281, "acc2_excluding_zero": 0.8581363004172462, "weighted_f1_binary_excluding_zero": 0.8564668996143776, "acc7": 0.5114911811865313, "best_epoch": 5, "best_valid_mae": 0.5144866709480433}
+{
+  "status": "publication_development_validation_selected",
+  "protocol_id": "publication_v1",
+  "dataset": "standard_mosei",
+  "model_id": "EMT",
+  "ablation": "EMT",
+  "seed": 1111,
+  "mask_seed": 20261115,
+  "split": "valid",
+  "n": 1871,
+  "train_n": 16326,
+  "best_epoch": 5,
+  "epochs_completed": 13,
+  "metrics": {
+    "accuracy": 0.6606092998396579,
+    "macro_f1": 0.4919756336305709,
+    "weighted_f1": 0.573255543484887,
+    "mae": 0.5144866709480433,
+    "pearson": 0.7537921279308912,
+    "acc2_including_zero": 0.831640833778728,
+    "weighted_f1_binary_including_zero": 0.8352277727034423,
+    "acc2_excluding_zero": 0.8595271210013908,
+    "weighted_f1_binary_excluding_zero": 0.8583435503999299,
+    "acc7": 0.5398182789951897
+  },
+  "completed_updates": 6637,
+  "skipped_updates": 6,
+  "training_seconds": 3995.6803080253303,
+  "peak_gpu_memory_bytes": 2238918656,
+  "test_evaluated": false,
+  "note": "Common BERT-base regression protocol; not comparable to old large/joint-head cohort. Concurrent elapsed time is not an efficiency benchmark."
+}

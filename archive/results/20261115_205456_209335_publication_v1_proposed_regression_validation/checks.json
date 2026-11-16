@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "loss": 2.553497314453125,
+  "loss_components": {
+    "clean": 1.970190405845642,
+    "corrupt": 1.5325276851654053,
+    "consistency": 0.7239028215408325,
+    "imputation": 0.5014247298240662
+  },
+  "gradient_norms": {
+    "bert.embeddings.word_embeddings.weight": 3.6259870529174805,
+    "bert.encoder.layer.0.attention.self.query.weight": 0.7393186688423157,
+    "bert.encoder.layer.11.output.dense.weight": 2.3851611614227295,
+    "imp_t.net.3.weight": 0.5282739996910095,
+    "router.4.weight": 0.07412636280059814,
+    "reg.weight": 8.75558853149414
+  },
+  "variance_output_grad_norm": 0.0009185216040350497,
+  "optimizer_updates": 0,
+  "test_evaluated": false
+}

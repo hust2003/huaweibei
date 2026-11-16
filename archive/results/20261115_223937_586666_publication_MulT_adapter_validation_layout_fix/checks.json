@@ -1,0 +1,31 @@
+{
+  "parameters_total": 110567491,
+  "fusion_parameters": 1085251,
+  "native_stream_dimension": 30,
+  "native_prediction_equal": true,
+  "native_paired_loss_max_delta": 0.0,
+  "prediction_batching_max_delta": 1.068413257598877e-05,
+  "changed_peer_prediction_max_delta": 0.0,
+  "all_missing_finite": true,
+  "text_model.model.embeddings.word_embeddings.weight_scaled_grad_norm": 746.9666137695312,
+  "core.trans_l_with_a.layers.0.self_attn.in_proj_weight_scaled_grad_norm": 5.191397190093994,
+  "core.proj1.weight_scaled_grad_norm": 293.6689758300781,
+  "checkpoint_state_bitwise_equal": true,
+  "checkpoint_prediction_max_delta": 0.0,
+  "checkpoint_info": {
+    "format": "full_v1",
+    "bytes": 442528059,
+    "saved_tensors": 784,
+    "saved_numel": 110567509,
+    "omitted_frozen_tensors": 0,
+    "frozen_reference": null
+  },
+  "amp_scale": 128,
+  "optimizer_updates": 0,
+  "test_evaluated": false,
+  "passed": true,
+  "loss_components": {
+    "clean_native_l1": 1.5463943481445312,
+    "corrupt_native_l1": 1.37054443359375
+  }
+}

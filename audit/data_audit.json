@@ -1,0 +1,202 @@
+{
+  "path": "data/aligned_50_sample.pkl",
+  "splits": {
+    "train": {
+      "n": 573,
+      "shapes": {
+        "raw_text": [
+          573
+        ],
+        "audio": [
+          573,
+          50,
+          74
+        ],
+        "vision": [
+          573,
+          50,
+          35
+        ],
+        "text_bert": [
+          573,
+          3,
+          50
+        ],
+        "classification_labels": [
+          573
+        ],
+        "regression_labels": [
+          573
+        ],
+        "text": [
+          573,
+          50,
+          768
+        ]
+      },
+      "class_counts": [
+        235,
+        147,
+        191
+      ],
+      "label_mismatches": 0,
+      "duplicate_ids": 0,
+      "content_positions": 12306,
+      "special_positions_in_legacy_valid": 1146,
+      "mean_content_length": 21.476439790575917,
+      "unk_content_positions": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0
+      },
+      "zero_content_positions": {
+        "text": 0,
+        "audio": 0,
+        "vision": 713
+      },
+      "all_zero_samples": {
+        "text": 0,
+        "audio": 0,
+        "vision": 19
+      }
+    },
+    "valid": {
+      "n": 123,
+      "shapes": {
+        "raw_text": [
+          123
+        ],
+        "audio": [
+          123,
+          50,
+          74
+        ],
+        "vision": [
+          123,
+          50,
+          35
+        ],
+        "text_bert": [
+          123,
+          3,
+          50
+        ],
+        "classification_labels": [
+          123
+        ],
+        "regression_labels": [
+          123
+        ],
+        "text": [
+          123,
+          50,
+          768
+        ]
+      },
+      "class_counts": [
+        58,
+        29,
+        36
+      ],
+      "label_mismatches": 0,
+      "duplicate_ids": 0,
+      "content_positions": 2784,
+      "special_positions_in_legacy_valid": 246,
+      "mean_content_length": 22.634146341463413,
+      "unk_content_positions": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0
+      },
+      "zero_content_positions": {
+        "text": 0,
+        "audio": 0,
+        "vision": 112
+      },
+      "all_zero_samples": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0
+      }
+    },
+    "test": {
+      "n": 123,
+      "shapes": {
+        "raw_text": [
+          123
+        ],
+        "audio": [
+          123,
+          50,
+          74
+        ],
+        "vision": [
+          123,
+          50,
+          35
+        ],
+        "text_bert": [
+          123,
+          3,
+          50
+        ],
+        "classification_labels": [
+          123
+        ],
+        "regression_labels": [
+          123
+        ],
+        "text": [
+          123,
+          50,
+          768
+        ]
+      },
+      "class_counts": [
+        57,
+        25,
+        41
+      ],
+      "label_mismatches": 0,
+      "duplicate_ids": 0,
+      "content_positions": 2872,
+      "special_positions_in_legacy_valid": 246,
+      "mean_content_length": 23.349593495934958,
+      "unk_content_positions": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0
+      },
+      "zero_content_positions": {
+        "text": 0,
+        "audio": 0,
+        "vision": 290
+      },
+      "all_zero_samples": {
+        "text": 0,
+        "audio": 0,
+        "vision": 5
+      }
+    }
+  },
+  "overlap": {
+    "train_valid": {
+      "exact_ids": [],
+      "source_videos": [],
+      "normalized_text_count": 0
+    },
+    "train_test": {
+      "exact_ids": [],
+      "source_videos": [],
+      "normalized_text_count": 0
+    },
+    "valid_test": {
+      "exact_ids": [],
+      "source_videos": [],
+      "normalized_text_count": 0
+    }
+  }
+}

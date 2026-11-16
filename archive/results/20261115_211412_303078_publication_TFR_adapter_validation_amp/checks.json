@@ -1,0 +1,21 @@
+{
+  "prediction_only_matches_native": 0.0,
+  "prediction_independent_of_clean_audio_vision_targets": 0.0,
+  "prediction_batching_max_delta": 2.592802047729492e-06,
+  "core.text_model.model.embeddings.word_embeddings.weight_grad_norm": 7.977517604827881,
+  "core.generator_t.Model.linear.weight_grad_norm": 0.546084463596344,
+  "core.align_subnet.Model.trans_l_with_a.layers.0.self_attn.in_proj_weight_grad_norm": 0.11425475031137466,
+  "amp_loss": 8.887681007385254,
+  "amp_real_backward_scale": 128.0,
+  "checkpoint_replay_max_delta": 7.972121238708496e-07,
+  "checkpoint_state_bitwise_equal": true,
+  "checkpoint_prediction_absolute_tolerance": 1e-05,
+  "optimizer_updates": 0,
+  "test_evaluated": false,
+  "native_loss_components": {
+    "clean": 1.6141469478607178,
+    "corrupt": 1.6567809581756592,
+    "native_weighted_reconstruction": 7.157310962677002
+  },
+  "passed": true
+}

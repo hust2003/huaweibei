@@ -1,0 +1,206 @@
+[
+  {
+    "archive_member": "E题数据/附件2-数据集特征文件/aligned_50_样例约160MB.pkl",
+    "destination": "data/aligned_50_sample.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_01.pkl",
+    "destination": "data/attachment3_aligned/附件3_01.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_02.pkl",
+    "destination": "data/attachment3_aligned/附件3_02.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_03.pkl",
+    "destination": "data/attachment3_aligned/附件3_03.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_04.pkl",
+    "destination": "data/attachment3_aligned/附件3_04.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_05.pkl",
+    "destination": "data/attachment3_aligned/附件3_05.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_06.pkl",
+    "destination": "data/attachment3_aligned/附件3_06.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_07.pkl",
+    "destination": "data/attachment3_aligned/附件3_07.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_08.pkl",
+    "destination": "data/attachment3_aligned/附件3_08.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_09.pkl",
+    "destination": "data/attachment3_aligned/附件3_09.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_10.pkl",
+    "destination": "data/attachment3_aligned/附件3_10.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_11.pkl",
+    "destination": "data/attachment3_aligned/附件3_11.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_12.pkl",
+    "destination": "data/attachment3_aligned/附件3_12.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_13.pkl",
+    "destination": "data/attachment3_aligned/附件3_13.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_14.pkl",
+    "destination": "data/attachment3_aligned/附件3_14.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_15.pkl",
+    "destination": "data/attachment3_aligned/附件3_15.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_16.pkl",
+    "destination": "data/attachment3_aligned/附件3_16.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_17.pkl",
+    "destination": "data/attachment3_aligned/附件3_17.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_18.pkl",
+    "destination": "data/attachment3_aligned/附件3_18.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_19.pkl",
+    "destination": "data/attachment3_aligned/附件3_19.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_20.pkl",
+    "destination": "data/attachment3_aligned/附件3_20.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_21.pkl",
+    "destination": "data/attachment3_aligned/附件3_21.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_22.pkl",
+    "destination": "data/attachment3_aligned/附件3_22.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_23.pkl",
+    "destination": "data/attachment3_aligned/附件3_23.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_24.pkl",
+    "destination": "data/attachment3_aligned/附件3_24.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_25.pkl",
+    "destination": "data/attachment3_aligned/附件3_25.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_26.pkl",
+    "destination": "data/attachment3_aligned/附件3_26.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_27.pkl",
+    "destination": "data/attachment3_aligned/附件3_27.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_28.pkl",
+    "destination": "data/attachment3_aligned/附件3_28.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_29.pkl",
+    "destination": "data/attachment3_aligned/附件3_29.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件3-模态缺失特征样本/对齐版本/附件3_30.pkl",
+    "destination": "data/attachment3_aligned/附件3_30.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/01.pkl",
+    "destination": "data/attachment4_aligned/01.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/02.pkl",
+    "destination": "data/attachment4_aligned/02.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/03.pkl",
+    "destination": "data/attachment4_aligned/03.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/04.pkl",
+    "destination": "data/attachment4_aligned/04.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/05.pkl",
+    "destination": "data/attachment4_aligned/05.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/06.pkl",
+    "destination": "data/attachment4_aligned/06.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/07.pkl",
+    "destination": "data/attachment4_aligned/07.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/08.pkl",
+    "destination": "data/attachment4_aligned/08.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/09.pkl",
+    "destination": "data/attachment4_aligned/09.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/10.pkl",
+    "destination": "data/attachment4_aligned/10.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/11.pkl",
+    "destination": "data/attachment4_aligned/11.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/12.pkl",
+    "destination": "data/attachment4_aligned/12.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/13.pkl",
+    "destination": "data/attachment4_aligned/13.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/14.pkl",
+    "destination": "data/attachment4_aligned/14.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/15.pkl",
+    "destination": "data/attachment4_aligned/15.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/16.pkl",
+    "destination": "data/attachment4_aligned/16.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/17.pkl",
+    "destination": "data/attachment4_aligned/17.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/18.pkl",
+    "destination": "data/attachment4_aligned/18.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/19.pkl",
+    "destination": "data/attachment4_aligned/19.pkl"
+  },
+  {
+    "archive_member": "E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/20.pkl",
+    "destination": "data/attachment4_aligned/20.pkl"
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "identical_parameter_shapes_values_and_initial_rng_across_variants",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A2_A3_same_mean_and_predictions_at_shared_initialization",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "only_A0_passes_variance_to_router",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A2_logvariance_is_constant_and_has_no_autograd_path",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unit_variance_NLL_equals_half_MSE_control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A2_variance_output_gradients_match_objective",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A3_variance_output_gradients_match_objective",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "real_BERT_compact_roundtrip_and_A2_A3_gradients",
+      "passed": true,
+      "detail": {
+        "state_tensors_bitwise_identical": true,
+        "roundtrip_max_prediction_delta": 0.0,
+        "prediction_numeric_tolerance": 1e-05,
+        "predicted_classes_identical": true,
+        "checkpoint": {
+          "format": "frozen_bert_reference_v1",
+          "bytes": 653288006,
+          "saved_tensors": 395,
+          "saved_numel": 163286103,
+          "omitted_frozen_tensors": 197,
+          "frozen_reference": {
+            "path": "/root/autodl-tmp/expp/data/pretrained/bert-large-uncased/pytorch_model.bin",
+            "bytes": 1344997306,
+            "sha256": "be24b235c46198938ac269939f8341ae479f2150dc278a342a3ffddefad35434"
+          }
+        },
+        "real_bert_gradient_checks": {
+          "A2": {
+            "loss": 2.4016623497009277,
+            "frozen_no_grad": true,
+            "upper_layer_gradient_l1": [
+              14899.836932142618,
+              15677.301528176642,
+              13975.85640811075,
+              13522.59263040573,
+              14865.585388490199,
+              14969.823175062726,
+              14081.69137258761,
+              13506.094246211616,
+              12437.317263048437,
+              12186.188489372416,
+              11041.17551126876,
+              11250.10690515315
+            ],
+            "variance_gradient_l1": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "A3": {
+            "loss": 2.686901807785034,
+            "frozen_no_grad": true,
+            "upper_layer_gradient_l1": [
+              15491.989798617591,
+              16187.56203498664,
+              14959.010097469905,
+              14998.309721449528,
+              15059.027343839676,
+              15554.99809556901,
+              14424.05652115876,
+              13366.346828589802,
+              13508.408580937285,
+              13106.587691940835,
+              12332.93428939526,
+              12645.464196869621
+            ],
+            "variance_gradient_l1": [
+              0.669853925704956,
+              0.5420451164245605,
+              0.8275675773620605
+            ]
+          }
+        },
+        "scope": "Engineering checks on an existing public A0 model; zero optimizer updates, not formal ablation training."
+      }
+    }
+  ]
+}

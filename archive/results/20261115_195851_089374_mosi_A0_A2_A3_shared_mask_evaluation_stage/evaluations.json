@@ -1,0 +1,38 @@
+{
+  "A0_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_185111_669388_mosi_A0_seed1111_valid_diagnostics"
+  },
+  "A0_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_195854_592077_mosi_A0_seed1112_valid_diagnostics"
+  },
+  "A0_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_200107_215213_mosi_A0_seed1113_valid_diagnostics"
+  },
+  "A2_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_195653_964545_mosi_A2_seed1111_valid_diagnostics"
+  },
+  "A2_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_200318_426591_mosi_A2_seed1112_valid_diagnostics"
+  },
+  "A2_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_200953_923405_mosi_A2_seed1113_valid_diagnostics"
+  },
+  "A3_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_200531_111927_mosi_A3_seed1111_valid_diagnostics"
+  },
+  "A3_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_200800_728422_mosi_A3_seed1112_valid_diagnostics"
+  },
+  "A3_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_201355_934836_mosi_A3_seed1113_valid_diagnostics"
+  }
+}

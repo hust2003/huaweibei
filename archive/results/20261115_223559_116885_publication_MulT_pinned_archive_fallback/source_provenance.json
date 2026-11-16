@@ -1,0 +1,83 @@
+{
+  "name": "MulT",
+  "repo": "yaohungt/Multimodal-Transformer",
+  "url": "https://github.com/yaohungt/Multimodal-Transformer",
+  "commit": "a670936824ee722c8494fd98d204977a1d663c7a",
+  "license": "MIT",
+  "retrieval": "HTTPS codeload at full immutable commit; Git tree API rate-limited; no independent Git-blob comparison",
+  "archive_url": "https://codeload.github.com/yaohungt/Multimodal-Transformer/zip/a670936824ee722c8494fd98d204977a1d663c7a",
+  "archive_sha256": "da0a9128015a172704e99119a79b64669c8e6e8e63c7028b09253200aee63b56",
+  "archive_bytes": 364465,
+  "archive_average_MB_per_second": 0.07413959256699636,
+  "selected_text_bytes": 57450,
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1093,
+      "sha256": "1d00babf3f4dd878a9a694eed8949832e8db079e1147d9ac6af68f7de956fb23"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4087,
+      "sha256": "ecc6733fe7f9a23786456fcf267c213f9325182bbd0af700fcbd8436f73abed0"
+    },
+    {
+      "path": "main.py",
+      "bytes": 6132,
+      "sha256": "37a259340e0ea4bfe8d84d2cb9134edf2630d2a9cc31e6be5eb9c3dcbd3e2fc8"
+    },
+    {
+      "path": "modules/multihead_attention.py",
+      "bytes": 6208,
+      "sha256": "17f6d199f49a772fa613849c2cd48319a8e0fd50514a8a7860952153594a6b53"
+    },
+    {
+      "path": "modules/position_embedding.py",
+      "bytes": 3652,
+      "sha256": "d59e0c826a02502e1233da138ed51c2610f585896335482956655d48946a1fed"
+    },
+    {
+      "path": "modules/transformer.py",
+      "bytes": 8232,
+      "sha256": "e5cfc05d5fe8eed67d59a93296db9e179031cdda682bb0660c378a10e3ad61ca"
+    },
+    {
+      "path": "src/README.md",
+      "bytes": 432,
+      "sha256": "cfdd8f9e06d09a3c61d33dacfa2a914a114144762d5bdcaeceac6e4353e92f51"
+    },
+    {
+      "path": "src/ctc.py",
+      "bytes": 1560,
+      "sha256": "18e2eab2ab7e7c1f570dcaf4db29fd38245d854c89cdec77d2146d64cc37e3c2"
+    },
+    {
+      "path": "src/dataset.py",
+      "bytes": 2731,
+      "sha256": "e3d8376a0141a76b4549ad6efa6b6fcfbc19e1c015090f74c57dbb8e2f663f3c"
+    },
+    {
+      "path": "src/eval_metrics.py",
+      "bytes": 3489,
+      "sha256": "6a2e7b39b9ec22797af2e818ebcec5501ba6292eb7555493b7dd3c33b099bec9"
+    },
+    {
+      "path": "src/models.py",
+      "bytes": 6636,
+      "sha256": "34411b4568f82dbee43125f864c98c0acb921913274467a2c4ff965a2b675fae"
+    },
+    {
+      "path": "src/train.py",
+      "bytes": 12125,
+      "sha256": "02f31afac28db6938036447f14ef708781dbe21284bd5abac078f083e225bb5a"
+    },
+    {
+      "path": "src/utils.py",
+      "bytes": 1073,
+      "sha256": "c3bc60bce1275dacd206f63432a09f4ae073b59b8852c156c987ff3480fcf263"
+    }
+  ],
+  "status": "pinned_text_source_staged_not_executed",
+  "executed": false,
+  "path": "/root/autodl-tmp/expp/data/external/baselines/MulT"
+}

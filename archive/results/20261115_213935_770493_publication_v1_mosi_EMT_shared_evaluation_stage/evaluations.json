@@ -1,0 +1,14 @@
+{
+  "EMT_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_222432_614890_publication_v1_mosi_EMT_1111_fixed_valid"
+  },
+  "EMT_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_224426_225597_publication_v1_mosi_EMT_1112_fixed_valid"
+  },
+  "EMT_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_225914_655986_publication_v1_mosi_EMT_1113_fixed_valid"
+  }
+}

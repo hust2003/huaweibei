@@ -1,0 +1,12 @@
+{
+  "format": "frozen_bert_reference_v1",
+  "bytes": 653285647,
+  "saved_tensors": 395,
+  "saved_numel": 163286103,
+  "omitted_frozen_tensors": 197,
+  "frozen_reference": {
+    "path": "/root/autodl-tmp/expp/data/pretrained/bert-large-uncased/pytorch_model.bin",
+    "bytes": 1344997306,
+    "sha256": "be24b235c46198938ac269939f8341ae479f2150dc278a342a3ffddefad35434"
+  }
+}

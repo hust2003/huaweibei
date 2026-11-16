@@ -1,0 +1,24 @@
+[
+  {
+    "name": "EASE_2026",
+    "source": "https://aclanthology.org/2026.findings-acl.260.pdf",
+    "pypdf_version": "7.1.0",
+    "status": "primary_pdf_staged_text_extracted_not_yet_full_review",
+    "pages": 21,
+    "bytes": 13196032,
+    "sha256": "b622da93af31157e20b92b9fe0a710da686b9431a96d2c0e31eef706cc4f426e",
+    "path": "/root/autodl-tmp/expp/data/external/papers/EASE_2026/paper.pdf",
+    "text_characters": 96118
+  },
+  {
+    "name": "TAME_2026_preprint",
+    "source": "https://arxiv.org/pdf/2610.27571",
+    "pypdf_version": "7.1.0",
+    "status": "primary_pdf_staged_text_extracted_not_yet_full_review",
+    "pages": 10,
+    "bytes": 1176421,
+    "sha256": "06c121dfdf4f4e9f603b09c01320700bbc7486d8cd526c0c5c2a6736b2d45ac1",
+    "path": "/root/autodl-tmp/expp/data/external/papers/TAME_2026_preprint/paper.pdf",
+    "text_characters": 57685
+  }
+]

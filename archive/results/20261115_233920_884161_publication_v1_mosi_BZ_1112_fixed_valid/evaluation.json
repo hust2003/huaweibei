@@ -1,0 +1,30 @@
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "BZ",
+  "seed": 1112,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 14,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_233118_650333_publication_v1_mosi_BZ_seed1112/checkpoints/best.pt",
+    "bytes": 484752335,
+    "sha256": "331f147440641d7f2c3350d310be3a3f0c4940ccfe5525d75946e690713511e7"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 4.403293132851371e-06,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.3949542516065437,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}

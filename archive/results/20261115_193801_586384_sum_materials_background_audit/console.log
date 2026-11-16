@@ -1,0 +1,11 @@
+$ .venv/bin/python -u scripts/audit_sum_materials.py --output /root/expp/result/20261115_193801_586384_sum_materials_background_audit
+{
+  "status": "source_materials_audited",
+  "root": "/root/autodl-tmp/sum",
+  "files": 244,
+  "bytes": 838755933,
+  "unstable_files": [],
+  "note": "Incomplete supplied historical weights are preserved and not used for inference/training. Public research uses original AutoDL pretrained BERT."
+}
+Identical reference/source pairs: 17 / 17
+Incomplete supplied archives: 9

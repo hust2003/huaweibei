@@ -1,0 +1,32 @@
+[
+  {
+    "group": 0,
+    "parameters": 109360128,
+    "lr": 5e-05,
+    "weight_decay": 0.001
+  },
+  {
+    "group": 1,
+    "parameters": 122112,
+    "lr": 5e-05,
+    "weight_decay": 0.0
+  },
+  {
+    "group": 2,
+    "parameters": 5520,
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  {
+    "group": 3,
+    "parameters": 24096,
+    "lr": 0.0001,
+    "weight_decay": 0.001
+  },
+  {
+    "group": 4,
+    "parameters": 2293163,
+    "lr": 0.001,
+    "weight_decay": 0.001
+  }
+]

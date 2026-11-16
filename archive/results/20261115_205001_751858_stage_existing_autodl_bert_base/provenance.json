@@ -1,0 +1,27 @@
+{
+  "source": "/root/autodl-pub/BERT-Pretrain-Model/bert-base-uncased.zip",
+  "source_sha256": "3413b23c3c791fbc0e403b978314c225df8853c120351b5c5a7d46a228377576",
+  "network_used": false,
+  "purpose": "Original pretrained public model, no competition/task fine-tuning",
+  "files": [
+    {
+      "name": "bert_config.json",
+      "bytes": 313,
+      "sha256": "7b4e5f53efbd058c67cda0aacfafb340113ea1b5797d9ce6ee411704ba21fcbc"
+    },
+    {
+      "name": "vocab.txt",
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    {
+      "name": "pytorch_model.bin",
+      "bytes": 440473133,
+      "sha256": "097417381d6c7230bd9e3557456d726de6e83245ec8b24f529f60198a67b203a"
+    }
+  ],
+  "config_generation": "Original architecture configuration plus model_type=bert and architectures=BertModel",
+  "effective_config_sha256": "f58c35f5f6f8500ecd45b5470e68cf9903ffca4262abba54d45c27e310e274c8",
+  "path": "/root/autodl-tmp/expp/data/pretrained/bert-base-uncased",
+  "status": "existing_autodl_archive_staged"
+}

@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_222835_391029_publication_foundation_development_assets,succeeded,,,valid,scientific_asset_curation,3.7040626108646393,0,1ad47e62b201c249c3f8b4b79f5e6e0e97cba1f98977645e5a35223d9758a086

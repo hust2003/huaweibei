@@ -1,0 +1,16 @@
+{
+  "verified_at": "2026-11-15T18:19:17.937834+08:00",
+  "executable": "/root/expp/.venv/bin/python",
+  "active_imports": {
+    "numpy": "1.26.4"
+  },
+  "resolved_packages": {
+    "numpy": "1.26.4",
+    "transformers": "4.47.1",
+    "torch": "2.8.0+cu128",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1"
+  },
+  "explanation": "Earlier runner packages dictionary enumerated both system and venv distributions; later system entries could overwrite the active version. This supplement verifies actual import/metadata resolution after the unchanged dependency installation. Original run.json retained."
+}

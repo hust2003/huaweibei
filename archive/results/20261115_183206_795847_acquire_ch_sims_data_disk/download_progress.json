@@ -1,0 +1,14 @@
+{
+  "dataset": "CH-SIMS",
+  "status": "downloaded_sha256_verified",
+  "path": "/root/autodl-tmp/expp/data/public/ch_sims/unaligned_39.pkl",
+  "timestamp": "2026-11-15T18:41:17.195127+08:00",
+  "bytes_received": 1228189774,
+  "total_bytes": 1228189774,
+  "percent": 100.0,
+  "instant_MB_per_second": 1.397694499077813,
+  "average_MB_per_second": 2.264995462578675,
+  "elapsed_seconds": 542.2482271119952,
+  "eta_seconds": 0.0,
+  "connections": 8
+}

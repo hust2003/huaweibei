@@ -1,0 +1,372 @@
+{
+  "name": "MMIN",
+  "repo": "AIM3-RUC/MMIN",
+  "official_url": "https://github.com/AIM3-RUC/MMIN",
+  "executed": false,
+  "branch": "master",
+  "commit": "69a45fedff66fa0da74205ad425440c1ee8f6d1f",
+  "license": "MIT",
+  "repository_size_KiB": 112,
+  "status": "official_source_staged_not_executed",
+  "archive_sha256": "4bcdfecc17039f728c3e9f40edb6d0f5fd9214e2d26cfdf0047c1c9012fd3df3",
+  "archive_bytes": 60482,
+  "archive_average_MB_per_second": 0.027069155657881823,
+  "path": "/root/autodl-tmp/expp/data/external/baselines/MMIN",
+  "source_files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1065,
+      "sha256": "cb7a6bffde5c17b630e3ed8750dcfec4a05a235b0472d94af9f34575d01eef76"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2316,
+      "sha256": "b8ae1ff14d598f3ec431eff1f46ed714e23919c2dc95af498bb96107eef7db9b"
+    },
+    {
+      "path": "auto/close_screen.sh",
+      "bytes": 446,
+      "sha256": "66dbcd2ccfb1ba44bd68b8a016277d3af4bb5f58dd0ae576c475ac1103770db3"
+    },
+    {
+      "path": "auto/task_generate.py",
+      "bytes": 2549,
+      "sha256": "5f27ce33d60fa705bf1569c81f0713cdaf169a6b6435534d8917ad823c487ac2"
+    },
+    {
+      "path": "data/__init__.py",
+      "bytes": 5147,
+      "sha256": "4b6cfbfbf356853c9ad4f08a8789ade82dbb40cbda0e103c4efa07afdaeebec5"
+    },
+    {
+      "path": "data/base_dataset.py",
+      "bytes": 5389,
+      "sha256": "c936fbdc14976b08dc83cf15171557afe7df5b4c7d6b0f1b01bdc62cf99d1f97"
+    },
+    {
+      "path": "data/config/IEMOCAP_config.json",
+      "bytes": 255,
+      "sha256": "4930b089b49f73e6f67e97a9b3e027aa7f8228a105843b527a4f71a91b90fa7b"
+    },
+    {
+      "path": "data/config/MSP_config.json",
+      "bytes": 250,
+      "sha256": "f2a5ec8c134e371b7776eca39c6e7b563c564c8c8941952a96dd596859527f0c"
+    },
+    {
+      "path": "data/multimodal_dataset.py",
+      "bytes": 6648,
+      "sha256": "7accb8c2a29b1b9de29512df82eb99c245dcf7cad5f2a4c1e175ada228be06c8"
+    },
+    {
+      "path": "data/multimodal_miss_dataset.py",
+      "bytes": 8859,
+      "sha256": "f669865f26e57af7d30df14379748bcbd9aa5ab5f7813e44f25fbe3d0a133f5f"
+    },
+    {
+      "path": "models/__init__.py",
+      "bytes": 3072,
+      "sha256": "d68fc90a5c2aa3ed3bb1833f35d112a47c5afcdb63ca97259c51e5d5629b0684"
+    },
+    {
+      "path": "models/base_model.py",
+      "bytes": 10840,
+      "sha256": "641e9c8473b1a64ed834007e7f8d2c822ce388edc6d346e0056858ed3e63245b"
+    },
+    {
+      "path": "models/impl_fusion_model.py",
+      "bytes": 6971,
+      "sha256": "83e5865ab00c3aa3d375d0c4057f70073d3f93a4123332c727ae926f75dc5b2f"
+    },
+    {
+      "path": "models/mmin_AE_model.py",
+      "bytes": 10040,
+      "sha256": "35621cb5f0abd18c912faa959d9dc30905bdf14cc554637a4b4e6329f025f6ac"
+    },
+    {
+      "path": "models/mmin_model.py",
+      "bytes": 10159,
+      "sha256": "ec488018cc67aecfbc2c257b7a69d36ad6d967b674ad3f9275ee30715124bba1"
+    },
+    {
+      "path": "models/networks/__init__.py",
+      "bytes": 31,
+      "sha256": "f8c24bba3f62e52768eb6115eb50a1f49d319745aafedbabf18451b5b8a0e22e"
+    },
+    {
+      "path": "models/networks/autoencoder.py",
+      "bytes": 9026,
+      "sha256": "73feaa258f68a8831d03c0f1b7748f401feb6342a9b63a0e7e7cb06d2aceb54d"
+    },
+    {
+      "path": "models/networks/classifier.py",
+      "bytes": 6538,
+      "sha256": "d33695013e0a9eb636e7aa5c6b6625c57d39b62c0aae9fe36dd20e8f3e9d92e5"
+    },
+    {
+      "path": "models/networks/fc.py",
+      "bytes": 1133,
+      "sha256": "d6f4d24cce430fccc5c96ebf6c696099d7abde6466c9d56c36c21effad397d73"
+    },
+    {
+      "path": "models/networks/lstm.py",
+      "bytes": 2750,
+      "sha256": "caf8f11e2684eb0db37b9a669ee4976a9260048a4834c0e93d9960edb3aca375"
+    },
+    {
+      "path": "models/networks/textcnn.py",
+      "bytes": 1732,
+      "sha256": "9c5e1bf0af417b4741b8dd5c9ca90ce98a7a3b7d2d852970e56bf3f335fbef26"
+    },
+    {
+      "path": "models/networks/tools.py",
+      "bytes": 7635,
+      "sha256": "1ffbfd6f957e325542596cef90240c50a448529f5ace1f3915198687bfa8925e"
+    },
+    {
+      "path": "models/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "models/utils/config.py",
+      "bytes": 563,
+      "sha256": "4b0d96d31e557948079a7428af43ddce3003590135bb6f0fa32d651ee8f46de7"
+    },
+    {
+      "path": "models/utils/load_pretrained.py",
+      "bytes": 720,
+      "sha256": "909a6a5cc1518b10245001423ffb995b2ac6591dcd7aa0c4ba32d9ca6c7abb59"
+    },
+    {
+      "path": "models/utt_dataaug_model.py",
+      "bytes": 6741,
+      "sha256": "1833fab6f4ffb0cf04e2536157c25a53a05c560c1278f1488b137e309ba26cae"
+    },
+    {
+      "path": "models/utt_fusion_model.py",
+      "bytes": 5959,
+      "sha256": "3faf40e1ed7e69694b53b42f952d1b59ebc5643ba7aea8b1c2f8236f2406462f"
+    },
+    {
+      "path": "opts/get_opts.py",
+      "bytes": 8672,
+      "sha256": "6ac913bb30fab3a030d2c39b63c99cfa54a2f0455633b8904d50d80f2b5258c3"
+    },
+    {
+      "path": "preprocess/IEMOCAP/make_aligned.py",
+      "bytes": 10573,
+      "sha256": "a44890a28de56bde4e8a9d302b2c1650d0153ea0bf00ccbb33c989221e9a2d47"
+    },
+    {
+      "path": "preprocess/IEMOCAP/make_comparE.py",
+      "bytes": 4071,
+      "sha256": "2e8e22ab6fbcb8bb89d75f5d8ae3ff4d42fbb5887eff8d950ded57a5b15224e0"
+    },
+    {
+      "path": "preprocess/IEMOCAP/make_melspec.py",
+      "bytes": 1659,
+      "sha256": "b2978983b73f523922a24b16751dcf8274b9fc8e74befde289acac04da94b979"
+    },
+    {
+      "path": "preprocess/IEMOCAP/make_torch_denseface.py",
+      "bytes": 2544,
+      "sha256": "0e14d865811c31f44bcd43218a188522b52ccce47ad3b20e020d213a3ab3ea58"
+    },
+    {
+      "path": "preprocess/IEMOCAP/melspec_extractor.py",
+      "bytes": 4262,
+      "sha256": "dd7465e0e7ac6940521932c615e33ac76872b303ee745f1b936f69d6611bcd9f"
+    },
+    {
+      "path": "preprocess/IEMOCAP/migrate_VL_feat.py",
+      "bytes": 2800,
+      "sha256": "a8392fd06bce798379d4b9652867e0a3e5b35642603c48b5efc86b7305a5bd83"
+    },
+    {
+      "path": "preprocess/IEMOCAP/migrate_compaeE_tonpy.py",
+      "bytes": 2083,
+      "sha256": "2cae5b8b8998a7f26ff8a7b812e97904bbba0f1cd3f5a80d6d8923623e6bec48"
+    },
+    {
+      "path": "preprocess/IEMOCAP/statis_comparE.py",
+      "bytes": 802,
+      "sha256": "3476909123b39a5e924f6486c3e38acc29da92df20214095ca11d3dae166b94a"
+    },
+    {
+      "path": "preprocess/MSP/make_aligned.py",
+      "bytes": 11626,
+      "sha256": "aedc08fe4ca4d2daad9287397b606a35fa4542af851b49e1f87c27d273e6036c"
+    },
+    {
+      "path": "preprocess/MSP/make_aligned_info.py",
+      "bytes": 3306,
+      "sha256": "f8c0e91d1ac6be015c8e137ac97b7a1bfdc3fdac703cfbe1e0c0fd815b186f5b"
+    },
+    {
+      "path": "preprocess/MSP/make_comparE.py",
+      "bytes": 4284,
+      "sha256": "ad27efc19d6872d6ba0d5c32a12f4f1a70b631b423c48aa16838fc09d631ce0b"
+    },
+    {
+      "path": "preprocess/debug.py",
+      "bytes": 996,
+      "sha256": "3e6efdda3c186215562e3adee77f4aa0b56be910ae5f6b612365c9c51447d4a3"
+    },
+    {
+      "path": "preprocess/tools/bert_extractor.py",
+      "bytes": 2257,
+      "sha256": "915ce23c5a02a41231eff1fcdc8117b51db7cb264b574770c28660f0318952dd"
+    },
+    {
+      "path": "preprocess/tools/denseface/densenet.py",
+      "bytes": 8964,
+      "sha256": "1031e936bb44937be64ff62dbc43f153108804d0e559d4ad2b9119ef3be7b6f3"
+    },
+    {
+      "path": "preprocess/tools/denseface/densenet_train.py",
+      "bytes": 2191,
+      "sha256": "642665e1d41f2894944067ecc3634756cc6439e64f60b98668bccd968d42e0eb"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/data_providers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/data_providers/base_provider.py",
+      "bytes": 3462,
+      "sha256": "0d8f113c79c114cbec0c417514426d0af572d1285fad925abbb760ac10c76eac"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/data_providers/cifar.py",
+      "bytes": 12915,
+      "sha256": "247a6aa1941e9af625001c16f94f1ed0b318a4b3192f977dd04f100258f3a8fd"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/data_providers/downloader.py",
+      "bytes": 922,
+      "sha256": "3f6af9d396bc81b7654eb5757131b74676539d15f230625fb603e25370af19b9"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/data_providers/fer.py",
+      "bytes": 13508,
+      "sha256": "697629cbb643a702bb156de6756a21bc5a07a36f77b4990a0eb89200cd1a2901"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/data_providers/svhn.py",
+      "bytes": 6106,
+      "sha256": "b1a0a14ceb52cf49c5f343240221ab10f4c3883a49063e50cad491ce8dfbc30a"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/data_providers/utils.py",
+      "bytes": 1188,
+      "sha256": "9f48a6edd91dff509f5cf0dd8a04b7d43e4ca7b81693d0ef4c2614c416ea2578"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/denseface_feature.py",
+      "bytes": 4411,
+      "sha256": "aae329f80950fb9fb32a730f9cdfb4ecd2568839c927e9442b77eea5f89958cb"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/models/dense_net.py",
+      "bytes": 17219,
+      "sha256": "f96622b442db26a1528cb99358c68abe08aa509e575120fdb725b607912624c8"
+    },
+    {
+      "path": "preprocess/tools/denseface/vision_network/run_dense_net.py",
+      "bytes": 6905,
+      "sha256": "c866a09044aa300f0c04544e7338b702c6589003bb8210baf8e2a4a035e05bfe"
+    },
+    {
+      "path": "preprocess/tools/denseface_extractor.py",
+      "bytes": 3481,
+      "sha256": "38974f267311725908ade67be3aa5ea2f4908c4989523c2365565e04bd4ecd7c"
+    },
+    {
+      "path": "scripts/CAP_data_aug.sh",
+      "bytes": 954,
+      "sha256": "9709aa2b6d01a76605f435c7b8ab33bf6054d798aa56934b890c87d83cf8b720"
+    },
+    {
+      "path": "scripts/CAP_impl.sh",
+      "bytes": 1019,
+      "sha256": "1fed80fa0661893edc3838881abd05f6146ad2fac793ca0ef2eaaaeb7fc9f013"
+    },
+    {
+      "path": "scripts/CAP_mmin.sh",
+      "bytes": 1104,
+      "sha256": "d36331b4bb737c2eba87f9ee20b9cf9fb0484288f79e5f4f3083941f46bc177d"
+    },
+    {
+      "path": "scripts/CAP_mmin_AE.sh",
+      "bytes": 1095,
+      "sha256": "9712eb7fb834b255c8a962f281ff1376cc7e54e98ba0c5e8e653c9b9d4ce6f48"
+    },
+    {
+      "path": "scripts/CAP_utt_fusion.sh",
+      "bytes": 966,
+      "sha256": "eae57625f215bcd0bfec03350a90746d60ed81467ad2099d38a6a45bf91fa9ac"
+    },
+    {
+      "path": "scripts/MSP_data_aug.sh",
+      "bytes": 955,
+      "sha256": "1d30560d55c09bb4af307c8a2099ee45786c65eb689c4a1a314eb5328fed3234"
+    },
+    {
+      "path": "scripts/MSP_impl.sh",
+      "bytes": 961,
+      "sha256": "ac905f7fff776e39388bcaf22f755fd0d5e9636dbcb686235941ba5e0f8fad2b"
+    },
+    {
+      "path": "scripts/MSP_mmin.sh",
+      "bytes": 1105,
+      "sha256": "488677bcc1a6403b971b093375fe8160970100823943b6429f2aaab4df608b0f"
+    },
+    {
+      "path": "scripts/MSP_utt_fusion.sh",
+      "bytes": 964,
+      "sha256": "db55a3e6e2d89d349aff5cd333bb83177625746e72f731451246afe12ff738b2"
+    },
+    {
+      "path": "test.py",
+      "bytes": 3944,
+      "sha256": "0d512da29ea921d2a34f7d0b3143eb993e669d634e3e6d24764f466a7b72c306"
+    },
+    {
+      "path": "train_baseline.py",
+      "bytes": 7458,
+      "sha256": "1b1285bfc5018126ffe53b6a11bde2070dbd0dda4f3768a6ae6285da7f9d46af"
+    },
+    {
+      "path": "train_miss.py",
+      "bytes": 9318,
+      "sha256": "95803616181076dfba365e2608534929123f6aee39832eeec20b6894c7f47b18"
+    },
+    {
+      "path": "utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "utils/image_pool.py",
+      "bytes": 2226,
+      "sha256": "d69519a5b5ee2afbfa130361639adba79a6dad9766a5dcbd445eeab419b1a434"
+    },
+    {
+      "path": "utils/logger.py",
+      "bytes": 2388,
+      "sha256": "26b5b239a3235f6d56cb81b3c2e07a4ea927731056a18b441cc69078a59703bc"
+    }
+  ]
+}

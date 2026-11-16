@@ -1,0 +1,14 @@
+[
+  {
+    "group": 0,
+    "parameters": 936345,
+    "lr": 0.002,
+    "weight_decay": 0.0001
+  },
+  {
+    "group": 1,
+    "parameters": 109482240,
+    "lr": 1e-05,
+    "weight_decay": 0.0001
+  }
+]

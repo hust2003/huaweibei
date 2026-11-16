@@ -1,0 +1,214 @@
+{
+  "name": "QA_MoE_candidate",
+  "repo": "U235-Aurora/QA-MoE",
+  "url": "https://github.com/U235-Aurora/QA-MoE",
+  "author_source_confirmed": false,
+  "executed": false,
+  "commit": "36abacb80a28725ae3e4b17c4f9bcefce5ea6dd4",
+  "branch": "master",
+  "license": "not_provided",
+  "status": "candidate_source_staged_identity_and_paper_fidelity_unverified",
+  "path": "/root/autodl-tmp/expp/data/external/baselines/QA_MoE_candidate",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4969,
+      "sha256": "4363b8bf6d9d9387b2a8872b05947807a9cb3130a3883e43b5f61847fd7f3e52",
+      "git_blob_sha1": "17029b38bf3f0b3c1a3294354fda77297fec7c17"
+    },
+    {
+      "path": "args.py",
+      "bytes": 2733,
+      "sha256": "2845278b6a4e78f524fd754edae711f55f84759936a754780fd3fc6dec44de2a",
+      "git_blob_sha1": "df35a9235f434e6f35f1093c2a0ee3bd9f530ac1"
+    },
+    {
+      "path": "configs/mintrec.yaml",
+      "bytes": 2132,
+      "sha256": "a9ada68596a25e3310725f2d138e0efb589721a4685e3c363587caa55fbd9e57",
+      "git_blob_sha1": "274aa7fa519e1585200bac310ff095811120dc7c"
+    },
+    {
+      "path": "configs/mosei.yaml",
+      "bytes": 1757,
+      "sha256": "c89c2ea06044a94a01bafb32c146f9bcbfad638e8dde21623380f3fc3fbc2ce5",
+      "git_blob_sha1": "d3a7f1daef0ab45548512ccbece50eb6411a65fa"
+    },
+    {
+      "path": "configs/mosi.yaml",
+      "bytes": 1811,
+      "sha256": "94cadd0497452916167ed5dc48624d861567d48929723c1d02f8603cc2b79c0f",
+      "git_blob_sha1": "73a41a74ae25c4c18093e7749bef8db40a7b975d"
+    },
+    {
+      "path": "inference.py",
+      "bytes": 2848,
+      "sha256": "a849857e32b4aad56d8a72a73d900e0362e34deaf1bec9dc46ef70522d0e227c",
+      "git_blob_sha1": "b2c07c017cc773a138a043fa4918201a11ace9cc"
+    },
+    {
+      "path": "loss.py",
+      "bytes": 4073,
+      "sha256": "b77424ea5538154105db18f46faf84f64d5f313c178859e62193b9dc8632cfcc",
+      "git_blob_sha1": "1bf6a2a4e996b0b03d9d5ee189d66abaee5f2605"
+    },
+    {
+      "path": "losses/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "losses/classification_loss.py",
+      "bytes": 1747,
+      "sha256": "267562bcb72336dfb1b70ce0d9303633de35c5c3d1de85ce1067b82660236fdd",
+      "git_blob_sha1": "f3de5ac844f67f31277d05c805d4da210a852c88"
+    },
+    {
+      "path": "losses/contrastive_loss.py",
+      "bytes": 1612,
+      "sha256": "a82cdbbef307ab9e13fafd2b537edd403b88f3c7511207bb331e6964404dea53",
+      "git_blob_sha1": "f50be80b547a4ea1b16615e534298ac96ac7c3c8"
+    },
+    {
+      "path": "losses/multitask_loss.py",
+      "bytes": 2982,
+      "sha256": "c0ee61a58e20ec27eb9c657fbe237d221abed3ddf800ac2543e0a276a0fa21c7",
+      "git_blob_sha1": "0eef7944e10e456f67471b4faee1531afb803f51"
+    },
+    {
+      "path": "losses/regression_loss.py",
+      "bytes": 3519,
+      "sha256": "6de75de348c70f2f109ca3a3ef828479871df9bc2f41530a9d7726b41ef20f35",
+      "git_blob_sha1": "fd0fda6c0caf9e2efadf9f9d83844ab74009a53a"
+    },
+    {
+      "path": "main.py",
+      "bytes": 6763,
+      "sha256": "0c30d26c8ad50e940bd69ab7b8311275fff063f1f97c87bc41b8a6b42d6b4940",
+      "git_blob_sha1": "453d4920802b36b003379f5ad87f40e768cc181c"
+    },
+    {
+      "path": "model/encoders/MultiModalEncoder.py",
+      "bytes": 6464,
+      "sha256": "b7041da813f576a6cfdff4f66d3d79c5745dbe5c3736505844128f056b3f864c",
+      "git_blob_sha1": "26e65509d6dc475812a5b94d8bbff5f107a8d4e9"
+    },
+    {
+      "path": "model/heads/ClassificationHead.py",
+      "bytes": 344,
+      "sha256": "de2cf7c79a0bb4bd9fe7b2dc0cf6894211e022b0fc646c316d35132d7ab5ed99",
+      "git_blob_sha1": "86892ce06a4888af214216f1342a843c55bc8f03"
+    },
+    {
+      "path": "model/heads/RegressionHead.py",
+      "bytes": 349,
+      "sha256": "b3dd28dc758ffbae5a1c0e31c8778eccdd398f61db918b97eedeefec1ed7770e",
+      "git_blob_sha1": "cd31189097574fdb29cd11fcaa66c03ca7e99013"
+    },
+    {
+      "path": "model/model.py",
+      "bytes": 5447,
+      "sha256": "b4c3ff070cf2f98ab6ff6014566e09c60af443137a2200222702bb6ae1eb27d0",
+      "git_blob_sha1": "284fcbbf78ae7abf7fe88e997123c9250aa20812"
+    },
+    {
+      "path": "model/modules/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "model/modules/multihead_attention.py",
+      "bytes": 6048,
+      "sha256": "7fbae1acf40c55e59e3d7471563947766ba0fba36469582fdb2dbe097e509d0d",
+      "git_blob_sha1": "d7c176ff221bb91b97e1c08396a9b03f10d72a36"
+    },
+    {
+      "path": "model/modules/position_embedding.py",
+      "bytes": 3627,
+      "sha256": "2e74349fd196807e97f2a9ac26d98c42d64d5215db00d52c87c7ace6a284624e",
+      "git_blob_sha1": "7fe5b4315be0a3bd26798214e8a4aa4c26c1183d"
+    },
+    {
+      "path": "model/modules/transformer.py",
+      "bytes": 8217,
+      "sha256": "7e4c3a7d9b0718552bafccc6b9aba7ba6e9a0fb870b6ed2ad320735cd7250347",
+      "git_blob_sha1": "636403b81983be0823daff777b2554d7d0cd2f22"
+    },
+    {
+      "path": "model/modules/transformer_block.py",
+      "bytes": 1530,
+      "sha256": "d058954ddd7064c7643255a24d571731601268819c06db0f8f2dfeba27945d89",
+      "git_blob_sha1": "0f1a5751d190e93b6ccee6f85c8bb4519297aa45"
+    },
+    {
+      "path": "model/moe/ExpertBank.py",
+      "bytes": 1237,
+      "sha256": "46c49d093a8753ea706440aff1c9fdb985795231111ea8928e79e94bc6fad993",
+      "git_blob_sha1": "6b80700402a3e0c581c4f80df4c949f4cbf259e7"
+    },
+    {
+      "path": "model/moe/GatingRouter.py",
+      "bytes": 2310,
+      "sha256": "5375387a09862fce9be20601a9f91764a2cdd2973fde0d1d2d99d04b5d74bec2",
+      "git_blob_sha1": "130c8e251778b5fe6996b247fdb5c20469f3532f"
+    },
+    {
+      "path": "model/moe/MoEAggregator.py",
+      "bytes": 1813,
+      "sha256": "1eb5e62bcf95cbfc68edfb2f4f4ebeb2fc4e805227c1eabc2d6728155d6fbc70",
+      "git_blob_sha1": "59e708257ab58d6844c32da5071b09be47d05994"
+    },
+    {
+      "path": "model/moe/MoEBlock.py",
+      "bytes": 6093,
+      "sha256": "c54c13239f2601b1bc8a3c962e928e6e4b114c771beda7ad2e781f60893e4577",
+      "git_blob_sha1": "6db904d8409938b91ae3f556d58cbb03db16bbb4"
+    },
+    {
+      "path": "model/moe/QualityPredictor.py",
+      "bytes": 1432,
+      "sha256": "7588773b32454aba5ddc1905f86022e67c2057d7c9ece3c5e4fbfe508a79942f",
+      "git_blob_sha1": "2f65a827f9e4d453bdfa2942bf18b52d0860f850"
+    },
+    {
+      "path": "utils/checkpoint.py",
+      "bytes": 1259,
+      "sha256": "809913d44868442be9087b3f92b2a84399099b90345cc7c4fb68f5658694dc57",
+      "git_blob_sha1": "a61a21aa2caaedb446a0effe0fac8128ba430697"
+    },
+    {
+      "path": "utils/config.py",
+      "bytes": 330,
+      "sha256": "bb0c5ebd3e1f9a2a29e09335954c0c289c972932ce557a3282016c72244a03af",
+      "git_blob_sha1": "7c9635712637223f430b0dbe196a0525670ce9ad"
+    },
+    {
+      "path": "utils/early_stopping.py",
+      "bytes": 2572,
+      "sha256": "4f4a53d1569520a03b3d5327a5be603e47774ac646c35b05221cd39df9d3998c",
+      "git_blob_sha1": "2b67f35e95f39130bb044427dc147e7a4b7f36d7"
+    },
+    {
+      "path": "utils/eval.py",
+      "bytes": 11609,
+      "sha256": "ea5a0f78c7fa898d16b682c60e7b3596752d226c4d95cb63cade42ab0cc75d19",
+      "git_blob_sha1": "9cfb945b48a731df61ee954417499f41bde2e894"
+    },
+    {
+      "path": "utils/logger.py",
+      "bytes": 965,
+      "sha256": "0bfc0630ffa828f5b5b673a57532a4f246bc73a9c06e57df8bbb407f41fe3afd",
+      "git_blob_sha1": "011bd22761ca28a18d913e803ba7b8fd7dd9396b"
+    },
+    {
+      "path": "utils/trainer.py",
+      "bytes": 4562,
+      "sha256": "c357f4d17915ed8a95b866d24d0e3ce8fbcac14e6b65d317d930451f2a3fd70c",
+      "git_blob_sha1": "d78ba0cd026fe934add6bebc442a51b00c60bed5"
+    }
+  ],
+  "bytes": 103154,
+  "elapsed_seconds": 6.881636671721935
+}

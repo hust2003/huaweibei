@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_185229_322414_mosei_full_data_audit,succeeded,,,none,public_standard_split_audit,17.084592696279287,0,566b766e075535cd26adbdf929af369e95e81d8e282ec670619dcf98c5e07b58

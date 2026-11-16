@@ -1,0 +1,192 @@
+{
+  "name": "SMIL",
+  "repo": "deep-real/SMIL",
+  "official_url": "https://github.com/deep-real/SMIL",
+  "executed": false,
+  "branch": "main",
+  "commit": "0d0e827a31097650db7f6b487e2cccbeee39b29c",
+  "license": "not_provided",
+  "repository_size_KiB": 41,
+  "status": "official_source_staged_not_executed",
+  "archive_sha256": "343143bbdab3f3d195048cdd08d2fc82a9e80626419259c75bc03f907b0545ba",
+  "archive_bytes": 21396,
+  "archive_average_MB_per_second": 0.02322874236619921,
+  "path": "/root/autodl-tmp/expp/data/external/baselines/SMIL",
+  "source_files": [
+    {
+      "path": "README.md",
+      "bytes": 2231,
+      "sha256": "a0bbdf64b55f1a0050bafb8d4230b726753d646342b3ad64985829f4efe71e7e"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 179,
+      "sha256": "8abeee62190ab22a91ced18fa4de1a2b502b84872a00a094e075e290100bec28"
+    },
+    {
+      "path": "src/dataset/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/dataset/meta_testing_dataset.py",
+      "bytes": 2109,
+      "sha256": "591efcf0b1eb848eb8d9a99d85d514fbf07576ea25571604a083e6bb6a8f3c0c"
+    },
+    {
+      "path": "src/dataset/meta_training_dataset.py",
+      "bytes": 4631,
+      "sha256": "5c4c9693bb386059213db5133a8e9bf7b23ad2c4cdb0743d63540fe1ee44f116"
+    },
+    {
+      "path": "src/dataset/mnist.py",
+      "bytes": 2573,
+      "sha256": "7fbeefbdd4ff27b345362ffb34cf74d195bf640c4dd5d0f837c596cc1039c7b1"
+    },
+    {
+      "path": "src/dataset/mosi.py",
+      "bytes": 5856,
+      "sha256": "1c36e79f08af80c8a534ae4a58da51eca775bbd5290a6923b39b871a389f41f4"
+    },
+    {
+      "path": "src/dataset/sound.py",
+      "bytes": 3275,
+      "sha256": "2449ba3aeeb5f078ad31f9a147e76e962368eb5a8151f741a94ac3466a83ecd5"
+    },
+    {
+      "path": "src/dataset/soundmnist.py",
+      "bytes": 4900,
+      "sha256": "2cccfbd0a0d0b8d88df39d55bfa4ce1864d9b1b8d64a55dcc71b480af5bb255b"
+    },
+    {
+      "path": "src/dataset/testing_mnist.py",
+      "bytes": 2594,
+      "sha256": "32bea2241d8cb9e628f00287d9e66fc89a46dcbfdd1f9e5d5b4ef6bda4533237"
+    },
+    {
+      "path": "src/get_sound_mean_kmean.py",
+      "bytes": 4355,
+      "sha256": "c69ef706fab2ea9bd2d63a7494261750afe740b962cfae6f6edecdc61649427e"
+    },
+    {
+      "path": "src/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/models/classifier.py",
+      "bytes": 2321,
+      "sha256": "76d784fe05dd994da473deb191b2cdf357976a0f89403bbfc8963a472ab92894"
+    },
+    {
+      "path": "src/models/encoder.py",
+      "bytes": 1796,
+      "sha256": "652d7a8d7fdf201dd61f4d6fc3d7fb198e22536889162faf8cb1a255cdf516f4"
+    },
+    {
+      "path": "src/models/encoder_new.py",
+      "bytes": 5284,
+      "sha256": "d388ba6dd396921797e5239ef792b322af53178162edb615d4405f4839408140"
+    },
+    {
+      "path": "src/models/lenet5.py",
+      "bytes": 2784,
+      "sha256": "d9a1490b8501b6d347e465c7e6d4f45b13029fb08e0e3756111d5387eb5e7020"
+    },
+    {
+      "path": "src/models/loss.py",
+      "bytes": 4329,
+      "sha256": "645cb49381f747b6992b7cd6845c95b721e0045c9f2d1b9c9f07e1e5c7c649c3"
+    },
+    {
+      "path": "src/models/newencoder.py",
+      "bytes": 5719,
+      "sha256": "51bf8ed587370c092fb95474d3087d0292b82f25b2f31815853d8164de5ec7aa"
+    },
+    {
+      "path": "src/models/reconstruct.py",
+      "bytes": 3754,
+      "sha256": "ade340fc9f5f14727f5e0ccf4cc40e0ded64a1dea1d6b5c736351d5b987b68a3"
+    },
+    {
+      "path": "src/models/snet.py",
+      "bytes": 2931,
+      "sha256": "a1b54fdd92dcb9ae7b8200e7fb30b5162ea31c503c03ec9c36dd745368be74b0"
+    },
+    {
+      "path": "src/models/soundlenet5.py",
+      "bytes": 17652,
+      "sha256": "1c97699889a43fc66b643982d6debf0128035fd3baca92b4cbf086864a042d70"
+    },
+    {
+      "path": "src/models/vgg13.py",
+      "bytes": 5267,
+      "sha256": "3cf7dd610f9cd8d35c5124ec081d69164829f6fd5da8a314db60a49a2e25d91d"
+    },
+    {
+      "path": "src/run_experiment.sh",
+      "bytes": 4212,
+      "sha256": "7684e9ef768b409e9a74b15c9dc6348c07dac7848ef5e74f1968228d6e0c0436"
+    },
+    {
+      "path": "src/train_missing_eval_missing.py",
+      "bytes": 14388,
+      "sha256": "0d18bb8da410a688f1cf62d135748faa0da53a8cf8742535eb49a63b789bf8a9"
+    },
+    {
+      "path": "src/train_mnist.py",
+      "bytes": 5835,
+      "sha256": "560e91279f8a10e6cc0803db5c6c6bb5c1a1fa920db40314d850e1cc99ebfe21"
+    },
+    {
+      "path": "src/train_sound.py",
+      "bytes": 6017,
+      "sha256": "e0a48d389d96c2a085335a4ea1c42b2c71639e10f82f520a5dd5cab405466b09"
+    },
+    {
+      "path": "src/train_soundmnist.py",
+      "bytes": 7491,
+      "sha256": "96ea884c8e7146b755034f4052e7a569bcb5c2943361591990a2b51279072775"
+    },
+    {
+      "path": "src/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/utils/image_pca.py",
+      "bytes": 1676,
+      "sha256": "5d140244ba398e6c3e270db3151699d02055c6d91713bf00670c1e5ad7b77ebc"
+    },
+    {
+      "path": "src/utils/misc.py",
+      "bytes": 1644,
+      "sha256": "6e2fe417f9a4f6cb8aea7250f20b61b5b4b3bb714df4d75eb135565cde85f61d"
+    },
+    {
+      "path": "src/utils/mmimbd_split.py",
+      "bytes": 1111,
+      "sha256": "22deb0522ac1799d18eeaa5976a3d83bfdc4897cb1f2b4d199fb0ca609fe2b65"
+    },
+    {
+      "path": "src/utils/mnist_to_image.py",
+      "bytes": 2404,
+      "sha256": "a0974b04b5560356a859baae69531aef35cf83cc3311b4a6d62a1789d354f4ca"
+    },
+    {
+      "path": "src/utils/sound_train_test_split.py",
+      "bytes": 758,
+      "sha256": "c4efdd9ba875ca3d56bc5c04725bb94487ce2596535d0c5636bbf7bfe7deccd6"
+    },
+    {
+      "path": "src/utils/wav2mfcc.py",
+      "bytes": 913,
+      "sha256": "bf38f72b2dd2382ce50f69b383c14f1fad59f00b4df4a46c21427ccc17642478"
+    },
+    {
+      "path": "src/utils/wav2spectrom.py",
+      "bytes": 2421,
+      "sha256": "e19d6cacefe28417ef86f8da9ecd1a9fe040837b24e430c1e9c06621fd64132c"
+    }
+  ]
+}

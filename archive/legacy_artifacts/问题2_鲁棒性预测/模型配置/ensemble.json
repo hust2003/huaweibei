@@ -1,0 +1,67 @@
+{
+  "classification": {
+    "score": 1.3009334185694472,
+    "weights": [
+      0.8081894325623663,
+      0.1853838785158308,
+      0.006426688921802905
+    ],
+    "metrics": {
+      "accuracy": 0.6620879120879121,
+      "macro_f1": 0.6388455064815353,
+      "weighted_f1": 0.6597463140617338,
+      "mae": 0.585323211458252,
+      "pearson": 0.7319612986691437
+    },
+    "calibration": {
+      "score": 1.313072441174842,
+      "class_multipliers": [
+        1.275,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "regression": {
+    "score": 0.5557970997896186,
+    "weights": [
+      0.005468794089771642,
+      0.5518858422778654,
+      0.44264536363236295
+    ],
+    "metrics": {
+      "accuracy": 0.614010989010989,
+      "macro_f1": 0.6155558912736085,
+      "weighted_f1": 0.6265246819202014,
+      "mae": 0.5316969170658661,
+      "pearson": 0.7330294054782406
+    },
+    "calibration": {
+      "score": 0.5576478521062375,
+      "scale": 0.91,
+      "bias": 0.044827517248588855,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "mae": 0.5261446601160092,
+        "pearson": 0.7330294054782406
+      }
+    }
+  },
+  "seeds": [
+    1111,
+    1112,
+    1113
+  ],
+  "classification_checkpoints": [
+    "result/result2/models/seed_1111/best_classification.pt",
+    "result/result2/models/seed_1112/best_classification.pt",
+    "result/result2/models/seed_1113/best_classification.pt"
+  ],
+  "regression_checkpoints": [
+    "result/result2/models/seed_1111/best_regression.pt",
+    "result/result2/models/seed_1112/best_regression.pt",
+    "result/result2/models/seed_1113/best_regression.pt"
+  ]
+}

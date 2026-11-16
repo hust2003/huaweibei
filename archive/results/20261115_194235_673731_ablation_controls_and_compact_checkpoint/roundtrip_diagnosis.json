@@ -1,0 +1,16 @@
+{
+  "state_difference_count": 0,
+  "state_differences": [],
+  "attention": [
+    "sdpa",
+    "sdpa"
+  ],
+  "prediction_deltas": {
+    "probs": 4.76837158203125e-07,
+    "regression": 1.2814998626708984e-06
+  },
+  "same_model_repeat_deltas": {
+    "probs": 0.0,
+    "regression": 0.0
+  }
+}

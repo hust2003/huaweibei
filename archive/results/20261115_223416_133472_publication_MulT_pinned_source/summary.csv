@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_223416_133472_publication_MulT_pinned_source,failed,,,none,baseline_source_audit,8.500694312155247,1,c2103b5a2375e678aa375d47ce67761723041896593cc82c55d44a8b4a5c72c0

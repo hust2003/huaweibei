@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "check": "identical_parameter_shapes_values_and_initial_rng_across_variants",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A2_A3_same_mean_and_predictions_at_shared_initialization",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "only_A0_passes_variance_to_router",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A2_logvariance_is_constant_and_has_no_autograd_path",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unit_variance_NLL_equals_half_MSE_control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A2_variance_output_gradients_match_objective",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A3_variance_output_gradients_match_objective",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "real_BERT_compact_roundtrip_and_A2_A3_gradients",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"/root/expp/scripts/validate_ablation_controls.py\", line 29, in check\n    detail=callback(); checks.append({'check':name,'passed':True,'detail':detail})\n           ^^^^^^^^^^\n  File \"/root/expp/scripts/validate_ablation_controls.py\", line 79, in real_check\n    require(maximum==0)\n  File \"/root/expp/scripts/validate_ablation_controls.py\", line 34, in require\n    assert bool(value)\n           ^^^^^^^^^^^\nAssertionError\n"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source_bytes": 439321501,
+  "encoded_bytes": 404648085,
+  "encoded_fraction": 0.9210750761775258,
+  "encoding_seconds": 11.294576667249203,
+  "reference": {
+    "path": "/root/autodl-tmp/expp/data/pretrained/bert-base-uncased/pytorch_model.bin",
+    "bytes": 440473133,
+    "sha256": "097417381d6c7230bd9e3557456d726de6e83245ec8b24f529f60198a67b203a"
+  },
+  "codec": {
+    "name": "bytewise XOR to original BERT + zstandard",
+    "version": "0.25.0",
+    "lossless": true,
+    "floating_point_rounding": false,
+    "raw_bert_bytes": 437928960
+  },
+  "source_retained": true,
+  "state_bitwise_equal": true,
+  "cpu_rng_unchanged": true,
+  "prediction_max_delta": 0.0,
+  "optimizer_updates": 0,
+  "test_evaluated": false,
+  "note": "Prototype storage verification; original checkpoint retained. Not yet enabled for running cohorts."
+}

@@ -1,0 +1,10 @@
+$ .venv/bin/python -u scripts/stage_additional_baselines.py --only MulT --output /root/expp/result/20261115_223416_133472_publication_MulT_pinned_source
+MulT: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/yaohungt/Multimodal-Transformer/git/trees/a670936824ee722c8494fd98d204977a1d663c7a?recursive=1
+Additional source staging complete; all training remains independently controlled.
+Traceback (most recent call last):
+  File "/root/expp/scripts/stage_additional_baselines.py", line 92, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/root/expp/scripts/stage_additional_baselines.py", line 89, in main
+    raise RuntimeError('Some source retrievals require review; see preserved per-repository status')
+RuntimeError: Some source retrievals require review; see preserved per-repository status

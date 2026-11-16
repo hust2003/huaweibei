@@ -1,0 +1,2 @@
+$ .venv/bin/python scripts/curate_development_assets.py --source result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary --output /root/expp/result/20261115_222835_391029_publication_foundation_development_assets
+Curated 10 development assets with explicit status and source hashes.

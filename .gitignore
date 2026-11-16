@@ -1,0 +1,17 @@
+.venv/
+data/
+result/
+archive/results/**/*.pt
+archive/results/**/*.bin
+archive/results/**/*.safetensors
+archive/results/**/weights/
+*.pt
+*.bin
+*.safetensors
+*.pkl
+*.npy
+__pycache__/
+*.pyc
+.env
+data
+result

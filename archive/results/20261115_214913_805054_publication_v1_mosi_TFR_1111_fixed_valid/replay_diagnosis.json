@@ -1,0 +1,8 @@
+{
+  "max_absolute_prediction_delta": 1.1682510375976562e-05,
+  "max_scaled_prediction_delta_at_1e5_tolerances": 0.41184191226436695,
+  "binary_sign_flips": 0,
+  "mae_delta": -6.272803232398871e-08,
+  "state_tensors_checked": 779,
+  "state_tensors_unequal": []
+}

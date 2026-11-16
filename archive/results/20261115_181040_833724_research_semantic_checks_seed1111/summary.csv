@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_181040_833724_research_semantic_checks_seed1111,failed,1111,20261115,none,constructed_semantic_checks,3.95344315469265,1,226011858d46e98c08915debdbc29be15ca9b4c80cc5896b434bd89ceecfa8e8

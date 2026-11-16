@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "mask_trace_samples_checked": 3296,
+  "checkpoint_updates": 100,
+  "state_dict_tensors": 592,
+  "state_dict_numel": 346245375,
+  "scope": "Actual training mask trace intersection and saved checkpoint reload"
+}

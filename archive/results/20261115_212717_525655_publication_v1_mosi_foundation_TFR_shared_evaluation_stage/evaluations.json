@@ -1,0 +1,50 @@
+{
+  "TEXT_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_212618_991783_publication_v1_mosi_TEXT_seed1111_fixed_valid"
+  },
+  "LF_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_212721_094620_publication_v1_mosi_LF_1111_fixed_valid"
+  },
+  "P0_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_212836_321475_publication_v1_mosi_P0_1111_fixed_valid"
+  },
+  "TEXT_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_213006_389216_publication_v1_mosi_TEXT_1112_fixed_valid"
+  },
+  "LF_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_213502_234095_publication_v1_mosi_LF_1112_fixed_valid"
+  },
+  "P0_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_214654_618626_publication_v1_mosi_P0_1112_fixed_valid"
+  },
+  "TEXT_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_214805_843357_publication_v1_mosi_TEXT_1113_fixed_valid"
+  },
+  "LF_1113": {
+    "status": "waiting_for_training",
+    "training_status": "running"
+  },
+  "P0_1113": {
+    "status": "waiting_for_training",
+    "training_status": "running"
+  },
+  "TFR_1111": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "TFR_1112": {
+    "status": "waiting_for_training",
+    "training_status": "running"
+  },
+  "TFR_1113": {
+    "status": "waiting_for_training",
+    "training_status": "queued"
+  }
+}

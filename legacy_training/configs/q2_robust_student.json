@@ -1,0 +1,82 @@
+{
+  "model_name": "HighAccuracyMSA",
+  "text_backend": "bert",
+  "text_model": "google-bert/bert-large-uncased",
+  "hf_cache_dir": "cache/huggingface",
+  "train_mode": "robust_student",
+  
+  "teacher_checkpoint": "result/result3/checkpoints/best_joint.pt",
+  "use_teacher_distillation": true,
+  
+  "gradient_checkpointing": true,
+  "freeze_text_layers": 12,
+  "d_model": 256,
+  "nhead": 8,
+  "modality_layers": 2,
+  "fusion_layers": 3,
+  "dropout": 0.25,
+  "max_len": 50,
+  
+  "batch_size": 8,
+  "eval_batch_size": 16,
+  "grad_accum": 4,
+  "epochs": 40,
+  "patience": 8,
+  "lr": 0.00015,
+  "text_lr": 8e-06,
+  "weight_decay": 0.0001,
+  "warmup_ratio": 0.08,
+  "grad_clip": 2.0,
+  "amp": true,
+  "num_workers": 2,
+  
+  "seeds": [1111, 1112, 1113],
+  
+  "missing_mode": "empirical_multiblock",
+  "missing_prob": 0.95,
+  "min_missing_rate": 0.05,
+  "max_missing_rate_start": 0.2,
+  "max_missing_rate": 0.5,
+  
+  "synchronous_block_prob": 0.9,
+  "missing_multiblock_prob": 0.8,
+  "missing_min_blocks": 1,
+  "missing_max_blocks": 5,
+  "extra_independent_prob": 0.08,
+  
+  "missing_pattern_weights": {
+    "TAV": 0.70,
+    "AV": 0.10,
+    "T": 0.03,
+    "A": 0.03,
+    "V": 0.03,
+    "TA": 0.03,
+    "TV": 0.08
+  },
+  
+  "use_completion": true,
+  "use_uncertainty": true,
+  "use_moe": true,
+  "use_hierarchical_head": true,
+  
+  "focal_gamma": 1.5,
+  "huber_beta": 0.5,
+  "w_cls": 1.0,
+  "w_hier": 0.25,
+  "w_reg": 1.0,
+  "w_corr": 0.35,
+  "w_unimodal": 0.1,
+  "w_consistency": 0.25,
+  "w_impute": 0.3,
+  "w_repr_distill": 0.5,
+  "w_logit_distill": 0.3,
+  "w_reg_distill": 0.2,
+  
+  "distill_temperature": 2.0,
+  "clean_loss_weight": 0.35,
+  "decision_weights": [0.55, 0.3, 0.15],
+  "reg_class_temp": 0.55,
+  "neutral_bias": 1.3,
+  
+  "training_note": "Q2 Robust Student: trained with empirical multi-block local missing (matching Attachment 3 pattern), distilled from Q3 Clean Teacher. Main missing pattern is TAV synchronized short blocks."
+}

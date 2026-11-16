@@ -1,0 +1,85 @@
+{
+  "assets": [
+    {
+      "path": "figures/development_foundation_robustness.png",
+      "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/validation_robustness.png",
+      "sha256": "c1c7e74882dd824aa9e5a5e01a0a67c1571dfe28fbf479e9f22f367b7b975de8",
+      "status": "validation_development_only_not_final_test",
+      "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+    },
+    {
+      "path": "figures/development_foundation_robustness.pdf",
+      "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/validation_robustness.pdf",
+      "sha256": "2e898404d1d0926132d2529d9d3329b2a5bdc6603ec6565c596b91375698d4bf",
+      "status": "validation_development_only_not_final_test",
+      "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+    },
+    {
+      "path": "figures/development_foundation_robustness.svg",
+      "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/validation_robustness.svg",
+      "sha256": "7a92aec208817aaaa0846158dc3519753736bbef26e5f8238bb1c551713bc9f4",
+      "status": "validation_development_only_not_final_test",
+      "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+    },
+    {
+      "path": "tables/development_foundation_scope_mean_std.csv",
+      "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/scope_mean_std.csv",
+      "sha256": "7bc51692279625643a72af4162c4361bd419bd337ece61e907380183b50e9a47",
+      "status": "validation_development_only_not_final_test",
+      "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+    },
+    {
+      "path": "tables/development_foundation_scope_by_seed.csv",
+      "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/scope_by_seed.csv",
+      "sha256": "6a519d3e50adfbc85fa705a135c01c19624e8608a5d1804e988fb829f8107e1e",
+      "status": "validation_development_only_not_final_test",
+      "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+    },
+    {
+      "path": "tables/development_foundation_paired_by_seed.csv",
+      "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/paired_by_seed.csv",
+      "sha256": "d9d9fd02539a318aab914fd47f71054734703e81d0c906f4c7f2798e18ec5307",
+      "status": "validation_development_only_not_final_test",
+      "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+    },
+    {
+      "path": "tables/development_foundation_model_registry.csv",
+      "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/model_registry.csv",
+      "sha256": "839c36fa17d1a4975a6c66e2d1a84d2d8a97c518a8df57d61fb216ff74b2b0eb",
+      "status": "validation_development_only_not_final_test",
+      "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+    },
+    {
+      "path": "tables/development_foundation_integrity.json",
+      "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json",
+      "sha256": "7d6e23273f4be9d8bf1ad84551b5f23a08ebbd90e9059411409f979a3e40b298",
+      "status": "validation_development_only_not_final_test",
+      "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+    },
+    {
+      "path": "tables/development_foundation_report.md",
+      "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/development_comparison.md",
+      "sha256": "6fd0ead5d1f50643ff6ec9e48c807fc95f5c768a7f14f93e346d400da45dadf7",
+      "status": "validation_development_only_not_final_test",
+      "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+    },
+    {
+      "path": "figures/development_foundation_robustness.caption.md",
+      "source": "authored_from_verified_development_protocol",
+      "sha256": "aa72c6f29a1586ca7a5acc3fa3ed32a29cef6614f1c74686be3247f575003063",
+      "status": "validation_development_only_not_final_test"
+    }
+  ],
+  "source_integrity": {
+    "models_checked": 9,
+    "validation_samples": 229,
+    "conditions": 127,
+    "prediction_rows_recomputed": 261747,
+    "max_metric_error": 4.440892098500626e-16,
+    "mask_sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164",
+    "common_protocol_sha256": "02497bc23ddeec3d8ba72c4b99824830b9cb5ba44c5595eecb3e7b05eefa5ed1",
+    "actual_training_mask_common_epochs_checked": 22,
+    "actual_training_mask_ids_and_bits_identical_across_all_runs": true,
+    "test_evaluated": false
+  }
+}

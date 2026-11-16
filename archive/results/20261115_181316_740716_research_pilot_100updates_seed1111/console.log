@@ -1,0 +1,47 @@
+$ .venv/bin/python -u scripts/pilot_research.py --init-checkpoint legacy_inference/weights/seed_1111/best_joint.pt --updates 100 --output /root/expp/result/20261115_181316_740716_research_pilot_100updates_seed1111
+Loading independent research model with explicit competition warm start
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+updates=0/100 attempts=1 loss=1.12233 seconds=1.355 skipped=True
+updates=0/100 attempts=2 loss=1.29287 seconds=0.634 skipped=True
+Full BERT gradient checks passed
+updates=1/100 attempts=3 loss=1.37949 seconds=0.721 skipped=False
+updates=10/100 attempts=12 loss=1.06350 seconds=0.560 skipped=False
+updates=16/100 attempts=19 loss=1.21751 seconds=0.524 skipped=True
+updates=20/100 attempts=23 loss=1.44838 seconds=0.542 skipped=False
+updates=30/100 attempts=33 loss=1.13582 seconds=0.507 skipped=False
+updates=40/100 attempts=43 loss=1.45320 seconds=0.527 skipped=False
+updates=50/100 attempts=53 loss=1.14545 seconds=0.539 skipped=False
+updates=60/100 attempts=63 loss=1.03505 seconds=0.545 skipped=False
+updates=70/100 attempts=73 loss=1.41871 seconds=0.644 skipped=False
+updates=80/100 attempts=83 loss=1.05219 seconds=0.680 skipped=False
+updates=90/100 attempts=93 loss=1.35370 seconds=0.540 skipped=False
+updates=100/100 attempts=103 loss=1.08052 seconds=0.634 skipped=False
+{
+  "status": "engineering_pilot_passed",
+  "evaluation_object": "competition_warmstart_engineering_only",
+  "dataset": "competition_full",
+  "split": "train",
+  "seed": 1111,
+  "mask_seed": 20261115,
+  "completed_updates": 100,
+  "attempts": 103,
+  "microbatches": 412,
+  "samples_seen": 3296,
+  "batch_size": 8,
+  "grad_accum": 4,
+  "training_seconds": 58.97179138660431,
+  "seconds_per_update_excluding_first_two": 0.5615827505457767,
+  "peak_gpu_memory_allocated_bytes": 3960363008,
+  "peak_gpu_memory_reserved_bytes": 4127195136,
+  "parameters": 346245375,
+  "trainable_parameters": 163307775,
+  "first_10_mean_loss": 1.1532325848937035,
+  "last_10_mean_loss": 1.1455872446298598,
+  "upper_bert_parameter_max_abs_delta_on_probe": 0.00019181892275810242,
+  "frozen_embedding_probe_unchanged": true,
+  "estimated_40_epoch_training_hours_excluding_validation_and_checkpoint_io": 0.6676594923155346,
+  "estimate_scope": "Extrapolated from this warmstart pilot at max missing rate 0.2; not a measured full training run.",
+  "initialization_checkpoint": "/root/expp/legacy_inference/weights/seed_1111/best_joint.pt",
+  "note": "No validation/test performance claim; no public benchmark training; fixed constant learning rates."
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "model_id": "LF",
+    "audio_dim": 74,
+    "vision_dim": 35,
+    "real_bert_scaled_gradient_norm": 29.6863956451416,
+    "loss": 0.30625230073928833,
+    "loss_components": {
+      "clean": 0.23777395486831665,
+      "corrupt": 0.2230314314365387,
+      "consistency": 0.0,
+      "imputation": 0.0
+    },
+    "state_bitwise_reloaded": true,
+    "prediction_reload_max_delta": 5.960464477539063e-08,
+    "parameters": 110105567,
+    "optimizer_updates": 0,
+    "test_evaluated": false,
+    "passed": true
+  },
+  {
+    "model_id": "P0",
+    "audio_dim": 74,
+    "vision_dim": 35,
+    "real_bert_scaled_gradient_norm": 529.4011840820312,
+    "loss": 0.6556728482246399,
+    "loss_components": {
+      "clean": 0.04298810288310051,
+      "corrupt": 0.3289828896522522,
+      "consistency": 0.6471179723739624,
+      "imputation": 0.49954867362976074
+    },
+    "state_bitwise_reloaded": true,
+    "prediction_reload_max_delta": 2.086162567138672e-07,
+    "parameters": 120519679,
+    "optimizer_updates": 0,
+    "test_evaluated": false,
+    "passed": true
+  },
+  {
+    "model_id": "B0",
+    "audio_dim": 74,
+    "vision_dim": 35,
+    "real_bert_scaled_gradient_norm": 521.2635498046875,
+    "loss": 0.8812154531478882,
+    "loss_components": {
+      "clean": 0.1900968998670578,
+      "corrupt": 0.379942387342453,
+      "consistency": 1.137926459312439,
+      "imputation": 0.5008584260940552
+    },
+    "state_bitwise_reloaded": true,
+    "prediction_reload_max_delta": 3.8743019104003906e-07,
+    "parameters": 121176831,
+    "optimizer_updates": 0,
+    "test_evaluated": false,
+    "passed": true
+  },
+  {
+    "model_id": "EMT",
+    "audio_dim": 74,
+    "vision_dim": 35,
+    "real_bert_scaled_gradient_norm": 218.2570037841797,
+    "loss": 4.046079158782959,
+    "loss_components": {
+      "clean": 0.2606998085975647,
+      "corrupt": 0.2690514624118805,
+      "native_attraction": -0.15969324111938477,
+      "native_reconstruction": 3.676021099090576
+    },
+    "state_bitwise_reloaded": true,
+    "prediction_reload_max_delta": 2.9802322387695312e-08,
+    "parameters": 111597823,
+    "optimizer_updates": 0,
+    "test_evaluated": false,
+    "passed": true
+  }
+]

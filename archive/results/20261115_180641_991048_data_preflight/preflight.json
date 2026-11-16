@@ -1,0 +1,54 @@
+{
+  "status": "data_preflight_passed",
+  "data": "/root/expp/data/competition_aligned_50.pkl",
+  "dataset": "competition_full",
+  "counts": {
+    "train": 3395,
+    "valid": 728,
+    "test": 727
+  },
+  "splits": {
+    "train": {
+      "class_counts": [
+        967,
+        758,
+        1670
+      ],
+      "mean_content_length": 22.645655375552284,
+      "legacy_special_positions": 6790
+    },
+    "valid": {
+      "class_counts": [
+        206,
+        184,
+        338
+      ],
+      "mean_content_length": 23.587912087912088,
+      "legacy_special_positions": 1456
+    },
+    "test": {
+      "class_counts": [
+        207,
+        158,
+        362
+      ],
+      "mean_content_length": 23.184319119669876,
+      "legacy_special_positions": 1454
+    }
+  },
+  "overlap": {
+    "train_valid_shared_source_videos": 0,
+    "train_test_shared_source_videos": 0,
+    "valid_test_shared_source_videos": 0
+  },
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "not installed",
+    "numpy": "2.3.2",
+    "pandas": "not installed",
+    "scipy": "not installed",
+    "scikit-learn": "not installed"
+  },
+  "model_runtime_tested": false,
+  "public_benchmark_data": false
+}

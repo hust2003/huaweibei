@@ -1,0 +1,39 @@
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_205609_909867_publication_v1_mosi_LF_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_212721_094620_publication_v1_mosi_LF_1111_fixed_valid
+LF seed1111: 1/127 validation conditions
+LF seed1111: 11/127 validation conditions
+LF seed1111: 21/127 validation conditions
+LF seed1111: 31/127 validation conditions
+LF seed1111: 41/127 validation conditions
+LF seed1111: 51/127 validation conditions
+LF seed1111: 61/127 validation conditions
+LF seed1111: 71/127 validation conditions
+LF seed1111: 81/127 validation conditions
+LF seed1111: 91/127 validation conditions
+LF seed1111: 101/127 validation conditions
+LF seed1111: 111/127 validation conditions
+LF seed1111: 121/127 validation conditions
+LF seed1111: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "LF",
+  "seed": 1111,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 14,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_205609_909867_publication_v1_mosi_LF_seed1111/checkpoints/best.pt",
+    "bytes": 440408397,
+    "sha256": "c97cbc62819f5c7abc56d1b0b45ba89bc2866836a8a97553da2010a437d10897"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 3.874301910400391e-06,
+  "test_evaluated": false,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}

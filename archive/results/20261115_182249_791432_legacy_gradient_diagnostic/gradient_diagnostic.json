@@ -1,0 +1,159 @@
+{
+  "status": "diagnostic_completed",
+  "evaluation_object": "legacy_gradient_flow_no_parameter_updates",
+  "checkpoint": "/root/expp/legacy_inference/weights/seed_1111/best_joint.pt",
+  "split": "train",
+  "n": 8,
+  "optimizer_updates": 0,
+  "gradient_checkpointing": true,
+  "checkpointing_setting": "Legacy Transformers default; no kwargs overridden",
+  "bert_layers": [
+    {
+      "layer": 0,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 1,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 2,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 3,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 4,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 5,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 6,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 7,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 8,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 9,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 10,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 11,
+      "trainable_tensors": 0,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 12,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 13,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 14,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 15,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 16,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 17,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 18,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 19,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 20,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 21,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 22,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    },
+    {
+      "layer": 23,
+      "trainable_tensors": 16,
+      "tensors_with_gradient": 0,
+      "gradient_l1": 0
+    }
+  ],
+  "upper_layers_have_nonzero_gradients": false,
+  "task_head_gradient_l1": 29.963985443115234,
+  "scope": "Observed in current Python3.12/PyTorch2.8/Transformers4.47.1; does not prove historical training behavior under a different environment."
+}

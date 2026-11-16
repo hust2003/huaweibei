@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_182249_791432_legacy_gradient_diagnostic,succeeded,1111,,train,legacy_gradient_flow_no_updates,17.31660508736968,0,c2fbcf4284485b7c159101b5a06e0c6a775725cf0f77d41f25a6eb914c28cf49

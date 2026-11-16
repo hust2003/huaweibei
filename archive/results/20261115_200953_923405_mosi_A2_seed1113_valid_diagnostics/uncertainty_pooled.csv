@@ -1,0 +1,4 @@
+modality,positions,spearman_variance_mse,learned_variance,spearman_defined,coverage_95,mean_mse
+audio,60288,,False,False,0.9624202251434326,0.8565661907196045
+text,62928,,False,False,0.9643828868865967,0.8877570629119873
+vision,59979,,False,False,0.9593018293380737,0.9133692383766174

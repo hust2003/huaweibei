@@ -1,0 +1,14 @@
+{
+  "MULT_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_014327_459538_publication_v1_mosi_MULT_1111_fixed_valid"
+  },
+  "MULT_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_014441_047397_publication_v1_mosi_MULT_1112_fixed_valid"
+  },
+  "MULT_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_014553_804909_publication_v1_mosi_MULT_1113_fixed_valid"
+  }
+}

@@ -1,0 +1,89 @@
+$ .venv/bin/python -u scripts/audit_checkpoint_replay.py --evaluation result/20261115_230842_856528_publication_v1_mosi_EMOE_1111_fixed_valid --output /root/expp/result/20261116_005033_533631_publication_EMOE_seed1111_canonical_replay_audit
+{
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_230219_908799_publication_v1_mosi_EMOE_seed1111/checkpoints/best.pt",
+    "bytes": 1269318635,
+    "sha256": "1dd5b524658fa18b19c2ffd021b556148ea36a9cc8ca5bca2a1574f0dc28d2d3"
+  },
+  "dataset": "mosi",
+  "model_id": "EMOE",
+  "seed": 1111,
+  "state_bitwise_identical_both_reloads": true,
+  "canonical_reload_max_delta": 0.0,
+  "canonical_reload_allclose_atol_rtol_1e5": true,
+  "historical_comparisons": [
+    {
+      "prediction": "training_prediction",
+      "max_abs_vs_training": 0.0,
+      "mean_abs_vs_training": 0.0,
+      "sign_changes_vs_training": 0,
+      "accuracy": 0.8078602620087336,
+      "macro_f1": 0.5523215523215523,
+      "weighted_f1": 0.7839199629592642,
+      "mae": 0.7424034241700798,
+      "pearson": 0.8003181558269112,
+      "acc2_including_zero": 0.8471615720524017,
+      "weighted_f1_binary_including_zero": 0.8472947250239827,
+      "acc2_excluding_zero": 0.8564814814814815,
+      "weighted_f1_binary_excluding_zero": 0.8561497818833119,
+      "acc7": 0.39737991266375544
+    },
+    {
+      "prediction": "preserved_evaluation_prediction",
+      "max_abs_vs_training": 1.6093254089133424e-05,
+      "mean_abs_vs_training": 2.439821130841111e-06,
+      "sign_changes_vs_training": 0,
+      "accuracy": 0.8078602620087336,
+      "macro_f1": 0.5523215523215523,
+      "weighted_f1": 0.7839199629592642,
+      "mae": 0.7424035269815848,
+      "pearson": 0.800318244084187,
+      "acc2_including_zero": 0.8471615720524017,
+      "weighted_f1_binary_including_zero": 0.8472947250239827,
+      "acc2_excluding_zero": 0.8564814814814815,
+      "weighted_f1_binary_excluding_zero": 0.8561497818833119,
+      "acc7": 0.39737991266375544
+    },
+    {
+      "prediction": "canonical_reload_0",
+      "max_abs_vs_training": 1.609325408935547e-05,
+      "mean_abs_vs_training": 2.439821130832521e-06,
+      "sign_changes_vs_training": 0,
+      "accuracy": 0.8078602620087336,
+      "macro_f1": 0.5523215523215523,
+      "weighted_f1": 0.7839199629592642,
+      "mae": 0.7424035269815848,
+      "pearson": 0.8003182440841867,
+      "acc2_including_zero": 0.8471615720524017,
+      "weighted_f1_binary_including_zero": 0.8472947250239827,
+      "acc2_excluding_zero": 0.8564814814814815,
+      "weighted_f1_binary_excluding_zero": 0.8561497818833119,
+      "acc7": 0.39737991266375544
+    },
+    {
+      "prediction": "canonical_reload_1",
+      "max_abs_vs_training": 1.609325408935547e-05,
+      "mean_abs_vs_training": 2.439821130832521e-06,
+      "sign_changes_vs_training": 0,
+      "accuracy": 0.8078602620087336,
+      "macro_f1": 0.5523215523215523,
+      "weighted_f1": 0.7839199629592642,
+      "mae": 0.7424035269815848,
+      "pearson": 0.8003182440841867,
+      "acc2_including_zero": 0.8471615720524017,
+      "weighted_f1_binary_including_zero": 0.8472947250239827,
+      "acc2_excluding_zero": 0.8564814814814815,
+      "weighted_f1_binary_excluding_zero": 0.8561497818833119,
+      "acc7": 0.39737991266375544
+    }
+  ],
+  "batch_size": 16,
+  "test_evaluated": false,
+  "backend": {
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_deterministic": false,
+    "float32_matmul_precision": "highest"
+  },
+  "scope": "Clean validation only. No weights, thresholds, predictions or failed records are altered by this diagnostic."
+}

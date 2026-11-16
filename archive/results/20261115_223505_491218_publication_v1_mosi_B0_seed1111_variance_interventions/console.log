@@ -1,0 +1,19 @@
+$ .venv/bin/python -u scripts/diagnose_routing_variance.py --checkpoint result/20261115_220131_192594_publication_v1_mosi_B0_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_223505_491218_publication_v1_mosi_B0_seed1111_variance_interventions
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Router interventions completed: single_block_T_50
+Router interventions completed: single_block_AV_50
+Router interventions completed: single_block_TAV_50
+Router interventions completed: multi_block_T_50
+Router interventions completed: multi_block_AV_50
+Router interventions completed: multi_block_TAV_50
+Router interventions completed: random_positions_T_50
+Router interventions completed: random_positions_AV_50
+Router interventions completed: random_positions_TAV_50
+                                 mean_abs_router_weight_change  mean_abs_regression_change  class_changed_fraction
+intervention                                                                                                      
+condition_mean                                        0.000197                    0.000061                     0.0
+unit_missing_indicator                                0.000624                    0.000186                     0.0
+within_availability_bin_shuffle                       0.000159                    0.000051                     0.0
+within_condition_shuffle                              0.000246                    0.000080                     0.0
+zero                                                  0.000817                    0.000252                     0.0

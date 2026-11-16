@@ -1,0 +1,162 @@
+{
+  "name": "EMOE",
+  "repo": "fuyyyyy/EMOE",
+  "official_url": "https://github.com/fuyyyyy/EMOE",
+  "executed": false,
+  "branch": "main",
+  "commit": "c4759c748105e18354cd9082b1d8c6d310f1f9d8",
+  "license": "not_provided",
+  "repository_size_KiB": 474,
+  "status": "official_source_staged_not_executed",
+  "archive_sha256": "323ed7651d94379d0760d641efa15025e24c4b661227268c4227e22e16ab844d",
+  "archive_bytes": 452921,
+  "archive_average_MB_per_second": 0.29999611339388993,
+  "path": "/root/autodl-tmp/expp/data/external/baselines/EMOE",
+  "source_files": [
+    {
+      "path": "README.md",
+      "bytes": 2218,
+      "sha256": "ff71f0d9b3dfbd44ada330f3eba8aa1e0e9f8303e8fc3b30c021517cf91a5d4e"
+    },
+    {
+      "path": "config.py",
+      "bytes": 1522,
+      "sha256": "8ad933f15700ad3fc63adccbf8f56babe2363c27bfed7dd37d27ba675328bda5"
+    },
+    {
+      "path": "config/config.json",
+      "bytes": 2668,
+      "sha256": "b032d54d8915f7fa8bda7462cf274d605b0638d2924c6e2dc8f37404c4224d96"
+    },
+    {
+      "path": "data_loader.py",
+      "bytes": 6277,
+      "sha256": "ae6aa1b2384fa3c5a6664b5ad695300a4e10102df62b0472f9fd690c01112f42"
+    },
+    {
+      "path": "image/1.md",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 1264,
+      "sha256": "7f2a08b7049a0e6a9719a16e0609d3dc04642e2a406028a4e194bc5bfbe2163b"
+    },
+    {
+      "path": "run.py",
+      "bytes": 4873,
+      "sha256": "2e8dc9140e84d52861a2cf749cb63e5a9ac52e6806b919336e5bcf14265309e4"
+    },
+    {
+      "path": "test.py",
+      "bytes": 193,
+      "sha256": "99e137dee79f2f0fd9c7272804cb7bb8d25809baed5bb054dba2e30f5d01c39c"
+    },
+    {
+      "path": "train.py",
+      "bytes": 194,
+      "sha256": "0f7361c4e68cbd61c68f84db26853625fd683e8801533dd7aee0e6a3b33e389f"
+    },
+    {
+      "path": "trains/ATIO.py",
+      "bytes": 273,
+      "sha256": "012fa45a3522d635f051ff2b861b2b05311c47f16f8f219b4ccf3b82fd3739ff"
+    },
+    {
+      "path": "trains/__init__.py",
+      "bytes": 22,
+      "sha256": "9b6357727720b9735610e1595fca90f3ebd7d6c27774889ecad4347f8f321bf4"
+    },
+    {
+      "path": "trains/singleTask/EMOE.py",
+      "bytes": 7634,
+      "sha256": "40a05e7349bba9e08d8ad56fc6d70402fbccbbb7abae06eca535b6c8ff5984a4"
+    },
+    {
+      "path": "trains/singleTask/__init__.py",
+      "bytes": 22,
+      "sha256": "b17b9056f9c2288760533bc7d06c505176f3df1a27dba09f9363b81960ee2c88"
+    },
+    {
+      "path": "trains/singleTask/model/emoe.py",
+      "bytes": 8470,
+      "sha256": "e0bb6ab07cde9f0844d850aa8e006207389d42cec6ff68eb4f232e378dc08173"
+    },
+    {
+      "path": "trains/singleTask/model/router.py",
+      "bytes": 486,
+      "sha256": "a1bffb1bc3c33a37cb8a698d79c960d051b4fd8af29b6d4802499b200e87cbbe"
+    },
+    {
+      "path": "trains/singleTask/utils/__init__.py",
+      "bytes": 20,
+      "sha256": "2d44be8c6ad7945e5e7427cb45a105548bfdfa4da3eb4f6d1df8cf7fa94149da"
+    },
+    {
+      "path": "trains/singleTask/utils/misc.py",
+      "bytes": 4921,
+      "sha256": "c4b28f2d207c250ba04c20ed937004fbe59dcaed6ad03e13fbcb6177c314be53"
+    },
+    {
+      "path": "trains/subNets/AlignNets.py",
+      "bytes": 4628,
+      "sha256": "25c46fe238e7e5f51753a07ce57c817ce202d60218922c3cac5bd2a3bc00a0cd"
+    },
+    {
+      "path": "trains/subNets/BertTextEncoder.py",
+      "bytes": 1764,
+      "sha256": "a436ec84758dbb6914608ad3af703fae19ebf8b90a7590280803c4eafdd7efaa"
+    },
+    {
+      "path": "trains/subNets/__init__.py",
+      "bytes": 80,
+      "sha256": "7ec6ccc73212184b1a2e9b9778d6f99038685a9ab07124bbe8152030dd98c594"
+    },
+    {
+      "path": "trains/subNets/transformers_encoder/multihead_attention.py",
+      "bytes": 6158,
+      "sha256": "049028f689f8b334fda46467d8e30a342a54a1f5b5ab3ea1d8701185b6181e14"
+    },
+    {
+      "path": "trains/subNets/transformers_encoder/position_embedding.py",
+      "bytes": 3642,
+      "sha256": "38a16bcee9cd335fb67011b736ba67fc27a6fe04df383c9e24b5395602de95b7"
+    },
+    {
+      "path": "trains/subNets/transformers_encoder/transformer.py",
+      "bytes": 8228,
+      "sha256": "6129002a60b5345dbbc1e1e80ca4e3f9c8887e230dabe6a5c39f7e462afc0a66"
+    },
+    {
+      "path": "trains/utils/__init__.py",
+      "bytes": 150,
+      "sha256": "02a7722645f7f2a3e434fdcbe0138551762b8ab1a23121fa021938ecaa613f6e"
+    },
+    {
+      "path": "trains/utils/functions.py",
+      "bytes": 1982,
+      "sha256": "5a06ac3eb5fb180ab3bc34582050b56f8ab1ef90c66fc23292667095417624dc"
+    },
+    {
+      "path": "trains/utils/metricsTop.py",
+      "bytes": 4750,
+      "sha256": "bd74fe6e283c47e5a1fc7707854bb16633b887e30a6530507dbfdeb32acbd97f"
+    },
+    {
+      "path": "utils/__init__.py",
+      "bytes": 111,
+      "sha256": "122ea8eb0d0761956b9ca2a353d342d480ae598cc831294a949863d6cb178024"
+    },
+    {
+      "path": "utils/functions.py",
+      "bytes": 1520,
+      "sha256": "c906e217d4a3b7c259772895bc33b350307d1952e59ced5f65b9eb1a044ca2c1"
+    },
+    {
+      "path": "utils/metricsTop.py",
+      "bytes": 4626,
+      "sha256": "41a02553d8d6f9c85f2b052efbba1caccb02fc76fea071b9e1c9440e397d9f62"
+    }
+  ]
+}

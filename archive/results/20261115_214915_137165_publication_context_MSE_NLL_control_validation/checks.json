@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "common_shapes_and_initialization_equal": true,
+  "initial_predictions_equal_without_variance_routing": true,
+  "both_router_variance_inputs_zero": true,
+  "MSE_logvar_constant_and_variance_rows_zero_gradient": true,
+  "MSE_context_gradient_nonzero": true,
+  "mean_output_gradient_norms": {
+    "imp_t": 0.05294710397720337,
+    "imp_a": 0.047468170523643494,
+    "imp_v": 0.035619985312223434
+  },
+  "optimizer_updates": 0,
+  "test_evaluated": false
+}

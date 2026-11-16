@@ -1,0 +1,50 @@
+{
+  "LF_1111": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "P0_1111": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "B0_1111": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "EMT_1111": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "LF_1112": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "P0_1112": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "B0_1112": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "EMT_1112": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "LF_1113": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "P0_1113": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "B0_1113": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "EMT_1113": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  }
+}

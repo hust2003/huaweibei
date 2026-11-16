@@ -1,0 +1,37 @@
+$ .venv/bin/python -u scripts/acquire_mosi.py --output /root/expp/result/20261115_181813_571089_acquire_standard_mosi
+mosi_folder: [{'id': '1qHa_gMOG-ZFt9hfDocRxB0uIh4hymnHo', 'name': 'Processed', 'mime': 'application/vnd.google-apps.folder'}, {'id': '14yHWe-7apx1-y3o0Sb3yDG1YBHIfdIxF', 'name': 'Raw', 'mime': 'application/vnd.google-apps.folder'}, {'id': '1dqyQI8iOHGjwofgq1DvAD-inW-zrTa2h', 'name': 'label.csv', 'mime': 'text/csv'}, {'id': '1-38kUvB-3LTmMvb1bgkSVxgup0UvYQUp', 'name': 'Raw.zip', 'mime': 'application/zip'}]
+mosi_processed: [{'id': '1VqjkYqcgUlggZVN7B3NpXwQ-BIWIXxkj', 'name': 'aligned_50.pkl', 'mime': 'application/octet-stream'}, {'id': '1U_RpJB_PV-JRgCs694UHczLr2h5YJOma', 'name': 'unaligned_50.pkl', 'mime': 'application/octet-stream'}]
+Downloaded 8.4 MB
+Downloaded 25.2 MB
+Downloaded 33.6 MB
+Downloaded 50.3 MB
+Downloaded 67.1 MB
+Downloaded 83.9 MB
+Downloaded 100.7 MB
+Downloaded 134.2 MB
+Downloaded 142.6 MB
+Downloaded 151.0 MB
+Downloaded 159.4 MB
+Downloaded 167.8 MB
+Downloaded 176.2 MB
+Downloaded 184.5 MB
+Downloaded 192.9 MB
+Downloaded 209.7 MB
+Downloaded 234.9 MB
+Downloaded 260.0 MB
+Downloaded 285.2 MB
+Downloaded 327.2 MB
+{
+  "dataset": "MOSI",
+  "provider": "MMSA/thuiar",
+  "provider_readme": "https://github.com/thuiar/MMSA#2-datasets",
+  "source_url": "https://drive.google.com/uc?id=1VqjkYqcgUlggZVN7B3NpXwQ-BIWIXxkj&export=download",
+  "file_id": "1VqjkYqcgUlggZVN7B3NpXwQ-BIWIXxkj",
+  "expected_sha256": "d3994fd25681f9c7ad6e9c6596a6fe9b4beb85ff7d478ba978b124139002e5f9",
+  "acquired_at": "2026-11-15T18:18:19.081326+08:00",
+  "license_note": "Provider public feature download; dataset-specific usage terms still require review before publication.",
+  "bytes": 367257274,
+  "actual_sha256": "d3994fd25681f9c7ad6e9c6596a6fe9b4beb85ff7d478ba978b124139002e5f9",
+  "status": "downloaded_sha256_verified",
+  "path": "/root/expp/data/public/mosi/aligned_50.pkl"
+}

@@ -1,0 +1,20 @@
+$ .venv/bin/python -u scripts/plot_missing_geometry.py --output /root/expp/result/20261115_212157_441162_publication_missing_geometry_figure
+{
+  "figure_type": "input-mask illustration, not performance result",
+  "dataset": "mosi",
+  "split": "valid",
+  "sample_selection": "First validation sample in original order with at least 25 content positions; no model output used",
+  "id": "WKA5OygbEKI$_$13",
+  "content_positions": 33,
+  "requested_fraction": 0.4,
+  "requested_count_per_modality": 13,
+  "mask_seed": 20261115,
+  "panels": [
+    "Synchronous single block",
+    "Asynchronous single blocks",
+    "Synchronous multiple blocks",
+    "Synchronous random positions"
+  ],
+  "optimizer_updates": 0,
+  "test_evaluated": false
+}

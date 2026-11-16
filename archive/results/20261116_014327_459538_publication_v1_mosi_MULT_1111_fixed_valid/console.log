@@ -1,0 +1,50 @@
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261116_005850_465012_publication_v1_mosi_MULT_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261116_014327_459538_publication_v1_mosi_MULT_1111_fixed_valid
+MULT seed1111: 1/127 validation conditions
+MULT seed1111: 11/127 validation conditions
+MULT seed1111: 21/127 validation conditions
+MULT seed1111: 31/127 validation conditions
+MULT seed1111: 41/127 validation conditions
+MULT seed1111: 51/127 validation conditions
+MULT seed1111: 61/127 validation conditions
+MULT seed1111: 71/127 validation conditions
+MULT seed1111: 81/127 validation conditions
+MULT seed1111: 91/127 validation conditions
+MULT seed1111: 101/127 validation conditions
+MULT seed1111: 111/127 validation conditions
+MULT seed1111: 121/127 validation conditions
+MULT seed1111: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "MULT",
+  "seed": 1111,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 29,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261116_005850_465012_publication_v1_mosi_MULT_seed1111/checkpoints/best.pt",
+    "bytes": 442507871,
+    "sha256": "5ea8166f8d5d8662434b5d6afdc541e2514fc303a6ded71306fb78b2625a8223"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 8.493661880409897e-06,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.6920503700416543,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "historical_prediction_within_original_mixed_tolerance": true,
+  "historical_clean_mae_delta": 4.798954744700268e-08,
+  "canonical_independent_reload_max_delta": 0.0,
+  "canonical_independent_reload_state_bitwise_verified": true,
+  "numerical_replay_policy": "Independent strict state reload, predictions atol=rtol=1e-5. Historical in-training prediction discrepancy additionally audited; if outside original mixed tolerance, require max_abs<=1e-4, no sign changes, abs(MAE_delta)<=1e-5. Uniform for all methods; original failed records retained.",
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}

@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "attention_content_and_natural_observations",
+      "passed": true
+    },
+    {
+      "check": "zero_rate_preserves_every_original_tensor",
+      "passed": true
+    },
+    {
+      "check": "synthetic_targets_are_original_observed_content_only",
+      "passed": true
+    },
+    {
+      "check": "special_tokens_padding_and_attention_are_preserved",
+      "passed": true
+    },
+    {
+      "check": "floor_rounding_and_realized_rate_accounting",
+      "passed": true
+    },
+    {
+      "check": "fixed_masks_ignore_batch_order_and_batch_size",
+      "passed": true
+    },
+    {
+      "check": "observed_latents_are_preserved_exactly",
+      "passed": true
+    },
+    {
+      "check": "noncontent_features_do_not_affect_predictions",
+      "passed": true
+    },
+    {
+      "check": "masked_pooling_excludes_specials_and_padding",
+      "passed": true
+    },
+    {
+      "check": "natural_missingness_contributes_to_routing_uncertainty",
+      "passed": true
+    },
+    {
+      "check": "all_modalities_missing_and_empty_content_stay_finite",
+      "passed": true
+    },
+    {
+      "check": "logvariance_is_clamped",
+      "passed": true
+    },
+    {
+      "check": "clean_consistency_and_reconstruction_targets_stop_gradient",
+      "passed": true
+    },
+    {
+      "check": "variance_branches_receive_finite_nonzero_gradients",
+      "passed": true
+    },
+    {
+      "check": "loss_defensively_rejects_natural_missing_targets",
+      "passed": true
+    }
+  ],
+  "n_checks": 15,
+  "passed": 15,
+  "scope": "Constructed semantic checks with token embeddings; not a benchmark result or full BERT gradient test."
+}

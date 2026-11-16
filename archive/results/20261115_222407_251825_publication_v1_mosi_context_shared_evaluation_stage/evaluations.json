@@ -1,0 +1,50 @@
+{
+  "B0_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_222411_926823_publication_v1_mosi_B0_1111_fixed_valid"
+  },
+  "B2_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_223403_231916_publication_v1_mosi_B2_1111_fixed_valid"
+  },
+  "B3_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_225004_915739_publication_v1_mosi_B3_1111_fixed_valid"
+  },
+  "BZ_1111": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_230017_015899_publication_v1_mosi_BZ_1111_fixed_valid"
+  },
+  "B0_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_231023_403338_publication_v1_mosi_B0_1112_fixed_valid"
+  },
+  "B2_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_232032_932896_publication_v1_mosi_B2_1112_fixed_valid"
+  },
+  "B3_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_233125_022562_publication_v1_mosi_B3_1112_fixed_valid"
+  },
+  "BZ_1112": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_233920_884161_publication_v1_mosi_BZ_1112_fixed_valid"
+  },
+  "B0_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261115_235044_160864_publication_v1_mosi_B0_1113_fixed_valid"
+  },
+  "B2_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_000254_443900_publication_v1_mosi_B2_1113_fixed_valid"
+  },
+  "B3_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_001319_612259_publication_v1_mosi_B3_1113_fixed_valid"
+  },
+  "BZ_1113": {
+    "status": "succeeded",
+    "run_dir": "/root/expp/result/20261116_002143_813663_publication_v1_mosi_BZ_1113_fixed_valid"
+  }
+}

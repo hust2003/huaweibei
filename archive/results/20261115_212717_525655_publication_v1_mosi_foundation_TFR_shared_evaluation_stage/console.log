@@ -1,0 +1,349 @@
+$ .venv/bin/python -u scripts/run_publication_evaluations.py --training-stage result/20261115_205604_398774_publication_v1_mosi_foundation_three_seed_stage --training-stage result/20261115_211652_421043_publication_v1_mosi_TFR_three_seed_stage --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_212717_525655_publication_v1_mosi_foundation_TFR_shared_evaluation_stage
+Starting matched validation evaluation: LF_1111
+RUN_DIR=/root/expp/result/20261115_212721_094620_publication_v1_mosi_LF_1111_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_205609_909867_publication_v1_mosi_LF_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_212721_094620_publication_v1_mosi_LF_1111_fixed_valid
+LF seed1111: 1/127 validation conditions
+LF seed1111: 11/127 validation conditions
+LF seed1111: 21/127 validation conditions
+LF seed1111: 31/127 validation conditions
+LF seed1111: 41/127 validation conditions
+LF seed1111: 51/127 validation conditions
+LF seed1111: 61/127 validation conditions
+LF seed1111: 71/127 validation conditions
+LF seed1111: 81/127 validation conditions
+LF seed1111: 91/127 validation conditions
+LF seed1111: 101/127 validation conditions
+LF seed1111: 111/127 validation conditions
+LF seed1111: 121/127 validation conditions
+LF seed1111: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "LF",
+  "seed": 1111,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 14,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_205609_909867_publication_v1_mosi_LF_seed1111/checkpoints/best.pt",
+    "bytes": 440408397,
+    "sha256": "c97cbc62819f5c7abc56d1b0b45ba89bc2866836a8a97553da2010a437d10897"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 3.874301910400391e-06,
+  "test_evaluated": false,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_212721_094620_publication_v1_mosi_LF_1111_fixed_valid
+Starting matched validation evaluation: P0_1111
+RUN_DIR=/root/expp/result/20261115_212836_321475_publication_v1_mosi_P0_1111_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_210649_231440_publication_v1_mosi_P0_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_212836_321475_publication_v1_mosi_P0_1111_fixed_valid
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+P0 seed1111: 1/127 validation conditions
+P0 seed1111: 11/127 validation conditions
+P0 seed1111: 21/127 validation conditions
+P0 seed1111: 31/127 validation conditions
+P0 seed1111: 41/127 validation conditions
+P0 seed1111: 51/127 validation conditions
+P0 seed1111: 61/127 validation conditions
+P0 seed1111: 71/127 validation conditions
+P0 seed1111: 81/127 validation conditions
+P0 seed1111: 91/127 validation conditions
+P0 seed1111: 101/127 validation conditions
+P0 seed1111: 111/127 validation conditions
+P0 seed1111: 121/127 validation conditions
+P0 seed1111: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "P0",
+  "seed": 1111,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 19,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_210649_231440_publication_v1_mosi_P0_seed1111/checkpoints/best.pt",
+    "bytes": 482120863,
+    "sha256": "7ab4811b8974d2e9c65783fe929e379d2194f6d560ae66a77dfcf4734dceb0eb"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 4.172325134277344e-06,
+  "test_evaluated": false,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_212836_321475_publication_v1_mosi_P0_1111_fixed_valid
+Starting matched validation evaluation: TEXT_1112
+RUN_DIR=/root/expp/result/20261115_213006_389216_publication_v1_mosi_TEXT_1112_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_210849_322338_publication_v1_mosi_TEXT_seed1112/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_213006_389216_publication_v1_mosi_TEXT_1112_fixed_valid
+TEXT seed1112: 1/127 validation conditions
+TEXT seed1112: 11/127 validation conditions
+TEXT seed1112: 21/127 validation conditions
+TEXT seed1112: 31/127 validation conditions
+TEXT seed1112: 41/127 validation conditions
+TEXT seed1112: 51/127 validation conditions
+TEXT seed1112: 61/127 validation conditions
+TEXT seed1112: 71/127 validation conditions
+TEXT seed1112: 81/127 validation conditions
+TEXT seed1112: 91/127 validation conditions
+TEXT seed1112: 101/127 validation conditions
+TEXT seed1112: 111/127 validation conditions
+TEXT seed1112: 121/127 validation conditions
+TEXT seed1112: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "TEXT",
+  "seed": 1112,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 14,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_210849_322338_publication_v1_mosi_TEXT_seed1112/checkpoints/best.pt",
+    "bytes": 439321501,
+    "sha256": "c0d0e75f91306cedb8d69f461f3498347d2ed0dfed4057c3f6b5e232823ca9a8"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 2.6226043701171875e-06,
+  "test_evaluated": false,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_213006_389216_publication_v1_mosi_TEXT_1112_fixed_valid
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Starting matched validation evaluation: LF_1112
+RUN_DIR=/root/expp/result/20261115_213502_234095_publication_v1_mosi_LF_1112_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_212013_721666_publication_v1_mosi_LF_seed1112/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_213502_234095_publication_v1_mosi_LF_1112_fixed_valid
+LF seed1112: 1/127 validation conditions
+LF seed1112: 11/127 validation conditions
+LF seed1112: 21/127 validation conditions
+LF seed1112: 31/127 validation conditions
+LF seed1112: 41/127 validation conditions
+LF seed1112: 51/127 validation conditions
+LF seed1112: 61/127 validation conditions
+LF seed1112: 71/127 validation conditions
+LF seed1112: 81/127 validation conditions
+LF seed1112: 91/127 validation conditions
+LF seed1112: 101/127 validation conditions
+LF seed1112: 111/127 validation conditions
+LF seed1112: 121/127 validation conditions
+LF seed1112: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "LF",
+  "seed": 1112,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 24,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_212013_721666_publication_v1_mosi_LF_seed1112/checkpoints/best.pt",
+    "bytes": 440408397,
+    "sha256": "38c57cf6e0884d678505ea129b3b5a290a8ef49fe0d3358d54f5a5b59ab94da9"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 1.788139343310291e-06,
+  "test_evaluated": false,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_213502_234095_publication_v1_mosi_LF_1112_fixed_valid
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Starting matched validation evaluation: P0_1112
+RUN_DIR=/root/expp/result/20261115_214654_618626_publication_v1_mosi_P0_1112_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_212549_925899_publication_v1_mosi_P0_seed1112/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_214654_618626_publication_v1_mosi_P0_1112_fixed_valid
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+P0 seed1112: 1/127 validation conditions
+P0 seed1112: 11/127 validation conditions
+P0 seed1112: 21/127 validation conditions
+P0 seed1112: 31/127 validation conditions
+P0 seed1112: 41/127 validation conditions
+P0 seed1112: 51/127 validation conditions
+P0 seed1112: 61/127 validation conditions
+P0 seed1112: 71/127 validation conditions
+P0 seed1112: 81/127 validation conditions
+P0 seed1112: 91/127 validation conditions
+P0 seed1112: 101/127 validation conditions
+P0 seed1112: 111/127 validation conditions
+P0 seed1112: 121/127 validation conditions
+P0 seed1112: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "P0",
+  "seed": 1112,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 26,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_212549_925899_publication_v1_mosi_P0_seed1112/checkpoints/best.pt",
+    "bytes": 482120863,
+    "sha256": "ca1d7f6ad7fb2962fb6c706d09015f2e3ad49a55efccf33c1f757546c0371bf9"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 2.6226043701171875e-06,
+  "test_evaluated": false,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_214654_618626_publication_v1_mosi_P0_1112_fixed_valid
+Starting matched validation evaluation: TEXT_1113
+RUN_DIR=/root/expp/result/20261115_214805_843357_publication_v1_mosi_TEXT_1113_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_213453_183531_publication_v1_mosi_TEXT_seed1113/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_214805_843357_publication_v1_mosi_TEXT_1113_fixed_valid
+TEXT seed1113: 1/127 validation conditions
+TEXT seed1113: 11/127 validation conditions
+TEXT seed1113: 21/127 validation conditions
+TEXT seed1113: 31/127 validation conditions
+TEXT seed1113: 41/127 validation conditions
+TEXT seed1113: 51/127 validation conditions
+TEXT seed1113: 61/127 validation conditions
+TEXT seed1113: 71/127 validation conditions
+TEXT seed1113: 81/127 validation conditions
+TEXT seed1113: 91/127 validation conditions
+TEXT seed1113: 101/127 validation conditions
+TEXT seed1113: 111/127 validation conditions
+TEXT seed1113: 121/127 validation conditions
+TEXT seed1113: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "TEXT",
+  "seed": 1113,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 22,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_213453_183531_publication_v1_mosi_TEXT_seed1113/checkpoints/best.pt",
+    "bytes": 439321501,
+    "sha256": "40581eed81431a868f8f1c110a005e17cf11c52cb1dd37bdbbfde3c7a71e072a"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 1.9669532776434018e-06,
+  "test_evaluated": false,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_214805_843357_publication_v1_mosi_TEXT_1113_fixed_valid
+Starting matched validation evaluation: TFR_1111
+RUN_DIR=/root/expp/result/20261115_214913_805054_publication_v1_mosi_TFR_1111_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_211657_215409_publication_v1_mosi_TFR_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_214913_805054_publication_v1_mosi_TFR_1111_fixed_valid
+TFR seed1111: 1/127 validation conditions
+TFR seed1111: 11/127 validation conditions
+TFR seed1111: 21/127 validation conditions
+TFR seed1111: 31/127 validation conditions
+TFR seed1111: 41/127 validation conditions
+TFR seed1111: 51/127 validation conditions
+TFR seed1111: 61/127 validation conditions
+TFR seed1111: 71/127 validation conditions
+TFR seed1111: 81/127 validation conditions
+TFR seed1111: 91/127 validation conditions
+TFR seed1111: 101/127 validation conditions
+TFR seed1111: 111/127 validation conditions
+TFR seed1111: 121/127 validation conditions
+TFR seed1111: 127/127 validation conditions
+Traceback (most recent call last):
+  File "/root/expp/scripts/evaluate_publication.py", line 73, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/root/expp/scripts/evaluate_publication.py", line 61, in main
+    if replay_delta>1e-5: raise RuntimeError(f'Checkpoint replay exceeds GPU tolerance: {replay_delta}')
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Checkpoint replay exceeds GPU tolerance: 1.1682510375976562e-05
+RUN_STATUS=failed EXIT_CODE=1 RUN_DIR=/root/expp/result/20261115_214913_805054_publication_v1_mosi_TFR_1111_fixed_valid
+Traceback (most recent call last):
+  File "/root/expp/scripts/run_publication_evaluations.py", line 72, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/root/expp/scripts/run_publication_evaluations.py", line 64, in main
+    if child.wait()!=0: raise RuntimeError(f'Evaluation failed: {label}')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Evaluation failed: TFR_1111

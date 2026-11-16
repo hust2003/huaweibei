@@ -1,0 +1,4 @@
+modality,quantile,positions,variance,mse,quantile_defined
+audio,1,60288,1.0,0.8565661907196045,False
+text,1,62928,1.0,0.8877570629119873,False
+vision,1,59979,1.0,0.9133692383766174,False

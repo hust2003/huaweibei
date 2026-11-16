@@ -1,0 +1,13 @@
+numpy>=1.26
+pandas>=2.1
+openpyxl>=3.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+tqdm>=4.66
+transformers>=4.40
+huggingface-hub>=0.23
+safetensors>=0.4
+opencv-python>=4.9
+accelerate>=0.30
+tabulate>=0.9

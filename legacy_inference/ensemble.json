@@ -1,0 +1,42 @@
+{
+  "classification": {
+    "weights": [
+      0.8081894325623663,
+      0.1853838785158308,
+      0.006426688921802905
+    ],
+    "calibration": {
+      "class_multipliers": [
+        1.275,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "regression": {
+    "weights": [
+      0.005468794089771642,
+      0.5518858422778654,
+      0.44264536363236295
+    ],
+    "calibration": {
+      "scale": 0.91,
+      "bias": 0.044827517248588855
+    }
+  },
+  "seeds": [
+    1111,
+    1112,
+    1113
+  ],
+  "classification_checkpoints": [
+    "weights/seed_1111/best_classification.pt",
+    "weights/seed_1112/best_classification.pt",
+    "weights/seed_1113/best_classification.pt"
+  ],
+  "regression_checkpoints": [
+    "weights/seed_1111/best_regression.pt",
+    "weights/seed_1112/best_regression.pt",
+    "weights/seed_1113/best_regression.pt"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "total": 111597823,
+  "trainable": 111597823,
+  "bert": 109482240,
+  "note": "Stored parameters; not active FLOPs or timing."
+}

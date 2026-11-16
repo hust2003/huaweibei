@@ -1,0 +1,21 @@
+{
+  "status": "fixed_model_routing_interventions_completed",
+  "dataset": "mosi",
+  "split": "valid",
+  "seed": 1111,
+  "model_id": "B0",
+  "mask_seed": 20261115,
+  "conditions": 9,
+  "interventions": [
+    "original",
+    "zero",
+    "unit_missing_indicator",
+    "within_condition_shuffle",
+    "within_availability_bin_shuffle",
+    "condition_mean"
+  ],
+  "availability_bins": "floor(10 * observed_fraction + 1e-6), three-modal joint strata; singleton strata unchanged",
+  "optimizer_updates": 0,
+  "test_evaluated": false,
+  "scope": "Only last three router input slots change; encoder, imputation mean, inputs, weights and labels remain fixed. One deterministic shuffle per condition, descriptive only. Not a retrained architecture ablation."
+}

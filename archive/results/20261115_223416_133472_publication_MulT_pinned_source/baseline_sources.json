@@ -1,0 +1,11 @@
+[
+  {
+    "name": "MulT",
+    "repo": "yaohungt/Multimodal-Transformer",
+    "url": "https://github.com/yaohungt/Multimodal-Transformer",
+    "author_source_confirmed": true,
+    "executed": false,
+    "status": "source_staging_requires_review",
+    "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/repos/yaohungt/Multimodal-Transformer/git/trees/a670936824ee722c8494fd98d204977a1d663c7a?recursive=1"
+  }
+]

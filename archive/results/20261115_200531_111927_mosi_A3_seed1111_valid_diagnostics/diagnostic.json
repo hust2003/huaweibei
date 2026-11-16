@@ -1,0 +1,47 @@
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1111,
+  "ablation": "A3",
+  "learned_variance": true,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 9,
+  "elapsed_seconds": 129.07498986646533,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": 0.6577746163700972,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9726263880729675,
+      "mean_mse": 0.8057047128677368
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": 0.13285660433720714,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9690299034118652,
+      "mean_mse": 0.9304105043411255
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": 0.694240749663556,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9595108032226562,
+      "mean_mse": 0.9211475253105164
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}

@@ -1,0 +1,161 @@
+$ .venv/bin/python -u scripts/run_publication_evaluations.py --training-stage result/20261116_005847_498705_publication_v1_mosi_MulT_three_seed_stage --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261116_014324_539460_publication_v1_mosi_MulT_shared_evaluation_stage
+Starting matched validation evaluation: MULT_1111
+RUN_DIR=/root/expp/result/20261116_014327_459538_publication_v1_mosi_MULT_1111_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261116_005850_465012_publication_v1_mosi_MULT_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261116_014327_459538_publication_v1_mosi_MULT_1111_fixed_valid
+MULT seed1111: 1/127 validation conditions
+MULT seed1111: 11/127 validation conditions
+MULT seed1111: 21/127 validation conditions
+MULT seed1111: 31/127 validation conditions
+MULT seed1111: 41/127 validation conditions
+MULT seed1111: 51/127 validation conditions
+MULT seed1111: 61/127 validation conditions
+MULT seed1111: 71/127 validation conditions
+MULT seed1111: 81/127 validation conditions
+MULT seed1111: 91/127 validation conditions
+MULT seed1111: 101/127 validation conditions
+MULT seed1111: 111/127 validation conditions
+MULT seed1111: 121/127 validation conditions
+MULT seed1111: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "MULT",
+  "seed": 1111,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 29,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261116_005850_465012_publication_v1_mosi_MULT_seed1111/checkpoints/best.pt",
+    "bytes": 442507871,
+    "sha256": "5ea8166f8d5d8662434b5d6afdc541e2514fc303a6ded71306fb78b2625a8223"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 8.493661880409897e-06,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.6920503700416543,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "historical_prediction_within_original_mixed_tolerance": true,
+  "historical_clean_mae_delta": 4.798954744700268e-08,
+  "canonical_independent_reload_max_delta": 0.0,
+  "canonical_independent_reload_state_bitwise_verified": true,
+  "numerical_replay_policy": "Independent strict state reload, predictions atol=rtol=1e-5. Historical in-training prediction discrepancy additionally audited; if outside original mixed tolerance, require max_abs<=1e-4, no sign changes, abs(MAE_delta)<=1e-5. Uniform for all methods; original failed records retained.",
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261116_014327_459538_publication_v1_mosi_MULT_1111_fixed_valid
+Starting matched validation evaluation: MULT_1112
+RUN_DIR=/root/expp/result/20261116_014441_047397_publication_v1_mosi_MULT_1112_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261116_005850_474318_publication_v1_mosi_MULT_seed1112/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261116_014441_047397_publication_v1_mosi_MULT_1112_fixed_valid
+MULT seed1112: 1/127 validation conditions
+MULT seed1112: 11/127 validation conditions
+MULT seed1112: 21/127 validation conditions
+MULT seed1112: 31/127 validation conditions
+MULT seed1112: 41/127 validation conditions
+MULT seed1112: 51/127 validation conditions
+MULT seed1112: 61/127 validation conditions
+MULT seed1112: 71/127 validation conditions
+MULT seed1112: 81/127 validation conditions
+MULT seed1112: 91/127 validation conditions
+MULT seed1112: 101/127 validation conditions
+MULT seed1112: 111/127 validation conditions
+MULT seed1112: 121/127 validation conditions
+MULT seed1112: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "MULT",
+  "seed": 1112,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 30,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261116_005850_474318_publication_v1_mosi_MULT_seed1112/checkpoints/best.pt",
+    "bytes": 442507871,
+    "sha256": "e6f4da902dad80dd0ce4861449ba715e0c0a2fcfd4436e064f4e82d217c271ab"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 8.612871170085579e-06,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.7996858590481369,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "historical_prediction_within_original_mixed_tolerance": true,
+  "historical_clean_mae_delta": 2.057206162087155e-07,
+  "canonical_independent_reload_max_delta": 0.0,
+  "canonical_independent_reload_state_bitwise_verified": true,
+  "numerical_replay_policy": "Independent strict state reload, predictions atol=rtol=1e-5. Historical in-training prediction discrepancy additionally audited; if outside original mixed tolerance, require max_abs<=1e-4, no sign changes, abs(MAE_delta)<=1e-5. Uniform for all methods; original failed records retained.",
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261116_014441_047397_publication_v1_mosi_MULT_1112_fixed_valid
+Starting matched validation evaluation: MULT_1113
+RUN_DIR=/root/expp/result/20261116_014553_804909_publication_v1_mosi_MULT_1113_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261116_012330_023326_publication_v1_mosi_MULT_seed1113/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261116_014553_804909_publication_v1_mosi_MULT_1113_fixed_valid
+MULT seed1113: 1/127 validation conditions
+MULT seed1113: 11/127 validation conditions
+MULT seed1113: 21/127 validation conditions
+MULT seed1113: 31/127 validation conditions
+MULT seed1113: 41/127 validation conditions
+MULT seed1113: 51/127 validation conditions
+MULT seed1113: 61/127 validation conditions
+MULT seed1113: 71/127 validation conditions
+MULT seed1113: 81/127 validation conditions
+MULT seed1113: 91/127 validation conditions
+MULT seed1113: 101/127 validation conditions
+MULT seed1113: 111/127 validation conditions
+MULT seed1113: 121/127 validation conditions
+MULT seed1113: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "MULT",
+  "seed": 1113,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 23,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261116_012330_023326_publication_v1_mosi_MULT_seed1113/checkpoints/best.pt",
+    "bytes": 442507871,
+    "sha256": "736e39dd4ab1c7f5c9f77d2e2a19e80bb97d521ac6fcdfd3f717cdc8249c458c"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 7.867813110351562e-06,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.531620859038494,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "historical_prediction_within_original_mixed_tolerance": true,
+  "historical_clean_mae_delta": -7.697848769527837e-08,
+  "canonical_independent_reload_max_delta": 0.0,
+  "canonical_independent_reload_state_bitwise_verified": true,
+  "numerical_replay_policy": "Independent strict state reload, predictions atol=rtol=1e-5. Historical in-training prediction discrepancy additionally audited; if outside original mixed tolerance, require max_abs<=1e-4, no sign changes, abs(MAE_delta)<=1e-5. Uniform for all methods; original failed records retained.",
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261116_014553_804909_publication_v1_mosi_MULT_1113_fixed_valid
+All 3 shared-mask publication validation runs completed.

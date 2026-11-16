@@ -1,0 +1,29 @@
+{
+  "status": "smoke_only",
+  "evaluation_object": "single_checkpoint_uncalibrated",
+  "split": "valid",
+  "n": 8,
+  "available_validation_n": 728,
+  "checkpoint": "/root/expp/legacy_inference/weights/seed_1111/best_joint.pt",
+  "data": "/root/expp/data/competition_aligned_50.pkl",
+  "elapsed_seconds": 0.29556750506162643,
+  "metrics": {
+    "accuracy": 0.5,
+    "macro_f1": 0.41904761904761906,
+    "weighted_f1": 0.4214285714285714,
+    "mae": 0.7094902470707893,
+    "pearson": 0.7187242994513839
+  },
+  "seed": 1111,
+  "checkpoint_epoch": 8,
+  "parameter_count": 346245375,
+  "peak_gpu_memory_bytes": 1414453760,
+  "expected_historical_metrics": {
+    "accuracy": 0.6497252747252747,
+    "macro_f1": 0.625325029649017,
+    "weighted_f1": 0.648492903791714,
+    "mae": 0.6183947159762873,
+    "pearson": 0.7130809209410696
+  },
+  "note": "Compare only after confirming checkpoint identity and complete dataset. This is not the calibrated ensemble."
+}

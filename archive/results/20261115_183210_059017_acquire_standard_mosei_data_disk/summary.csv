@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_183210_059017_acquire_standard_mosei_data_disk,succeeded,,,none,public_dataset_acquisition,1174.4603276252747,0,162c22ea5e342b2abf507b293e23e4875c3b0ef525790b54a8b81774d1a70b73

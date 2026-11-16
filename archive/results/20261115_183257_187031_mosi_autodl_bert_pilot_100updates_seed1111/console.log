@@ -1,0 +1,50 @@
+$ .venv/bin/python -u scripts/pilot_research.py --dataset mosi --data data/public/mosi/aligned_50.pkl --pretrained-model data/pretrained/bert-large-uncased --updates 100 --output /root/expp/result/20261115_183257_187031_mosi_autodl_bert_pilot_100updates_seed1111
+Loading independent research model: original_pretrained_public_pipeline_pilot
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+updates=0/100 attempts=1 loss=3.58033 seconds=1.462 skipped=True
+updates=0/100 attempts=2 loss=3.61013 seconds=0.790 skipped=True
+Full BERT gradient checks passed
+updates=1/100 attempts=3 loss=3.95165 seconds=0.841 skipped=False
+updates=10/100 attempts=12 loss=3.11673 seconds=0.784 skipped=False
+updates=10/100 attempts=13 loss=2.83312 seconds=0.755 skipped=True
+updates=16/100 attempts=20 loss=2.99758 seconds=0.761 skipped=True
+updates=20/100 attempts=24 loss=2.99865 seconds=0.688 skipped=False
+updates=24/100 attempts=29 loss=3.85039 seconds=0.849 skipped=True
+updates=30/100 attempts=35 loss=2.15661 seconds=0.682 skipped=False
+updates=40/100 attempts=45 loss=2.97177 seconds=0.818 skipped=False
+updates=50/100 attempts=55 loss=2.71938 seconds=0.542 skipped=False
+updates=60/100 attempts=65 loss=2.11056 seconds=0.556 skipped=False
+updates=70/100 attempts=75 loss=3.21180 seconds=0.532 skipped=False
+updates=80/100 attempts=85 loss=2.47686 seconds=0.544 skipped=False
+updates=90/100 attempts=95 loss=2.94566 seconds=0.573 skipped=False
+updates=100/100 attempts=105 loss=2.16601 seconds=0.557 skipped=False
+{
+  "status": "pipeline_pilot_passed",
+  "evaluation_object": "public_original_pretrained_pipeline_pilot",
+  "dataset": "mosi",
+  "split": "train",
+  "seed": 1111,
+  "mask_seed": 20261115,
+  "completed_updates": 100,
+  "attempts": 105,
+  "microbatches": 420,
+  "samples_seen": 3352,
+  "batch_size": 8,
+  "grad_accum": 4,
+  "training_seconds": 67.5895037278533,
+  "seconds_per_update_excluding_first_two": 0.6252872928672907,
+  "peak_gpu_memory_allocated_bytes": 3960601600,
+  "peak_gpu_memory_reserved_bytes": 4139778048,
+  "parameters": 346223703,
+  "trainable_parameters": 163286103,
+  "first_10_mean_loss": 3.8345196425914763,
+  "last_10_mean_loss": 2.4030114665627478,
+  "upper_bert_parameter_max_abs_delta_on_probe": 0.00019758939743041992,
+  "frozen_embedding_probe_unchanged": true,
+  "estimated_40_epoch_training_hours_excluding_validation_and_checkpoint_io": 0.284853100083988,
+  "estimate_scope": "Extrapolated from this pipeline pilot at max missing rate 0.2; not a measured full training run.",
+  "initialization_checkpoint": null,
+  "original_pretrained_model": "/root/autodl-tmp/expp/data/pretrained/bert-large-uncased",
+  "note": "No validation/test performance claim; fixed constant learning rates; not a full formal benchmark run."
+}

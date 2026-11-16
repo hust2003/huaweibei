@@ -1,0 +1,29 @@
+{
+  "metrics": {
+    "accuracy": 0.6689560439560439,
+    "macro_f1": 0.6441163972187981,
+    "weighted_f1": 0.6642342544941996,
+    "mae": 0.5261446601160092,
+    "pearson": 0.7330294054782406
+  },
+  "classification_calibration": {
+    "score": 1.313072441174842,
+    "class_multipliers": [
+      1.275,
+      1.0,
+      1.0
+    ]
+  },
+  "regression_calibration": {
+    "score": 0.5576478521062375,
+    "scale": 0.91,
+    "bias": 0.044827517248588855,
+    "metrics": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "mae": 0.5261446601160092,
+      "pearson": 0.7330294054782406
+    }
+  }
+}

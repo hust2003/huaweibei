@@ -1,0 +1,35 @@
+{
+  "common_initialization_bitwise_equal": true,
+  "zero_context_matches_pointwise_imputer_exactly": true,
+  "imputer_ignores_unobserved_latent_values": true,
+  "observed_latents_retained_exactly": true,
+  "context_logvar_variability_inside_synchronous_holes": {
+    "text": 4.881112090515671e-06,
+    "audio": 5.7676843425724655e-06,
+    "vision": 1.3150909126125043e-06
+  },
+  "pointwise_logvar_variability_same_holes": {
+    "text": 8.5159153961008e-18,
+    "audio": 0.0,
+    "vision": 1.513940533244156e-17
+  },
+  "pointwise_logvars_exactly_constant": {
+    "text": true,
+    "audio": true,
+    "vision": true
+  },
+  "variance_note": "Floating variance reduction can return tiny nonzero values even for bitwise constant inputs; constancy is checked directly.",
+  "all_missing_finite": true,
+  "real_BERT_amp_gradients": {
+    "bert.embeddings.word_embeddings.weight": 4.760578155517578,
+    "context_attention.in_proj_weight": 3.4522132873535156,
+    "context_to_condition.text.weight": 2.1319048404693604,
+    "imp_t.net.3.weight": 3.1004669666290283,
+    "router.4.weight": 0.1284894049167633
+  },
+  "checkpoint_state_bitwise_equal": true,
+  "checkpoint_prediction_max_delta": 1.7881393432617188e-07,
+  "optimizer_updates": 0,
+  "test_evaluated": false,
+  "scope": "Architecture semantic validation only. Nonconstant variance and nonzero gradients do not establish calibration, useful routing, or better sentiment accuracy."
+}

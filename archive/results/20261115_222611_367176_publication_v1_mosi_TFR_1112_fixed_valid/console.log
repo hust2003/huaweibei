@@ -1,0 +1,23 @@
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_214710_013761_publication_v1_mosi_TFR_seed1112/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_222611_367176_publication_v1_mosi_TFR_1112_fixed_valid
+TFR seed1112: 1/127 validation conditions
+TFR seed1112: 11/127 validation conditions
+TFR seed1112: 21/127 validation conditions
+TFR seed1112: 31/127 validation conditions
+TFR seed1112: 41/127 validation conditions
+TFR seed1112: 51/127 validation conditions
+TFR seed1112: 61/127 validation conditions
+TFR seed1112: 71/127 validation conditions
+TFR seed1112: 81/127 validation conditions
+TFR seed1112: 91/127 validation conditions
+TFR seed1112: 101/127 validation conditions
+TFR seed1112: 111/127 validation conditions
+TFR seed1112: 121/127 validation conditions
+TFR seed1112: 127/127 validation conditions
+Traceback (most recent call last):
+  File "/root/expp/scripts/evaluate_publication.py", line 108, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/root/expp/scripts/evaluate_publication.py", line 92, in main
+    if not np.allclose(actual,reference,atol=1e-5,rtol=1e-5): raise RuntimeError(f'Checkpoint replay exceeds mixed GPU tolerance: {replay_delta}, scaled={scaled}')
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Checkpoint replay exceeds mixed GPU tolerance: 1.4424324035616776e-05, scaled=1.2434832581462345

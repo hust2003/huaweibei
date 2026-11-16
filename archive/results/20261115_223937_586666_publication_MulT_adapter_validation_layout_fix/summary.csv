@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_223937_586666_publication_MulT_adapter_validation_layout_fix,succeeded,,,train,engineering_external_adapter_check,21.1187983751297,0,76b6c4f94a5f3dff2bf262dcd948b20bbd67fa6748a6a66a1cabfe0593721582

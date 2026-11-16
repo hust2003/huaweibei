@@ -1,0 +1,169 @@
+{
+  "status": "source_materials_audited",
+  "root": "/root/autodl-tmp/sum",
+  "files": 244,
+  "bytes": 838755933,
+  "matched_references": [
+    {
+      "source": "/root/autodl-tmp/sum/Multimodal_MSA_Codex_Handoff.md",
+      "reference": "/root/expp/references/Multimodal_MSA_Codex_Handoff.md",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/E26104870011.pdf",
+      "reference": "/root/expp/references/E26104870011.pdf",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/E26104870011.docx",
+      "reference": "/root/expp/references/E26104870011.docx",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/s00530-026-02705-z.pdf",
+      "reference": "/root/expp/references/s00530-026-02705-z.pdf",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/__init__.py",
+      "reference": "/root/expp/legacy_training/src/__init__.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/checkpoint.py",
+      "reference": "/root/expp/legacy_training/src/checkpoint.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/data.py",
+      "reference": "/root/expp/legacy_training/src/data.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/ensemble.py",
+      "reference": "/root/expp/legacy_training/src/ensemble.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/explain.py",
+      "reference": "/root/expp/legacy_training/src/explain.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/losses.py",
+      "reference": "/root/expp/legacy_training/src/losses.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/metrics.py",
+      "reference": "/root/expp/legacy_training/src/metrics.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/missing.py",
+      "reference": "/root/expp/legacy_training/src/missing.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/model.py",
+      "reference": "/root/expp/legacy_training/src/model.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/trainer.py",
+      "reference": "/root/expp/legacy_training/src/trainer.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/utils.py",
+      "reference": "/root/expp/legacy_training/src/utils.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/video_utils.py",
+      "reference": "/root/expp/legacy_training/src/video_utils.py",
+      "identical": true
+    },
+    {
+      "source": "/root/autodl-tmp/sum/代码/src/visualization.py",
+      "reference": "/root/expp/legacy_training/src/visualization.py",
+      "identical": true
+    }
+  ],
+  "incomplete_archives": [
+    {
+      "path": "代码/华为杯E题_完整版附件/weights/seed_1111/best_classification.pt",
+      "bytes": 151027712,
+      "mtime_ns": 1794741878310312752,
+      "sha256": "93b692b95d0a30e100c8a5277d0bd22ba41d517b4a34ef3a8527d87502ff4c49",
+      "stable_during_read": true,
+      "zip_complete": false
+    },
+    {
+      "path": "代码/华为杯E题_完整版附件/weights/seed_1111/best_joint.pt",
+      "bytes": 36192256,
+      "mtime_ns": 1794741882125865399,
+      "sha256": "3e4e799540d1cf9d2128816733dfe2ec2441becccd60fa538c27db52ac76299e",
+      "stable_during_read": true,
+      "zip_complete": false
+    },
+    {
+      "path": "代码/华为杯E题_完整版附件/weights/seed_1111/best_regression.pt",
+      "bytes": 28639232,
+      "mtime_ns": 1794741885273496958,
+      "sha256": "e54095d57e9f3b68ce3b5df2bab36530756041020b75ea10f0129ecc9035427e",
+      "stable_during_read": true,
+      "zip_complete": false
+    },
+    {
+      "path": "代码/华为杯E题_完整版附件/weights/seed_1112/best_classification.pt",
+      "bytes": 28540928,
+      "mtime_ns": 1794741888677099154,
+      "sha256": "9a9ac902717b2fdbbc543d42d1055d9d8178406843e3585261947b4ddef20b9c",
+      "stable_during_read": true,
+      "zip_complete": false
+    },
+    {
+      "path": "代码/华为杯E题_完整版附件/weights/seed_1112/best_joint.pt",
+      "bytes": 25624576,
+      "mtime_ns": 1794741891784736482,
+      "sha256": "205f1d31b0f6c4953550dc9140f6999b2130017a03c9b3b5612437884ced0a70",
+      "stable_during_read": true,
+      "zip_complete": false
+    },
+    {
+      "path": "代码/华为杯E题_完整版附件/weights/seed_1112/best_regression.pt",
+      "bytes": 60014592,
+      "mtime_ns": 1794741897664051756,
+      "sha256": "fa76c36d92a8df1f98732fe09abce7100d304c35ba72a3f57a0d1abea007cbcf",
+      "stable_during_read": true,
+      "zip_complete": false
+    },
+    {
+      "path": "代码/华为杯E题_完整版附件/weights/seed_1113/best_classification.pt",
+      "bytes": 33357824,
+      "mtime_ns": 1794741901487607430,
+      "sha256": "c54d5e1aa57fa1264f83cf0ef2d48c070c01bf240f7bd317ee42643eea9dadef",
+      "stable_during_read": true,
+      "zip_complete": false
+    },
+    {
+      "path": "代码/华为杯E题_完整版附件/weights/seed_1113/best_joint.pt",
+      "bytes": 21495808,
+      "mtime_ns": 1794741904011314567,
+      "sha256": "00a41aee948bac6172b06ee0ce8899d5eb9a58d1e78e54ea5c9b17fd7e741d53",
+      "stable_during_read": true,
+      "zip_complete": false
+    },
+    {
+      "path": "代码/华为杯E题_完整版附件/weights/seed_1113/best_regression.pt",
+      "bytes": 16809984,
+      "mtime_ns": 1794741906107071627,
+      "sha256": "2e484ba6ef9fceecfc5b8235a8f6f51d4822f4a7744bd1935c2259eac3ed137f",
+      "stable_during_read": true,
+      "zip_complete": false
+    }
+  ],
+  "unstable_files": [],
+  "note": "Incomplete supplied historical weights are preserved and not used for inference/training. Public research uses original AutoDL pretrained BERT."
+}

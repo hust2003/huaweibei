@@ -1,0 +1,47 @@
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1112,
+  "ablation": "A2",
+  "learned_variance": false,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 7,
+  "elapsed_seconds": 115.27883196994662,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": null,
+      "learned_variance": false,
+      "spearman_defined": false,
+      "coverage_95": 0.9636358022689819,
+      "mean_mse": 0.8378710150718689
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": null,
+      "learned_variance": false,
+      "spearman_defined": false,
+      "coverage_95": 0.9541431069374084,
+      "mean_mse": 0.9634669423103333
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": null,
+      "learned_variance": false,
+      "spearman_defined": false,
+      "coverage_95": 0.9661825895309448,
+      "mean_mse": 0.8500478267669678
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}

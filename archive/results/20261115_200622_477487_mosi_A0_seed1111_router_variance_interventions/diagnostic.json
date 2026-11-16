@@ -1,0 +1,17 @@
+{
+  "status": "fixed_model_routing_interventions_completed",
+  "dataset": "mosi",
+  "split": "valid",
+  "seed": 1111,
+  "mask_seed": 20261115,
+  "conditions": 9,
+  "interventions": [
+    "original",
+    "zero",
+    "unit_missing_indicator",
+    "within_condition_shuffle"
+  ],
+  "optimizer_updates": 0,
+  "test_evaluated": false,
+  "scope": "Only last three router input slots change; encoder, imputation mean, inputs, weights and labels remain fixed. One deterministic shuffle per condition, descriptive only. Not retrained ablation A3."
+}

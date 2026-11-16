@@ -1,0 +1,32 @@
+$ .venv/bin/python -u scripts/evaluate_publication.py --checkpoint result/20261115_211657_215409_publication_v1_mosi_TFR_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --reuse-completed result/20261115_214913_805054_publication_v1_mosi_TFR_1111_fixed_valid --output /root/expp/result/20261115_220814_074929_publication_v1_mosi_TFR_1111_fixed_valid_reaudited
+Re-audited complete preserved predictions and all condition metrics: /root/autodl-tmp/expp/result/20261115_214913_805054_publication_v1_mosi_TFR_1111_fixed_valid
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "TFR",
+  "seed": 1111,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 10,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_211657_215409_publication_v1_mosi_TFR_seed1111/checkpoints/best.pt",
+    "bytes": 441927081,
+    "sha256": "e68650ceb8e4fd0ad4cd1f99a311c2015eb5aec050b39562d6c3b1646015da1e"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 1.1682510375976562e-05,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.41184191226436695,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "reused_complete_predictions_from": "/root/autodl-tmp/expp/result/20261115_214913_805054_publication_v1_mosi_TFR_1111_fixed_valid",
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}

@@ -1,0 +1,66 @@
+$ .venv/bin/python -u scripts/diagnose_research.py --checkpoint result/20261115_210649_231440_publication_v1_mosi_P0_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_223910_878419_publication_v1_mosi_P0_seed1111_uncertainty_diagnostics_corrected_path
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Diagnosed 1/127 conditions; current=clean
+Diagnosed 11/127 conditions; current=single_block_A_40
+Diagnosed 21/127 conditions; current=single_block_TA_20
+Diagnosed 31/127 conditions; current=single_block_TV_60
+Diagnosed 41/127 conditions; current=single_block_TAV_40
+Diagnosed 51/127 conditions; current=multi_block_A_20
+Diagnosed 61/127 conditions; current=multi_block_V_60
+Diagnosed 71/127 conditions; current=multi_block_TV_40
+Diagnosed 81/127 conditions; current=multi_block_TAV_20
+Diagnosed 91/127 conditions; current=random_positions_T_60
+Diagnosed 101/127 conditions; current=random_positions_V_40
+Diagnosed 111/127 conditions; current=random_positions_TV_20
+Diagnosed 121/127 conditions; current=random_positions_AV_60
+Diagnosed 127/127 conditions; current=random_positions_TAV_60
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1111,
+  "ablation": "A0",
+  "model_id": "P0",
+  "protocol_id": "publication_v1",
+  "learned_variance": true,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 19,
+  "elapsed_seconds": 92.45941611751914,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": 0.7309020614320667,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9797852635383606,
+      "mean_mse": 0.5137802958488464
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": 0.6026189744986523,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9790257215499878,
+      "mean_mse": 0.7805712819099426
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": 0.633194439175344,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9634019136428833,
+      "mean_mse": 0.6612454056739807
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}

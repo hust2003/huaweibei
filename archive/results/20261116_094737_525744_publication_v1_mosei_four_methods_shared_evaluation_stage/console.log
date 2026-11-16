@@ -1,0 +1,19 @@
+$ .venv/bin/python -u scripts/run_publication_evaluations.py --training-stage result/20261116_015516_772463_publication_v1_mosei_core_four_methods_three_seed_stage --mask-dir result/20261116_015101_719900_publication_v1_mosei_valid_fixed_masks --output /root/expp/result/20261116_094737_525744_publication_v1_mosei_four_methods_shared_evaluation_stage
+Starting matched validation evaluation: LF_1111
+RUN_DIR=/root/expp/result/20261116_094740_574958_publication_v1_mosei_LF_1111_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261116_015519_693966_publication_v1_mosei_LF_seed1111/checkpoints/best.pt --mask-dir result/20261116_015101_719900_publication_v1_mosei_valid_fixed_masks --output /root/expp/result/20261116_094740_574958_publication_v1_mosei_LF_1111_fixed_valid
+LF seed1111: 1/127 validation conditions
+LF seed1111: 11/127 validation conditions
+LF seed1111: 21/127 validation conditions
+LF seed1111: 31/127 validation conditions
+LF seed1111: 41/127 validation conditions
+LF seed1111: 51/127 validation conditions
+LF seed1111: 61/127 validation conditions
+LF seed1111: 71/127 validation conditions
+LF seed1111: 81/127 validation conditions
+Traceback (most recent call last):
+  File "/root/expp/scripts/run_recorded.py", line 142, in main
+    for line in child.stdout:
+  File "/root/expp/scripts/run_recorded.py", line 106, in interrupted
+    raise KeyboardInterrupt(f"signal {signum}")
+KeyboardInterrupt: signal 2

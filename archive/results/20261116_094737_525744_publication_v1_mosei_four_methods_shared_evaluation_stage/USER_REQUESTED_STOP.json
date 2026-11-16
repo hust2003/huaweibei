@@ -1,0 +1,6 @@
+{
+  "user_requested": "Stop experiments due to quota limits; archive conversation, code and results to GitHub without large weights/data",
+  "requested_at_utc": "2026-11-16T01:57:44.754209+00:00",
+  "automatic_followup_summary_cancelled": true,
+  "resume_requires_explicit_user_instruction": true
+}

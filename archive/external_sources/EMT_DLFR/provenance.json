@@ -1,0 +1,292 @@
+{
+  "name": "EMT_DLFR",
+  "repo": "sunlicai/EMT-DLFR",
+  "url": "https://github.com/sunlicai/EMT-DLFR",
+  "author_source_confirmed": true,
+  "executed": false,
+  "commit": "e4216215565292360e9c3fc43c8cd6e127df19c2",
+  "branch": "master",
+  "license": "MIT",
+  "status": "source_staged_not_executed",
+  "path": "/root/autodl-tmp/expp/data/external/baselines/EMT_DLFR",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1066,
+      "sha256": "6dd6c38a022809d8c4e1ab466922b390e4a5d29526c7e4a6ab2001b7386f0a2d",
+      "git_blob_sha1": "da34390abaabfd41ec03a343c43ad782dc369cc7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5780,
+      "sha256": "e7ac900781729f51e0c89980186b1a4758cc6f923791564b4e5115a37c760859",
+      "git_blob_sha1": "85197fb9c4f978d80fc0e545e1908ef350ea9934"
+    },
+    {
+      "path": "config/config_regression.py",
+      "bytes": 27196,
+      "sha256": "8194b7288077d5206b38fcd0449d6b3b72a62f7a258b3752569c580a375a3d77",
+      "git_blob_sha1": "4f6d2716dc23cedb0214f88ebf886acf249d7b9d"
+    },
+    {
+      "path": "config/get_data_root.py",
+      "bytes": 107,
+      "sha256": "cbd53f6e3308c6042827079d3521f306a4d85f8ebbace4212d8713afe8d2b824",
+      "git_blob_sha1": "c97ec537942abb12431293bbb432531beaddffc8"
+    },
+    {
+      "path": "data/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/load_data.py",
+      "bytes": 9832,
+      "sha256": "469cd2491a2d515679fc899270115275552b19ee20b42217950dfdd515fd4388",
+      "git_blob_sha1": "4710309453ea797c5499f73ed665c0f221a587ae"
+    },
+    {
+      "path": "environment.yml",
+      "bytes": 5700,
+      "sha256": "d2c7a5d64c0ca4f8401ef5c9eea1ac2fec2f15144a4847ae56674243634212b6",
+      "git_blob_sha1": "512dd33d57749609d575230853b025e9935ddaf3"
+    },
+    {
+      "path": "models/AMIO.py",
+      "bytes": 653,
+      "sha256": "2bfe83f5049cea84ba92d07ba0acded5ead897f1fd2f8e66cacd33f161c33d6f",
+      "git_blob_sha1": "8bebd0120963f1af75cfe1c87526f1bf9acc0e9a"
+    },
+    {
+      "path": "models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "models/baselines/MULT.py",
+      "bytes": 6729,
+      "sha256": "4de85d852d16d5e4a63d25bfcd5d5176465fb1c015558ae6d54c7e50061043ea",
+      "git_blob_sha1": "b58534349dbfe80b314dcfe1df6a169f07ffa948"
+    },
+    {
+      "path": "models/baselines/__init__.py",
+      "bytes": 59,
+      "sha256": "1f005e5064e2a1e3d0456bfd0e06bd1b12609cb6207528025267d9c7a35375cb",
+      "git_blob_sha1": "2bfbe203a8fbd413d56a5b23ab74bc5b92a0a1ec"
+    },
+    {
+      "path": "models/missingTask/EMT_DLFR.py",
+      "bytes": 10537,
+      "sha256": "5617487cbbe6a7b65749dbcfac568cfe8c5ea0632df5d5bace9b8dfa956935e4",
+      "git_blob_sha1": "deda697224c626d3c170e0100814afb15242adbd"
+    },
+    {
+      "path": "models/missingTask/TFR_NET/__init__.py",
+      "bytes": 52,
+      "sha256": "f6df144e593f75c427db157146c203cf76de07759bcb0b6df06b348b083c17df",
+      "git_blob_sha1": "c99bbaa5ee3d9a88f000c7bee011a39a972473c2"
+    },
+    {
+      "path": "models/missingTask/TFR_NET/alignment.py",
+      "bytes": 7496,
+      "sha256": "1f1c02786967685c4072e42c0da58b0b6d249514c1ec8f42f684c4dac18a5ce6",
+      "git_blob_sha1": "afb043dc8275487f09662c5e3449a99efb4d222d"
+    },
+    {
+      "path": "models/missingTask/TFR_NET/fusion.py",
+      "bytes": 9715,
+      "sha256": "25fb059d3cc93b4d10415a55883811abdafe576a90deab6b57a5ff0b0e490262",
+      "git_blob_sha1": "46a7682a809acaf7c2c2ac498679e17a5c04b803"
+    },
+    {
+      "path": "models/missingTask/TFR_NET/generator.py",
+      "bytes": 3200,
+      "sha256": "329aaffec1b20d11a076e4d7c8dc61b58e2fa03f698bcef022e9c838120175df",
+      "git_blob_sha1": "b4316ad7e2a3091e09fe57c915ab4e04ccf2c40d"
+    },
+    {
+      "path": "models/missingTask/TFR_NET/model.py",
+      "bytes": 5905,
+      "sha256": "f27aeaa82340c434209c32b53791d6d2a52b120cce12733a89dfd29ce4dd4b00",
+      "git_blob_sha1": "19229fe616fcd53396e7ea41dea7c65b905d798e"
+    },
+    {
+      "path": "models/missingTask/__init__.py",
+      "bytes": 130,
+      "sha256": "37a484375f4fe1452b98ce1afd8a9057e2fedd447c1d639ed89d8fd231db1cd2",
+      "git_blob_sha1": "b6ed9d4de1fdf7d33cce630cb1f0b591debc0abf"
+    },
+    {
+      "path": "models/subNets/AlignNets.py",
+      "bytes": 4805,
+      "sha256": "db37dea15db3f9515202c0ba0e9d5190a115aaff34b26d6c5fdd123ba97c4985",
+      "git_blob_sha1": "1cd95e32cfbd360216496d9ae379434513d2b6bd"
+    },
+    {
+      "path": "models/subNets/BertTextEncoder.py",
+      "bytes": 2596,
+      "sha256": "6813ec1ebcd7ceee279eeeb0399fca7d7020002bcc9ed24c6e32c2d54c25d0d4",
+      "git_blob_sha1": "21dbc43e3d9000921dea032619e26378f268cb92"
+    },
+    {
+      "path": "models/subNets/EMT.py",
+      "bytes": 11061,
+      "sha256": "204b28ad69245d879231b98f48d43db600f87efa6e57cd73df321f525b5f2d28",
+      "git_blob_sha1": "af8696bbd71ac6f6cc1001f6fef73531b22d0396"
+    },
+    {
+      "path": "models/subNets/FeatureNets.py",
+      "bytes": 2514,
+      "sha256": "2791b8ec93f28aa6edaa2d2cd62e9e08dff583bb19894756a2666da941b5cf66",
+      "git_blob_sha1": "3ccf29bb22e5f7702c6c9328f93d73052bd6914c"
+    },
+    {
+      "path": "models/subNets/Identity.py",
+      "bytes": 391,
+      "sha256": "7872bbdabb2311ae54b899a74c4fb48f146125051f953effa20e14ec37a1f715",
+      "git_blob_sha1": "cd102c00b5b421b9ab6d79a073aee15367ec24fb"
+    },
+    {
+      "path": "models/subNets/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "models/subNets/position_embedding.py",
+      "bytes": 1189,
+      "sha256": "7010984f28c8b05327230ba83f2dd588f663b8bf3aa33a5948e9c2ae744f3244",
+      "git_blob_sha1": "d2d4aad6ada029b6bd4538fb217eab3f6a88058b"
+    },
+    {
+      "path": "models/subNets/transformers_encoder/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "models/subNets/transformers_encoder/multihead_attention.py",
+      "bytes": 6208,
+      "sha256": "4b22bbf746e3f2d56668089fe49ad9e4dccde6c3e80dda3a7dadfb3895942021",
+      "git_blob_sha1": "dc118ce8e22e4c9016858ac99a7ef93a5a0e6801"
+    },
+    {
+      "path": "models/subNets/transformers_encoder/position_embedding.py",
+      "bytes": 3669,
+      "sha256": "901b16475d2d9f05555b2d1b331aec4943efa1ec65a1076c97d6ba39edc38322",
+      "git_blob_sha1": "c0bd7af0cfc73e55b19ea66fc2a2f6aa862059c0"
+    },
+    {
+      "path": "models/subNets/transformers_encoder/transformer.py",
+      "bytes": 8414,
+      "sha256": "5f5951c4bdc1dbdceb07f7dd6d9d1818a36c4691db44b3dcf1cb3d54529bd9ed",
+      "git_blob_sha1": "cef8b878b736c69e0d3fa8630c00b2f5ec9fba64"
+    },
+    {
+      "path": "preprocess/normalize_sims.py",
+      "bytes": 1709,
+      "sha256": "f88f74a9b5bf6425266b218cbbd6e0f645c31548a1f086231d76af7f7c871097",
+      "git_blob_sha1": "b16a01c6bf02523e50a98845bd5c1ba68750c2dd"
+    },
+    {
+      "path": "run.py",
+      "bytes": 9885,
+      "sha256": "eb39327b3e5aa1d8f3fe3f66a895c802f03cbab60fa68c8c8f152b2733a52987",
+      "git_blob_sha1": "12d48021aff765f25900b00b52cd9e0e49de8a1a"
+    },
+    {
+      "path": "run_once.py",
+      "bytes": 11180,
+      "sha256": "31dddcfe1147d5ddaf05430ff1c978909d5f194e617b30cade90bddf794254ff",
+      "git_blob_sha1": "fd6df3ca29766a272cda29ab2654019a323e3443"
+    },
+    {
+      "path": "scripts/mosei/run_once.sh",
+      "bytes": 286,
+      "sha256": "3bcfb1f1d9af3a3bbbff7a86971a25ff164299c3a9af1e86bc4694bd34c23ee4",
+      "git_blob_sha1": "2263fe85bbfc37952a5878a03019f16d6109ab66"
+    },
+    {
+      "path": "scripts/mosi/run.sh",
+      "bytes": 233,
+      "sha256": "c32db2934ea69a2f6c383f6d9d912b0197cc35e4359246d14b48f4923b36581d",
+      "git_blob_sha1": "8e071f62ca4f546ae3114f82d604b64b29db50d4"
+    },
+    {
+      "path": "scripts/mosi/run_once.sh",
+      "bytes": 273,
+      "sha256": "48a41114ba316b7ed650b051c2731997a9a49acf5434ff06baa15dc12230455f",
+      "git_blob_sha1": "fa33423ec3cdca7cbaa4e13eec44a98a382dbc96"
+    },
+    {
+      "path": "scripts/sims/run_once.sh",
+      "bytes": 277,
+      "sha256": "55179db235ba9ad7782c9713c8c086c846f88c1b187aead44f3cff2c9197b6b0",
+      "git_blob_sha1": "6ff7158bb9ac77f9859f1ae16f94dba6751676b7"
+    },
+    {
+      "path": "trains/ATIO.py",
+      "bytes": 434,
+      "sha256": "538366161e1d4e95ff71ac268a2fdd664668960e1a65e62cd1d537be1c2f9cc5",
+      "git_blob_sha1": "c63c2082ae5387e98d6e91acc04e4c7c00137289"
+    },
+    {
+      "path": "trains/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "trains/baselines/MULT.py",
+      "bytes": 5939,
+      "sha256": "ee3cc11ef6b5a60ef7d111fbeddc5044faf2f6d7ac8f1b53eb094fdc3ce5db23",
+      "git_blob_sha1": "7fea9d0bc44eb46a31eb56bbd2c558752fdaca17"
+    },
+    {
+      "path": "trains/baselines/__init__.py",
+      "bytes": 60,
+      "sha256": "77555a0dc21e012d4c949f91162ff3bdecbff62f29f1e5edcb753011eb9828f4",
+      "git_blob_sha1": "3aa1f84e0fd17cc512f0021641e9c7a864371549"
+    },
+    {
+      "path": "trains/missingTask/EMT_DLFR.py",
+      "bytes": 16754,
+      "sha256": "3b5924196f97575815d44a28d310b78671543641e8a104843f46536d298add30",
+      "git_blob_sha1": "f113b137e001f57a3b85c497241c36ff2f98e0bd"
+    },
+    {
+      "path": "trains/missingTask/TFR_NET.py",
+      "bytes": 8960,
+      "sha256": "d77c1e773072dc2d40a2090f1f6727d5fa2097ffa383eca9ebb9a2f22d05228f",
+      "git_blob_sha1": "11a196698603289627936a73ebba3e68bcbb5199"
+    },
+    {
+      "path": "trains/missingTask/__init__.py",
+      "bytes": 130,
+      "sha256": "4a0ec51ac98da9edc498ecb6385c58d5edb84fe6789fa9a95946ed8b209dc03c",
+      "git_blob_sha1": "7a111bd1274896c05ec84ac8fac9c271c731459c"
+    },
+    {
+      "path": "utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "utils/functions.py",
+      "bytes": 822,
+      "sha256": "8468e79716b86c9bfff8c949e78530ee11d97f26773182d43e39c1a3b5a78d93",
+      "git_blob_sha1": "1accbbd251522cd5eb5eee8ff50047b310452abb"
+    },
+    {
+      "path": "utils/metricsTop.py",
+      "bytes": 7654,
+      "sha256": "7d56441b75ddf1217cd83da6dd29f38f1937cb470c916074760e1114f4436107",
+      "git_blob_sha1": "9eae44f492ca4c80bbea552ba326fc30c08e15dd"
+    }
+  ],
+  "bytes": 199600,
+  "elapsed_seconds": 5.856426693499088
+}

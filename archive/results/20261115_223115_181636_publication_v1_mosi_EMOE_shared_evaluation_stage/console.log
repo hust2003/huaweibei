@@ -1,0 +1,184 @@
+$ .venv/bin/python -u scripts/run_publication_evaluations.py --training-stage result/20261115_223035_266476_publication_v1_mosi_EMOE_three_seed_stage --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_223115_181636_publication_v1_mosi_EMOE_shared_evaluation_stage
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Waiting for remaining training/evaluation jobs; completed predictions retained.
+Starting matched validation evaluation: EMOE_1111
+RUN_DIR=/root/expp/result/20261115_230842_856528_publication_v1_mosi_EMOE_1111_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_230219_908799_publication_v1_mosi_EMOE_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_230842_856528_publication_v1_mosi_EMOE_1111_fixed_valid
+EMOE seed1111: 1/127 validation conditions
+EMOE seed1111: 11/127 validation conditions
+EMOE seed1111: 21/127 validation conditions
+EMOE seed1111: 31/127 validation conditions
+EMOE seed1111: 41/127 validation conditions
+EMOE seed1111: 51/127 validation conditions
+EMOE seed1111: 61/127 validation conditions
+EMOE seed1111: 71/127 validation conditions
+EMOE seed1111: 81/127 validation conditions
+EMOE seed1111: 91/127 validation conditions
+EMOE seed1111: 101/127 validation conditions
+EMOE seed1111: 111/127 validation conditions
+EMOE seed1111: 121/127 validation conditions
+EMOE seed1111: 127/127 validation conditions
+Traceback (most recent call last):
+  File "/root/expp/scripts/evaluate_publication.py", line 109, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/root/expp/scripts/evaluate_publication.py", line 93, in main
+    if not np.allclose(actual,reference,atol=1e-5,rtol=1e-5): raise RuntimeError(f'Checkpoint replay exceeds mixed GPU tolerance: {replay_delta}, scaled={scaled}')
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Checkpoint replay exceeds mixed GPU tolerance: 1.609325408935547e-05, scaled=1.0006334144683975
+RUN_STATUS=failed EXIT_CODE=1 RUN_DIR=/root/expp/result/20261115_230842_856528_publication_v1_mosi_EMOE_1111_fixed_valid
+Traceback (most recent call last):
+  File "/root/expp/scripts/run_publication_evaluations.py", line 81, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/root/expp/scripts/run_publication_evaluations.py", line 73, in main
+    if child.wait()!=0: raise RuntimeError(f'Evaluation failed: {label}')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Evaluation failed: EMOE_1111

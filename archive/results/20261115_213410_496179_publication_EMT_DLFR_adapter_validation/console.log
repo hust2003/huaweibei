@@ -1,0 +1,27 @@
+$ .venv/bin/python -u scripts/validate_external_emt.py --output /root/expp/result/20261115_213410_496179_publication_EMT_DLFR_adapter_validation
+Some weights of the model checkpoint at /root/autodl-tmp/expp/data/pretrained/bert-base-uncased were not used when initializing BertModel: ['cls.predictions.bias', 'cls.predictions.decoder.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.bias', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{
+  "passed": true,
+  "prediction_only_matches_native_max_delta": 0.0,
+  "prediction_batch_size_one_max_delta": 1.0244548320770264e-07,
+  "empty_observation_finite": true,
+  "optimizer_groups_cover_every_parameter_once": true,
+  "gradient_norms": {
+    "core.text_model.model.embeddings.word_embeddings.weight": 4.303285598754883,
+    "core.recon_text.weight": 0.28093597292900085,
+    "core.audio_model.rnn.weight_ih_l0": 0.6897823810577393,
+    "core.gmc_tokens_predictor.net.0.weight": 1.092680811882019
+  },
+  "loss_components": {
+    "clean": 1.7343072891235352,
+    "corrupt": 1.7152440547943115,
+    "native_attraction": 0.11928318440914154,
+    "native_reconstruction": 1.2090542316436768
+  },
+  "checkpoint_state_bitwise_equal": true,
+  "checkpoint_prediction_max_delta": 2.7939677238464355e-08,
+  "optimizer_updates": 0,
+  "test_evaluated": false
+}

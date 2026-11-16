@@ -1,0 +1,8 @@
+{
+  "format": "full_v1",
+  "bytes": 439321501,
+  "saved_tensors": 209,
+  "saved_numel": 109812737,
+  "omitted_frozen_tensors": 0,
+  "frozen_reference": null
+}

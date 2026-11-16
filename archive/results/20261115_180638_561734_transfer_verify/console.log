@@ -1,0 +1,2 @@
+$ python scripts/write_manifest.py --verify
+Verified 248 files

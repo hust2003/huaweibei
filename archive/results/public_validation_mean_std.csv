@@ -1,0 +1,11 @@
+dataset,model,split,n_seeds,metric,mean,sample_std
+standard_mosi,A0,valid,3,accuracy,0.8049490538573508,0.013340831717484281
+standard_mosi,A0,valid,3,macro_f1,0.632257644794802,0.020169318121468233
+standard_mosi,A0,valid,3,weighted_f1,0.8103575438859495,0.006083348348211064
+standard_mosi,A0,valid,3,mae,0.787663247167191,0.07193130522642267
+standard_mosi,A0,valid,3,pearson,0.7832056818998309,0.013128377784870552
+standard_mosi,A0,valid,3,acc2_including_zero,0.8529839883551674,0.010989569774775498
+standard_mosi,A0,valid,3,weighted_f1_binary_including_zero,0.8522009753294544,0.01255063489324921
+standard_mosi,A0,valid,3,acc2_excluding_zero,0.875,0.01851851851851849
+standard_mosi,A0,valid,3,weighted_f1_binary_excluding_zero,0.8735407948297423,0.020053069512522552
+standard_mosi,A0,valid,3,acc7,0.3770014556040757,0.02668166343496851

@@ -1,0 +1,14 @@
+{
+  "dataset": "MOSEI",
+  "provider": "MMSA/thuiar",
+  "provider_readme": "https://github.com/thuiar/MMSA#2-datasets",
+  "source_url": "https://drive.google.com/uc?id=16LfoCDw8LncJMVHaCOhN3H3_jjiKBmPu&export=download",
+  "file_id": "16LfoCDw8LncJMVHaCOhN3H3_jjiKBmPu",
+  "expected_sha256": "45eccfb748a87c80ecab9bfac29582e7b1466bf6605ff29d3b338a75120bf791",
+  "acquired_at": "2026-11-15T18:32:15.950444+08:00",
+  "license_note": "Provider public feature download; dataset-specific usage terms still require review before publication.",
+  "bytes": 4683341880,
+  "actual_sha256": "45eccfb748a87c80ecab9bfac29582e7b1466bf6605ff29d3b338a75120bf791",
+  "status": "downloaded_sha256_verified",
+  "path": "/root/autodl-tmp/expp/data/public/mosei/aligned_50.pkl"
+}

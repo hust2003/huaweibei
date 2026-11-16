@@ -1,0 +1,7 @@
+$ .venv/bin/python -u scripts/validate_research.py --output /root/expp/result/20261115_181040_833724_research_semantic_checks_seed1111
+Traceback (most recent call last):
+  File "/root/expp/scripts/validate_research.py", line 16, in <module>
+    from msa.data import infer_observed_masks, with_research_masks
+  File "/root/expp/research/msa/__init__.py", line 3, in <module>
+    from .checkpoint import load_model
+ModuleNotFoundError: No module named 'msa.checkpoint'

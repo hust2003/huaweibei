@@ -1,0 +1,86 @@
+[
+  {
+    "path": "/root/autodl-tmp/expp/result/20261115_210941_316080_publication_TFR_adapter_validation_state_verified/tfr_roundtrip.pt",
+    "bytes": 441945474,
+    "sha256": "6b783eddb4b871bdf7d497871a4fd3535651499f60299015d8bc6ce5795f0bc0",
+    "checks": {
+      "path": "/root/autodl-tmp/expp/result/20261115_210941_316080_publication_TFR_adapter_validation_state_verified/checks.json",
+      "bytes": 815,
+      "sha256": "72cb2badf5c87bc28bb8fbf5b22823eb6b1c6a97785cea36efbb90e27616667c"
+    },
+    "kind": "generated_zero_optimizer_update_engineering_roundtrip",
+    "retention": "Source snapshot, commands, successful state/prediction checks and hashes retained; regenerate by recorded validation command. No trained model, user data or failed-run artifact removed.",
+    "removed": true,
+    "removed_at": "2026-11-15T17:50:45.688236+00:00"
+  },
+  {
+    "path": "/root/autodl-tmp/expp/result/20261115_211412_303078_publication_TFR_adapter_validation_amp/tfr_roundtrip.pt",
+    "bytes": 441945474,
+    "sha256": "23d2b7293b2458c19d9df1bafe1bedd0b7e8008c2fe68504a61db01a2f009191",
+    "checks": {
+      "path": "/root/autodl-tmp/expp/result/20261115_211412_303078_publication_TFR_adapter_validation_amp/checks.json",
+      "bytes": 884,
+      "sha256": "b46b7d8d54a77476ce2b19f9aef55210ce4b3c95d1a9c2b71275db08c6dae213"
+    },
+    "kind": "generated_zero_optimizer_update_engineering_roundtrip",
+    "retention": "Source snapshot, commands, successful state/prediction checks and hashes retained; regenerate by recorded validation command. No trained model, user data or failed-run artifact removed.",
+    "removed": true,
+    "removed_at": "2026-11-15T17:50:45.736778+00:00"
+  },
+  {
+    "path": "/root/autodl-tmp/expp/result/20261115_213410_496179_publication_EMT_DLFR_adapter_validation/emt_roundtrip.pt",
+    "bytes": 471614722,
+    "sha256": "ade045177a3b8ff8ad7592dab629b94f55f75d3e4c3173dea988dca2e612bf1d",
+    "checks": {
+      "path": "/root/autodl-tmp/expp/result/20261115_213410_496179_publication_EMT_DLFR_adapter_validation/checks.json",
+      "bytes": 858,
+      "sha256": "0fe82bdd90c40d890a7c4f5d72da073f1fb78372533d8963864eef930594ee26"
+    },
+    "kind": "generated_zero_optimizer_update_engineering_roundtrip",
+    "retention": "Source snapshot, commands, successful state/prediction checks and hashes retained; regenerate by recorded validation command. No trained model, user data or failed-run artifact removed.",
+    "removed": true,
+    "removed_at": "2026-11-15T17:50:45.771115+00:00"
+  },
+  {
+    "path": "/root/autodl-tmp/expp/result/20261115_214635_410758_publication_observed_context_completion_validation_constancy/context_roundtrip.pt",
+    "bytes": 484757397,
+    "sha256": "fa1aca0339cbc4e8b2babfe34c88718e373d20528850eaf4491fcd519c76863a",
+    "checks": {
+      "path": "/root/autodl-tmp/expp/result/20261115_214635_410758_publication_observed_context_completion_validation_constancy/checks.json",
+      "bytes": 1432,
+      "sha256": "2555e410345f03f0661bd6a6f03146829e29293829f0bcedf0ad72c0be8fe624"
+    },
+    "kind": "generated_zero_optimizer_update_engineering_roundtrip",
+    "retention": "Source snapshot, commands, successful state/prediction checks and hashes retained; regenerate by recorded validation command. No trained model, user data or failed-run artifact removed.",
+    "removed": true,
+    "removed_at": "2026-11-15T17:50:45.812086+00:00"
+  },
+  {
+    "path": "/root/autodl-tmp/expp/result/20261115_222930_771412_publication_EMOE_adapter_validation_batch_semantics/emoe_roundtrip.pt",
+    "bytes": 1269322635,
+    "sha256": "a2d48eed26b02a8d59d09ab8ec33b0e8db607a5ea3dc607699589bafa7f863ee",
+    "checks": {
+      "path": "/root/autodl-tmp/expp/result/20261115_222930_771412_publication_EMOE_adapter_validation_batch_semantics/checks.json",
+      "bytes": 1549,
+      "sha256": "6b7f3308f6135acad436b4302bb5b1b868fb3aa6a9ab5eb366ff6b0948cd0d7f"
+    },
+    "kind": "generated_zero_optimizer_update_engineering_roundtrip",
+    "retention": "Source snapshot, commands, successful state/prediction checks and hashes retained; regenerate by recorded validation command. No trained model, user data or failed-run artifact removed.",
+    "removed": true,
+    "removed_at": "2026-11-15T17:50:45.923937+00:00"
+  },
+  {
+    "path": "/root/autodl-tmp/expp/result/20261115_223937_586666_publication_MulT_adapter_validation_layout_fix/mult_roundtrip.pt",
+    "bytes": 442528059,
+    "sha256": "d61fd28982ed059291f41b8deaa86fca74029e29f3fe5a35d198f18ad192f8ac",
+    "checks": {
+      "path": "/root/autodl-tmp/expp/result/20261115_223937_586666_publication_MulT_adapter_validation_layout_fix/checks.json",
+      "bytes": 1035,
+      "sha256": "3469cf80dee50826e6641d620c0e0cf1d39a0eeec56f963958d069903162a925"
+    },
+    "kind": "generated_zero_optimizer_update_engineering_roundtrip",
+    "retention": "Source snapshot, commands, successful state/prediction checks and hashes retained; regenerate by recorded validation command. No trained model, user data or failed-run artifact removed.",
+    "removed": true,
+    "removed_at": "2026-11-15T17:50:45.971869+00:00"
+  }
+]

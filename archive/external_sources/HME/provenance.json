@@ -1,0 +1,88 @@
+{
+  "name": "HME",
+  "repo": "YetZzzzzz/HME",
+  "url": "https://github.com/YetZzzzzz/HME",
+  "author_source_confirmed": true,
+  "executed": false,
+  "commit": "cdb1d60b30bddb5ba7fe7762dadaf7e21dc8619f",
+  "branch": "main",
+  "license": "MIT",
+  "status": "source_staged_not_executed",
+  "path": "/root/autodl-tmp/expp/data/external/baselines/HME",
+  "files": [
+    {
+      "path": "HME_MSA/HME_main.py",
+      "bytes": 25038,
+      "sha256": "e799c3685cb0a5d0e23465841b0967456df40afffb706bd3f9cc3f694423332c",
+      "git_blob_sha1": "fee394a635aab3e4c6711fa01eb9ba9e8fc36726"
+    },
+    {
+      "path": "HME_MSA/HME_model.py",
+      "bytes": 25618,
+      "sha256": "a5b7cfec051ecfa6c8422b7140b257934bf122bba819e37082d0761452bb4214",
+      "git_blob_sha1": "dc3f0b04761029d9e74494b70e49a769abcf431c"
+    },
+    {
+      "path": "HME_MSA/eval_metrics.py",
+      "bytes": 5205,
+      "sha256": "7b2a86db325456a6e0612c4dafcfaecb7fa4cfd4c7d142414769057e511dde58",
+      "git_blob_sha1": "7b3680280ae732fed6dd43a8cb441ca4420dfd5c"
+    },
+    {
+      "path": "HME_MSA/model_utils.py",
+      "bytes": 17361,
+      "sha256": "467e3bf59d95654754eb9ab6bf846f08c1a5d3155e54ad51f13eaf40298b58a2",
+      "git_blob_sha1": "394a2573862ca388fccaa216967a3fffc087297a"
+    },
+    {
+      "path": "HME_MSA/modules/multihead_attention.py",
+      "bytes": 7046,
+      "sha256": "fae1e7954febdf4b9c9a1331e359d5fd6a46e0674887491ab67ce5794cc92d37",
+      "git_blob_sha1": "eac4b1f99e5a6f158aa54d9d54554938a44161b2"
+    },
+    {
+      "path": "HME_MSA/modules/position_embedding.py",
+      "bytes": 3652,
+      "sha256": "d59e0c826a02502e1233da138ed51c2610f585896335482956655d48946a1fed",
+      "git_blob_sha1": "7060ad238a7b96fdbbd393050f8e29c9b082174a"
+    },
+    {
+      "path": "HME_MSA/modules/readme.md",
+      "bytes": 19,
+      "sha256": "0776d1eb1f92402d3f04ced79b52aef6cf0c27f0e824980ed7a88df86bd43191",
+      "git_blob_sha1": "fd6eb80bb71df7d2fec8829580cee02381a85010"
+    },
+    {
+      "path": "HME_MSA/modules/transformer.py",
+      "bytes": 8199,
+      "sha256": "4fcb8ff104ae9f6da9c27e933da0ad803b524b0c9ca69f9e02b74a297120f354",
+      "git_blob_sha1": "e1051155dc31335039b3375b1e536739f635a663"
+    },
+    {
+      "path": "HME_MSA/readme.md",
+      "bytes": 63,
+      "sha256": "5473206c9d53f94427aead1680d4405efd8019eb60347870370613cbbf3a99a7",
+      "git_blob_sha1": "61ad4d3646e4c11bace2c666211f78f6d7ca6977"
+    },
+    {
+      "path": "HME_MSA/utils.py",
+      "bytes": 4865,
+      "sha256": "d857d7288194215c3b1d44fed8edc19617e0a044763755d25f31763b7317f3a3",
+      "git_blob_sha1": "e371c4999e6986273a4da381e2f6227373694c11"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1066,
+      "sha256": "6d6ba4a5bb9042acfa8861cfe9cae8fe3046f58fea181b0ceff8326a7c0bbcc5",
+      "git_blob_sha1": "7f6b20cba28d80a362dfb67c1508ec2f955ef895"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2584,
+      "sha256": "c83747da89f2d9b2bff28dc099694b8716a6e509bdeebd1ba165e661df3e1d95",
+      "git_blob_sha1": "6bee38fb80c86ef711f9e3c6c520ea132da06b86"
+    }
+  ],
+  "bytes": 100716,
+  "elapsed_seconds": 0.017820660024881363
+}

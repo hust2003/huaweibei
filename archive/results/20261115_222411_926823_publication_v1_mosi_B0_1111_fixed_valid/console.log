@@ -1,0 +1,47 @@
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_220131_192594_publication_v1_mosi_B0_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_222411_926823_publication_v1_mosi_B0_1111_fixed_valid
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+B0 seed1111: 1/127 validation conditions
+B0 seed1111: 11/127 validation conditions
+B0 seed1111: 21/127 validation conditions
+B0 seed1111: 31/127 validation conditions
+B0 seed1111: 41/127 validation conditions
+B0 seed1111: 51/127 validation conditions
+B0 seed1111: 61/127 validation conditions
+B0 seed1111: 71/127 validation conditions
+B0 seed1111: 81/127 validation conditions
+B0 seed1111: 91/127 validation conditions
+B0 seed1111: 101/127 validation conditions
+B0 seed1111: 111/127 validation conditions
+B0 seed1111: 121/127 validation conditions
+B0 seed1111: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "B0",
+  "seed": 1111,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 17,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_220131_192594_publication_v1_mosi_B0_seed1111/checkpoints/best.pt",
+    "bytes": 484752335,
+    "sha256": "bf6e0b123f070a56acdb713e5f9cf40d758e831afa627540e34321b26e7464bf"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 5.096197128323654e-06,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.4481614119132162,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}

@@ -1,0 +1,195 @@
+$ .venv/bin/python -u scripts/audit_public_data.py --dataset mosei --data data/public/mosei/aligned_50.pkl --output /root/expp/result/20261115_185229_322414_mosei_full_data_audit
+{
+  "status": "public_data_audit_passed",
+  "dataset": "mosei",
+  "path": "/root/autodl-tmp/expp/data/public/mosei/aligned_50.pkl",
+  "sha256": "45eccfb748a87c80ecab9bfac29582e7b1466bf6605ff29d3b338a75120bf791",
+  "splits": {
+    "train": {
+      "n": 16326,
+      "shapes": {
+        "text_bert": [
+          16326,
+          3,
+          50
+        ],
+        "text": [
+          16326,
+          50,
+          768
+        ],
+        "audio": [
+          16326,
+          50,
+          74
+        ],
+        "vision": [
+          16326,
+          50,
+          35
+        ]
+      },
+      "regression_range": [
+        -3.0,
+        3.0
+      ],
+      "sign_class_counts": [
+        4738,
+        3540,
+        8048
+      ],
+      "zero_labels": 3540,
+      "mean_content_length": 22.861876760994733,
+      "duplicate_ids": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0,
+        "text_bert": 0
+      },
+      "zero_positions": {
+        "audio": 191,
+        "vision": 19601
+      },
+      "zero_position_scope": {
+        "audio": "BERT content positions in provider-aligned input",
+        "vision": "BERT content positions in provider-aligned input"
+      },
+      "ids_with_source_video_separator": 16326,
+      "provided_classification_sign_mismatches": 0
+    },
+    "valid": {
+      "n": 1871,
+      "shapes": {
+        "text_bert": [
+          1871,
+          3,
+          50
+        ],
+        "text": [
+          1871,
+          50,
+          768
+        ],
+        "audio": [
+          1871,
+          50,
+          74
+        ],
+        "vision": [
+          1871,
+          50,
+          35
+        ]
+      },
+      "regression_range": [
+        -3.0,
+        3.0
+      ],
+      "sign_class_counts": [
+        506,
+        433,
+        932
+      ],
+      "zero_labels": 433,
+      "mean_content_length": 23.966328166755744,
+      "duplicate_ids": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0,
+        "text_bert": 0
+      },
+      "zero_positions": {
+        "audio": 94,
+        "vision": 2020
+      },
+      "zero_position_scope": {
+        "audio": "BERT content positions in provider-aligned input",
+        "vision": "BERT content positions in provider-aligned input"
+      },
+      "ids_with_source_video_separator": 1871,
+      "provided_classification_sign_mismatches": 0
+    },
+    "test": {
+      "n": 4659,
+      "shapes": {
+        "text_bert": [
+          4659,
+          3,
+          50
+        ],
+        "text": [
+          4659,
+          50,
+          768
+        ],
+        "audio": [
+          4659,
+          50,
+          74
+        ],
+        "vision": [
+          4659,
+          50,
+          35
+        ]
+      },
+      "regression_range": [
+        -3.0,
+        3.0
+      ],
+      "sign_class_counts": [
+        1350,
+        1025,
+        2284
+      ],
+      "zero_labels": 1025,
+      "mean_content_length": 23.009014810045073,
+      "duplicate_ids": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0,
+        "text_bert": 0
+      },
+      "zero_positions": {
+        "audio": 83,
+        "vision": 6331
+      },
+      "zero_position_scope": {
+        "audio": "BERT content positions in provider-aligned input",
+        "vision": "BERT content positions in provider-aligned input"
+      },
+      "ids_with_source_video_separator": 4659,
+      "provided_classification_sign_mismatches": 0
+    }
+  },
+  "overlap": {
+    "train_valid": {
+      "sample_ids": 0,
+      "source_videos": 0
+    },
+    "train_test": {
+      "sample_ids": 0,
+      "source_videos": 0
+    },
+    "valid_test": {
+      "sample_ids": 0,
+      "source_videos": 0
+    }
+  },
+  "issues": [],
+  "protocol_notes": [],
+  "source_video_parse_rule": "Prefix before $_$; when absent, IDs do not establish original source-video identity",
+  "requires_separate_chinese_and_temporal_adapter": false,
+  "proposed_metrics": {
+    "regression": [
+      "MAE",
+      "Pearson"
+    ],
+    "binary": "MOSI/MOSEI: regression >=0 including zero, >0 after excluding true zero, weighted F1",
+    "fine_grained": "MOSI/MOSEI Acc7: clip to [-3,3], np.rint (nearest integer, ties to even)"
+  },
+  "note": "Original provider split and files preserved. No training, threshold selection or test performance evaluation."
+}

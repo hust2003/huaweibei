@@ -1,0 +1,8 @@
+$ .venv/bin/python -u scripts/stage_baseline_sources.py --output /root/expp/result/20261115_195014_076997_official_baseline_source_review
+Downloading official MMIN, commit=69a45fedff66fa0da74205ad425440c1ee8f6d1f, license=MIT
+[MMIN] source ready: 71 files, 0.06 MB; no training executed
+Downloading official SMIL, commit=0d0e827a31097650db7f6b487e2cccbeee39b29c, license=not_provided
+[SMIL] source ready: 35 files, 0.02 MB; no training executed
+Downloading official EMOE, commit=c4759c748105e18354cd9082b1d8c6d310f1f9d8, license=not_provided
+[EMOE] source ready: 29 files, 0.45 MB; no training executed
+Official baseline source staging completed; see baseline_sources.json

@@ -1,0 +1,478 @@
+$ .venv/bin/python -u scripts/run_core_evaluations.py --training-stage result/20261115_194850_417637_mosi_A2_A3_three_seed_stage --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_195851_089374_mosi_A0_A2_A3_shared_mask_evaluation_stage
+Starting fixed-mask evaluation: A0 seed1112
+RUN_DIR=/root/expp/result/20261115_195854_592077_mosi_A0_seed1112_valid_diagnostics
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/diagnose_research.py --checkpoint /root/expp/result/20261115_184644_705250_mosi_A0_full_seed1112/checkpoints/best_joint.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_195854_592077_mosi_A0_seed1112_valid_diagnostics
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Diagnosed 1/127 conditions; current=clean
+Diagnosed 11/127 conditions; current=single_block_A_40
+Diagnosed 21/127 conditions; current=single_block_TA_20
+Diagnosed 31/127 conditions; current=single_block_TV_60
+Diagnosed 41/127 conditions; current=single_block_TAV_40
+Diagnosed 51/127 conditions; current=multi_block_A_20
+Diagnosed 61/127 conditions; current=multi_block_V_60
+Diagnosed 71/127 conditions; current=multi_block_TV_40
+Diagnosed 81/127 conditions; current=multi_block_TAV_20
+Diagnosed 91/127 conditions; current=random_positions_T_60
+Diagnosed 101/127 conditions; current=random_positions_V_40
+Diagnosed 111/127 conditions; current=random_positions_TV_20
+Diagnosed 121/127 conditions; current=random_positions_AV_60
+Diagnosed 127/127 conditions; current=random_positions_TAV_60
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1112,
+  "ablation": "A0",
+  "learned_variance": true,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 11,
+  "elapsed_seconds": 115.26625247299671,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": 0.519886232919443,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9665437936782837,
+      "mean_mse": 0.9004598259925842
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": 0.05847504413726933,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9715526103973389,
+      "mean_mse": 0.9412046670913696
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": 0.5873532040162575,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9642012715339661,
+      "mean_mse": 0.9021459221839905
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_195854_592077_mosi_A0_seed1112_valid_diagnostics
+Starting fixed-mask evaluation: A0 seed1113
+RUN_DIR=/root/expp/result/20261115_200107_215213_mosi_A0_seed1113_valid_diagnostics
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/diagnose_research.py --checkpoint /root/expp/result/20261115_184651_418114_mosi_A0_full_seed1113/checkpoints/best_joint.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_200107_215213_mosi_A0_seed1113_valid_diagnostics
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Diagnosed 1/127 conditions; current=clean
+Diagnosed 11/127 conditions; current=single_block_A_40
+Diagnosed 21/127 conditions; current=single_block_TA_20
+Diagnosed 31/127 conditions; current=single_block_TV_60
+Diagnosed 41/127 conditions; current=single_block_TAV_40
+Diagnosed 51/127 conditions; current=multi_block_A_20
+Diagnosed 61/127 conditions; current=multi_block_V_60
+Diagnosed 71/127 conditions; current=multi_block_TV_40
+Diagnosed 81/127 conditions; current=multi_block_TAV_20
+Diagnosed 91/127 conditions; current=random_positions_T_60
+Diagnosed 101/127 conditions; current=random_positions_V_40
+Diagnosed 111/127 conditions; current=random_positions_TV_20
+Diagnosed 121/127 conditions; current=random_positions_AV_60
+Diagnosed 127/127 conditions; current=random_positions_TAV_60
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1113,
+  "ablation": "A0",
+  "learned_variance": true,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 11,
+  "elapsed_seconds": 112.75115609169006,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": 0.7840084449516156,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9742830395698547,
+      "mean_mse": 0.8005190491676331
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": 0.1495259651773304,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9714033007621765,
+      "mean_mse": 0.9265936613082886
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": 0.7143290720930633,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9639820456504822,
+      "mean_mse": 0.8814142942428589
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_200107_215213_mosi_A0_seed1113_valid_diagnostics
+Starting fixed-mask evaluation: A2 seed1112
+RUN_DIR=/root/expp/result/20261115_200318_426591_mosi_A2_seed1112_valid_diagnostics
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/diagnose_research.py --checkpoint /root/expp/result/20261115_195502_429309_mosi_A2_full_seed1112/checkpoints/best_joint.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_200318_426591_mosi_A2_seed1112_valid_diagnostics
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Diagnosed 1/127 conditions; current=clean
+Diagnosed 11/127 conditions; current=single_block_A_40
+Diagnosed 21/127 conditions; current=single_block_TA_20
+Diagnosed 31/127 conditions; current=single_block_TV_60
+Diagnosed 41/127 conditions; current=single_block_TAV_40
+Diagnosed 51/127 conditions; current=multi_block_A_20
+Diagnosed 61/127 conditions; current=multi_block_V_60
+Diagnosed 71/127 conditions; current=multi_block_TV_40
+Diagnosed 81/127 conditions; current=multi_block_TAV_20
+Diagnosed 91/127 conditions; current=random_positions_T_60
+Diagnosed 101/127 conditions; current=random_positions_V_40
+Diagnosed 111/127 conditions; current=random_positions_TV_20
+Diagnosed 121/127 conditions; current=random_positions_AV_60
+Diagnosed 127/127 conditions; current=random_positions_TAV_60
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1112,
+  "ablation": "A2",
+  "learned_variance": false,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 7,
+  "elapsed_seconds": 115.27883196994662,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": null,
+      "learned_variance": false,
+      "spearman_defined": false,
+      "coverage_95": 0.9636358022689819,
+      "mean_mse": 0.8378710150718689
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": null,
+      "learned_variance": false,
+      "spearman_defined": false,
+      "coverage_95": 0.9541431069374084,
+      "mean_mse": 0.9634669423103333
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": null,
+      "learned_variance": false,
+      "spearman_defined": false,
+      "coverage_95": 0.9661825895309448,
+      "mean_mse": 0.8500478267669678
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_200318_426591_mosi_A2_seed1112_valid_diagnostics
+Starting fixed-mask evaluation: A3 seed1111
+RUN_DIR=/root/expp/result/20261115_200531_111927_mosi_A3_seed1111_valid_diagnostics
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/diagnose_research.py --checkpoint /root/expp/result/20261115_194854_470352_mosi_A3_full_seed1111/checkpoints/best_joint.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_200531_111927_mosi_A3_seed1111_valid_diagnostics
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Diagnosed 1/127 conditions; current=clean
+Diagnosed 11/127 conditions; current=single_block_A_40
+Diagnosed 21/127 conditions; current=single_block_TA_20
+Diagnosed 31/127 conditions; current=single_block_TV_60
+Diagnosed 41/127 conditions; current=single_block_TAV_40
+Diagnosed 51/127 conditions; current=multi_block_A_20
+Diagnosed 61/127 conditions; current=multi_block_V_60
+Diagnosed 71/127 conditions; current=multi_block_TV_40
+Diagnosed 81/127 conditions; current=multi_block_TAV_20
+Diagnosed 91/127 conditions; current=random_positions_T_60
+Diagnosed 101/127 conditions; current=random_positions_V_40
+Diagnosed 111/127 conditions; current=random_positions_TV_20
+Diagnosed 121/127 conditions; current=random_positions_AV_60
+Diagnosed 127/127 conditions; current=random_positions_TAV_60
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1111,
+  "ablation": "A3",
+  "learned_variance": true,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 9,
+  "elapsed_seconds": 129.07498986646533,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": 0.6577746163700972,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9726263880729675,
+      "mean_mse": 0.8057047128677368
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": 0.13285660433720714,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9690299034118652,
+      "mean_mse": 0.9304105043411255
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": 0.694240749663556,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9595108032226562,
+      "mean_mse": 0.9211475253105164
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_200531_111927_mosi_A3_seed1111_valid_diagnostics
+Starting fixed-mask evaluation: A3 seed1112
+RUN_DIR=/root/expp/result/20261115_200800_728422_mosi_A3_seed1112_valid_diagnostics
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/diagnose_research.py --checkpoint /root/expp/result/20261115_195556_114096_mosi_A3_full_seed1112/checkpoints/best_joint.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_200800_728422_mosi_A3_seed1112_valid_diagnostics
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Diagnosed 1/127 conditions; current=clean
+Diagnosed 11/127 conditions; current=single_block_A_40
+Diagnosed 21/127 conditions; current=single_block_TA_20
+Diagnosed 31/127 conditions; current=single_block_TV_60
+Diagnosed 41/127 conditions; current=single_block_TAV_40
+Diagnosed 51/127 conditions; current=multi_block_A_20
+Diagnosed 61/127 conditions; current=multi_block_V_60
+Diagnosed 71/127 conditions; current=multi_block_TV_40
+Diagnosed 81/127 conditions; current=multi_block_TAV_20
+Diagnosed 91/127 conditions; current=random_positions_T_60
+Diagnosed 101/127 conditions; current=random_positions_V_40
+Diagnosed 111/127 conditions; current=random_positions_TV_20
+Diagnosed 121/127 conditions; current=random_positions_AV_60
+Diagnosed 127/127 conditions; current=random_positions_TAV_60
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1112,
+  "ablation": "A3",
+  "learned_variance": true,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 10,
+  "elapsed_seconds": 92.52880534529686,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": 0.6562813958079982,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.975049614906311,
+      "mean_mse": 0.853437066078186
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": 0.17322201060394718,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9735161066055298,
+      "mean_mse": 0.9474309086799622
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": 0.7567109962576324,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9591184258460999,
+      "mean_mse": 0.9105122089385986
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_200800_728422_mosi_A3_seed1112_valid_diagnostics
+Starting fixed-mask evaluation: A2 seed1113
+RUN_DIR=/root/expp/result/20261115_200953_923405_mosi_A2_seed1113_valid_diagnostics
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/diagnose_research.py --checkpoint /root/expp/result/20261115_200217_358782_mosi_A2_full_seed1113/checkpoints/best_joint.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_200953_923405_mosi_A2_seed1113_valid_diagnostics
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Diagnosed 1/127 conditions; current=clean
+Diagnosed 11/127 conditions; current=single_block_A_40
+Diagnosed 21/127 conditions; current=single_block_TA_20
+Diagnosed 31/127 conditions; current=single_block_TV_60
+Diagnosed 41/127 conditions; current=single_block_TAV_40
+Diagnosed 51/127 conditions; current=multi_block_A_20
+Diagnosed 61/127 conditions; current=multi_block_V_60
+Diagnosed 71/127 conditions; current=multi_block_TV_40
+Diagnosed 81/127 conditions; current=multi_block_TAV_20
+Diagnosed 91/127 conditions; current=random_positions_T_60
+Diagnosed 101/127 conditions; current=random_positions_V_40
+Diagnosed 111/127 conditions; current=random_positions_TV_20
+Diagnosed 121/127 conditions; current=random_positions_AV_60
+Diagnosed 127/127 conditions; current=random_positions_TAV_60
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1113,
+  "ablation": "A2",
+  "learned_variance": false,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 5,
+  "elapsed_seconds": 83.2781145684421,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": null,
+      "learned_variance": false,
+      "spearman_defined": false,
+      "coverage_95": 0.9624202251434326,
+      "mean_mse": 0.8565661907196045
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": null,
+      "learned_variance": false,
+      "spearman_defined": false,
+      "coverage_95": 0.9643828868865967,
+      "mean_mse": 0.8877570629119873
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": null,
+      "learned_variance": false,
+      "spearman_defined": false,
+      "coverage_95": 0.9593018293380737,
+      "mean_mse": 0.9133692383766174
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_200953_923405_mosi_A2_seed1113_valid_diagnostics
+Waiting for remaining checkpoints; completed evaluations retained.
+Waiting for remaining checkpoints; completed evaluations retained.
+Waiting for remaining checkpoints; completed evaluations retained.
+Waiting for remaining checkpoints; completed evaluations retained.
+Waiting for remaining checkpoints; completed evaluations retained.
+Waiting for remaining checkpoints; completed evaluations retained.
+Waiting for remaining checkpoints; completed evaluations retained.
+Starting fixed-mask evaluation: A3 seed1113
+RUN_DIR=/root/expp/result/20261115_201355_934836_mosi_A3_seed1113_valid_diagnostics
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/diagnose_research.py --checkpoint /root/expp/result/20261115_200505_237057_mosi_A3_full_seed1113/checkpoints/best_joint.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_201355_934836_mosi_A3_seed1113_valid_diagnostics
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Diagnosed 1/127 conditions; current=clean
+Diagnosed 11/127 conditions; current=single_block_A_40
+Diagnosed 21/127 conditions; current=single_block_TA_20
+Diagnosed 31/127 conditions; current=single_block_TV_60
+Diagnosed 41/127 conditions; current=single_block_TAV_40
+Diagnosed 51/127 conditions; current=multi_block_A_20
+Diagnosed 61/127 conditions; current=multi_block_V_60
+Diagnosed 71/127 conditions; current=multi_block_TV_40
+Diagnosed 81/127 conditions; current=multi_block_TAV_20
+Diagnosed 91/127 conditions; current=random_positions_T_60
+Diagnosed 101/127 conditions; current=random_positions_V_40
+Diagnosed 111/127 conditions; current=random_positions_TV_20
+Diagnosed 121/127 conditions; current=random_positions_AV_60
+Diagnosed 127/127 conditions; current=random_positions_TAV_60
+{
+  "status": "validation_diagnostics_completed",
+  "dataset": "standard_mosi",
+  "split": "valid",
+  "seed": 1113,
+  "ablation": "A3",
+  "learned_variance": true,
+  "mask_seed": 20261115,
+  "unique_samples": 229,
+  "conditions": 127,
+  "forward_sample_evaluations": 29083,
+  "checkpoint_epoch": 10,
+  "elapsed_seconds": 61.82977582514286,
+  "pooled_uncertainty": [
+    {
+      "modality": "audio",
+      "positions": 60288,
+      "spearman_variance_mse": 0.7808757192631275,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9738917350769043,
+      "mean_mse": 0.7841524481773376
+    },
+    {
+      "modality": "text",
+      "positions": 62928,
+      "spearman_variance_mse": 0.19649658672766934,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.972251832485199,
+      "mean_mse": 0.9295363426208496
+    },
+    {
+      "modality": "vision",
+      "positions": 59979,
+      "spearman_variance_mse": 0.8052902571951014,
+      "learned_variance": true,
+      "spearman_defined": true,
+      "coverage_95": 0.9644706845283508,
+      "mean_mse": 0.8723117709159851
+    }
+  ],
+  "test_evaluated": false,
+  "coverage_definition": "Marginal Gaussian coverage across latent dimensions, then mean over synthetic originally-observed positions",
+  "correlation_scope": "Descriptive, repeated samples across conditions; no independent-observation significance claims",
+  "note": "Input-perturbation diagnostics of one fixed validation-selected model, not retrained ablations or calibrated-confidence claims."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261115_201355_934836_mosi_A3_seed1113_valid_diagnostics
+All 9 matched validation diagnostic runs completed.

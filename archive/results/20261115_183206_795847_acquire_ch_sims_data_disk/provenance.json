@@ -1,0 +1,14 @@
+{
+  "dataset": "CH-SIMS",
+  "provider": "MMSA/thuiar",
+  "provider_readme": "https://github.com/thuiar/MMSA#2-datasets",
+  "source_url": "https://drive.google.com/uc?id=1l_Nb9h3BRa3S-N76YcSQ3ixakr0gn6Qr&export=download",
+  "file_id": "1l_Nb9h3BRa3S-N76YcSQ3ixakr0gn6Qr",
+  "expected_sha256": "c9e20c13ec0454d98bb9c1e520e490c75146bfa2dfeeea78d84de047dbdd442f",
+  "acquired_at": "2026-11-15T18:32:12.123209+08:00",
+  "license_note": "Provider public feature download; dataset-specific usage terms still require review before publication.",
+  "bytes": 1228189774,
+  "actual_sha256": "c9e20c13ec0454d98bb9c1e520e490c75146bfa2dfeeea78d84de047dbdd442f",
+  "status": "downloaded_sha256_verified",
+  "path": "/root/autodl-tmp/expp/data/public/ch_sims/unaligned_39.pkl"
+}

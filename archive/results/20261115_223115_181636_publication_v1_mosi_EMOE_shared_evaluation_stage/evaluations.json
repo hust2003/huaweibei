@@ -1,0 +1,14 @@
+{
+  "EMOE_1111": {
+    "status": "waiting_for_training",
+    "training_status": "succeeded"
+  },
+  "EMOE_1112": {
+    "status": "waiting_for_training",
+    "training_status": "running"
+  },
+  "EMOE_1113": {
+    "status": "waiting_for_training",
+    "training_status": "queued"
+  }
+}

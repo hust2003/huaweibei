@@ -1,0 +1,125 @@
+$ .venv/bin/python -u scripts/acquire_mosi.py --dataset ch_sims --output /root/expp/result/20261115_183206_795847_acquire_ch_sims_data_disk
+ch_sims_folder: [{'id': '1eNJPllOQJUGjZsRTavnfKtZnypAQyleX', 'name': 'Processed', 'mime': 'application/vnd.google-apps.folder'}, {'id': '1KYkhv-tM2Sux-jdiYbCtwh7EfUSNkCuE', 'name': 'Raw', 'mime': 'application/vnd.google-apps.folder'}, {'id': '1R0WUJui1utRBi-gtJK-2MxGiZrwKcDmv', 'name': 'label.csv', 'mime': 'text/csv'}, {'id': '1PW6a-4zWMocrBGQERpRexfj0D2ydwq9u', 'name': 'Raw.zip', 'mime': 'application/x-zip-compressed'}]
+ch_sims_processed: [{'id': '1l_Nb9h3BRa3S-N76YcSQ3ixakr0gn6Qr', 'name': 'unaligned_39.pkl', 'mime': 'application/octet-stream'}]
+[CH-SIMS] total=1228.189774 MB; range_supported=True; connections=8
+[CH-SIMS] 0.0/1228.2 MB (0.0%) | now 0.00 MB/s | avg 0.00 MB/s | ETA ?
+[CH-SIMS] 6.8/1228.2 MB (0.6%) | now 1.36 MB/s | avg 0.97 MB/s | ETA 21.1 min
+[CH-SIMS] 26.7/1228.2 MB (2.2%) | now 3.97 MB/s | avg 2.21 MB/s | ETA 9.0 min
+[CH-SIMS] 50.3/1228.2 MB (4.1%) | now 4.70 MB/s | avg 2.94 MB/s | ETA 6.7 min
+[CH-SIMS] 69.2/1228.2 MB (5.6%) | now 3.70 MB/s | avg 3.12 MB/s | ETA 6.2 min
+[CH-SIMS] 86.2/1228.2 MB (7.0%) | now 3.36 MB/s | avg 3.16 MB/s | ETA 6.0 min
+[CH-SIMS] 100.4/1228.2 MB (8.2%) | now 2.83 MB/s | avg 3.11 MB/s | ETA 6.0 min
+[CH-SIMS] 114.0/1228.2 MB (9.3%) | now 2.73 MB/s | avg 3.06 MB/s | ETA 6.1 min
+[CH-SIMS] 116.9/1228.2 MB (9.5%) | now 0.52 MB/s | avg 2.73 MB/s | ETA 6.8 min
+[CH-SIMS] 121.4/1228.2 MB (9.9%) | now 0.80 MB/s | avg 2.51 MB/s | ETA 7.4 min
+[CH-SIMS] 127.9/1228.2 MB (10.4%) | now 1.20 MB/s | avg 2.37 MB/s | ETA 7.7 min
+[CH-SIMS] 139.7/1228.2 MB (11.4%) | now 2.26 MB/s | avg 2.36 MB/s | ETA 7.7 min
+[CH-SIMS] 150.7/1228.2 MB (12.3%) | now 2.13 MB/s | avg 2.35 MB/s | ETA 7.7 min
+[CH-SIMS] 161.7/1228.2 MB (13.2%) | now 2.15 MB/s | avg 2.33 MB/s | ETA 7.6 min
+[CH-SIMS] 174.3/1228.2 MB (14.2%) | now 2.48 MB/s | avg 2.34 MB/s | ETA 7.5 min
+[CH-SIMS] 189.3/1228.2 MB (15.4%) | now 2.99 MB/s | avg 2.38 MB/s | ETA 7.3 min
+[CH-SIMS] 202.6/1228.2 MB (16.5%) | now 2.65 MB/s | avg 2.40 MB/s | ETA 7.1 min
+[CH-SIMS] 210.5/1228.2 MB (17.1%) | now 1.55 MB/s | avg 2.35 MB/s | ETA 7.2 min
+[CH-SIMS] 225.4/1228.2 MB (18.4%) | now 2.97 MB/s | avg 2.38 MB/s | ETA 7.0 min
+[CH-SIMS] 237.5/1228.2 MB (19.3%) | now 2.36 MB/s | avg 2.38 MB/s | ETA 6.9 min
+[CH-SIMS] 251.9/1228.2 MB (20.5%) | now 2.83 MB/s | avg 2.40 MB/s | ETA 6.8 min
+[CH-SIMS] 262.4/1228.2 MB (21.4%) | now 2.09 MB/s | avg 2.39 MB/s | ETA 6.7 min
+[CH-SIMS] 274.5/1228.2 MB (22.3%) | now 2.38 MB/s | avg 2.39 MB/s | ETA 6.7 min
+[CH-SIMS] 287.0/1228.2 MB (23.4%) | now 2.45 MB/s | avg 2.39 MB/s | ETA 6.6 min
+[CH-SIMS] 302.0/1228.2 MB (24.6%) | now 2.96 MB/s | avg 2.41 MB/s | ETA 6.4 min
+[CH-SIMS] 315.6/1228.2 MB (25.7%) | now 2.66 MB/s | avg 2.42 MB/s | ETA 6.3 min
+[CH-SIMS] 325.3/1228.2 MB (26.5%) | now 1.91 MB/s | avg 2.40 MB/s | ETA 6.3 min
+[CH-SIMS] 339.2/1228.2 MB (27.6%) | now 2.76 MB/s | avg 2.42 MB/s | ETA 6.1 min
+[CH-SIMS] 343.4/1228.2 MB (28.0%) | now 0.83 MB/s | avg 2.36 MB/s | ETA 6.2 min
+[CH-SIMS] 350.7/1228.2 MB (28.6%) | now 1.47 MB/s | avg 2.33 MB/s | ETA 6.3 min
+[CH-SIMS] 359.1/1228.2 MB (29.2%) | now 1.67 MB/s | avg 2.31 MB/s | ETA 6.3 min
+[CH-SIMS] 369.6/1228.2 MB (30.1%) | now 2.08 MB/s | avg 2.30 MB/s | ETA 6.2 min
+[CH-SIMS] 378.0/1228.2 MB (30.8%) | now 1.66 MB/s | avg 2.28 MB/s | ETA 6.2 min
+[CH-SIMS] 392.2/1228.2 MB (31.9%) | now 2.81 MB/s | avg 2.30 MB/s | ETA 6.1 min
+[CH-SIMS] 406.6/1228.2 MB (33.1%) | now 2.87 MB/s | avg 2.32 MB/s | ETA 5.9 min
+[CH-SIMS] 419.4/1228.2 MB (34.2%) | now 2.56 MB/s | avg 2.32 MB/s | ETA 5.8 min
+[CH-SIMS] 433.1/1228.2 MB (35.3%) | now 2.71 MB/s | avg 2.33 MB/s | ETA 5.7 min
+[CH-SIMS] 450.1/1228.2 MB (36.6%) | now 3.37 MB/s | avg 2.36 MB/s | ETA 5.5 min
+[CH-SIMS] 465.8/1228.2 MB (37.9%) | now 3.12 MB/s | avg 2.38 MB/s | ETA 5.3 min
+[CH-SIMS] 480.8/1228.2 MB (39.1%) | now 2.98 MB/s | avg 2.40 MB/s | ETA 5.2 min
+[CH-SIMS] 490.5/1228.2 MB (39.9%) | now 1.93 MB/s | avg 2.38 MB/s | ETA 5.2 min
+[CH-SIMS] 505.9/1228.2 MB (41.2%) | now 3.09 MB/s | avg 2.40 MB/s | ETA 5.0 min
+[CH-SIMS] 520.9/1228.2 MB (42.4%) | now 2.96 MB/s | avg 2.41 MB/s | ETA 4.9 min
+[CH-SIMS] 539.0/1228.2 MB (43.9%) | now 3.50 MB/s | avg 2.44 MB/s | ETA 4.7 min
+[CH-SIMS] 549.2/1228.2 MB (44.7%) | now 1.90 MB/s | avg 2.43 MB/s | ETA 4.7 min
+[CH-SIMS] 555.7/1228.2 MB (45.2%) | now 1.23 MB/s | avg 2.40 MB/s | ETA 4.7 min
+[CH-SIMS] 566.0/1228.2 MB (46.1%) | now 1.97 MB/s | avg 2.39 MB/s | ETA 4.6 min
+[CH-SIMS] 571.7/1228.2 MB (46.6%) | now 1.14 MB/s | avg 2.36 MB/s | ETA 4.6 min
+[CH-SIMS] 576.7/1228.2 MB (47.0%) | now 0.83 MB/s | avg 2.33 MB/s | ETA 4.7 min
+[CH-SIMS] 585.4/1228.2 MB (47.7%) | now 1.70 MB/s | avg 2.31 MB/s | ETA 4.6 min
+[CH-SIMS] 596.4/1228.2 MB (48.6%) | now 1.93 MB/s | avg 2.31 MB/s | ETA 4.6 min
+[CH-SIMS] 610.5/1228.2 MB (49.7%) | now 2.83 MB/s | avg 2.32 MB/s | ETA 4.4 min
+[CH-SIMS] 619.2/1228.2 MB (50.4%) | now 1.68 MB/s | avg 2.30 MB/s | ETA 4.4 min
+[CH-SIMS] 627.3/1228.2 MB (51.1%) | now 1.58 MB/s | avg 2.29 MB/s | ETA 4.4 min
+[CH-SIMS] 637.8/1228.2 MB (51.9%) | now 2.05 MB/s | avg 2.29 MB/s | ETA 4.3 min
+[CH-SIMS] 645.9/1228.2 MB (52.6%) | now 1.58 MB/s | avg 2.27 MB/s | ETA 4.3 min
+[CH-SIMS] 656.7/1228.2 MB (53.5%) | now 2.05 MB/s | avg 2.27 MB/s | ETA 4.2 min
+[CH-SIMS] 667.7/1228.2 MB (54.4%) | now 2.18 MB/s | avg 2.27 MB/s | ETA 4.1 min
+[CH-SIMS] 675.8/1228.2 MB (55.0%) | now 1.53 MB/s | avg 2.25 MB/s | ETA 4.1 min
+[CH-SIMS] 682.1/1228.2 MB (55.5%) | now 1.19 MB/s | avg 2.24 MB/s | ETA 4.1 min
+[CH-SIMS] 694.4/1228.2 MB (56.5%) | now 2.46 MB/s | avg 2.24 MB/s | ETA 4.0 min
+[CH-SIMS] 706.7/1228.2 MB (57.5%) | now 2.44 MB/s | avg 2.24 MB/s | ETA 3.9 min
+[CH-SIMS] 719.1/1228.2 MB (58.5%) | now 2.46 MB/s | avg 2.25 MB/s | ETA 3.8 min
+[CH-SIMS] 731.9/1228.2 MB (59.6%) | now 2.43 MB/s | avg 2.25 MB/s | ETA 3.7 min
+[CH-SIMS] 752.6/1228.2 MB (61.3%) | now 4.11 MB/s | avg 2.28 MB/s | ETA 3.5 min
+[CH-SIMS] 769.1/1228.2 MB (62.6%) | now 3.30 MB/s | avg 2.29 MB/s | ETA 3.3 min
+[CH-SIMS] 789.1/1228.2 MB (64.2%) | now 3.88 MB/s | avg 2.32 MB/s | ETA 3.2 min
+[CH-SIMS] 796.7/1228.2 MB (64.9%) | now 1.47 MB/s | avg 2.30 MB/s | ETA 3.1 min
+[CH-SIMS] 806.4/1228.2 MB (65.7%) | now 1.93 MB/s | avg 2.30 MB/s | ETA 3.1 min
+[CH-SIMS] 815.3/1228.2 MB (66.4%) | now 1.71 MB/s | avg 2.29 MB/s | ETA 3.0 min
+[CH-SIMS] 820.2/1228.2 MB (66.8%) | now 0.94 MB/s | avg 2.27 MB/s | ETA 3.0 min
+[CH-SIMS] 824.2/1228.2 MB (67.1%) | now 0.77 MB/s | avg 2.25 MB/s | ETA 3.0 min
+[CH-SIMS] 837.0/1228.2 MB (68.2%) | now 2.42 MB/s | avg 2.25 MB/s | ETA 2.9 min
+[CH-SIMS] 843.1/1228.2 MB (68.6%) | now 1.13 MB/s | avg 2.24 MB/s | ETA 2.9 min
+[CH-SIMS] 852.5/1228.2 MB (69.4%) | now 1.73 MB/s | avg 2.23 MB/s | ETA 2.8 min
+[CH-SIMS] 864.0/1228.2 MB (70.3%) | now 2.19 MB/s | avg 2.23 MB/s | ETA 2.7 min
+[CH-SIMS] 877.7/1228.2 MB (71.5%) | now 2.46 MB/s | avg 2.23 MB/s | ETA 2.6 min
+[CH-SIMS] 861.7/1228.2 MB (70.2%) | now -3.17 MB/s | avg 2.16 MB/s | ETA 2.8 min
+[CH-SIMS] 872.9/1228.2 MB (71.1%) | now 1.97 MB/s | avg 2.16 MB/s | ETA 2.7 min
+[CH-SIMS] 882.9/1228.2 MB (71.9%) | now 1.83 MB/s | avg 2.16 MB/s | ETA 2.7 min
+[CH-SIMS] 897.6/1228.2 MB (73.1%) | now 2.92 MB/s | avg 2.17 MB/s | ETA 2.5 min
+[CH-SIMS] 916.2/1228.2 MB (74.6%) | now 3.66 MB/s | avg 2.18 MB/s | ETA 2.4 min
+[CH-SIMS] 933.8/1228.2 MB (76.0%) | now 3.45 MB/s | avg 2.20 MB/s | ETA 2.2 min
+[CH-SIMS] 944.2/1228.2 MB (76.9%) | now 2.08 MB/s | avg 2.20 MB/s | ETA 2.2 min
+[CH-SIMS] 965.2/1228.2 MB (78.6%) | now 4.07 MB/s | avg 2.22 MB/s | ETA 2.0 min
+[CH-SIMS] 983.8/1228.2 MB (80.1%) | now 3.69 MB/s | avg 2.24 MB/s | ETA 1.8 min
+[CH-SIMS] 1005.8/1228.2 MB (81.9%) | now 4.40 MB/s | avg 2.26 MB/s | ETA 1.6 min
+[CH-SIMS] 1022.6/1228.2 MB (83.3%) | now 3.30 MB/s | avg 2.27 MB/s | ETA 1.5 min
+[CH-SIMS] 1030.8/1228.2 MB (83.9%) | now 1.60 MB/s | avg 2.26 MB/s | ETA 1.5 min
+[CH-SIMS] 1040.4/1228.2 MB (84.7%) | now 1.94 MB/s | avg 2.26 MB/s | ETA 1.4 min
+[CH-SIMS] 1050.1/1228.2 MB (85.5%) | now 1.92 MB/s | avg 2.26 MB/s | ETA 1.3 min
+[CH-SIMS] 1060.1/1228.2 MB (86.3%) | now 1.79 MB/s | avg 2.25 MB/s | ETA 1.2 min
+[CH-SIMS] 1075.6/1228.2 MB (87.6%) | now 3.04 MB/s | avg 2.26 MB/s | ETA 1.1 min
+[CH-SIMS] 1090.5/1228.2 MB (88.8%) | now 2.96 MB/s | avg 2.27 MB/s | ETA 1.0 min
+[CH-SIMS] 1101.8/1228.2 MB (89.7%) | now 2.23 MB/s | avg 2.27 MB/s | ETA 0.9 min
+[CH-SIMS] 1116.5/1228.2 MB (90.9%) | now 2.91 MB/s | avg 2.27 MB/s | ETA 0.8 min
+[CH-SIMS] 1131.4/1228.2 MB (92.1%) | now 2.91 MB/s | avg 2.28 MB/s | ETA 0.7 min
+[CH-SIMS] 1140.1/1228.2 MB (92.8%) | now 1.70 MB/s | avg 2.27 MB/s | ETA 0.6 min
+[CH-SIMS] 1152.4/1228.2 MB (93.8%) | now 2.43 MB/s | avg 2.28 MB/s | ETA 0.6 min
+[CH-SIMS] 1164.7/1228.2 MB (94.8%) | now 2.43 MB/s | avg 2.28 MB/s | ETA 0.5 min
+[CH-SIMS] 1177.3/1228.2 MB (95.9%) | now 2.50 MB/s | avg 2.28 MB/s | ETA 0.4 min
+[CH-SIMS] 1188.9/1228.2 MB (96.8%) | now 2.10 MB/s | avg 2.28 MB/s | ETA 0.3 min
+[CH-SIMS] 1199.4/1228.2 MB (97.7%) | now 2.07 MB/s | avg 2.28 MB/s | ETA 0.2 min
+[CH-SIMS] 1211.4/1228.2 MB (98.6%) | now 2.38 MB/s | avg 2.28 MB/s | ETA 0.1 min
+[CH-SIMS] 1221.1/1228.2 MB (99.4%) | now 1.89 MB/s | avg 2.27 MB/s | ETA 0.1 min
+[CH-SIMS] Assembling verified-length blocks on the data disk
+[CH-SIMS] 1228.2/1228.2 MB (100.0%) | now 1.40 MB/s | avg 2.26 MB/s | ETA 0.0 min
+{
+  "dataset": "CH-SIMS",
+  "provider": "MMSA/thuiar",
+  "provider_readme": "https://github.com/thuiar/MMSA#2-datasets",
+  "source_url": "https://drive.google.com/uc?id=1l_Nb9h3BRa3S-N76YcSQ3ixakr0gn6Qr&export=download",
+  "file_id": "1l_Nb9h3BRa3S-N76YcSQ3ixakr0gn6Qr",
+  "expected_sha256": "c9e20c13ec0454d98bb9c1e520e490c75146bfa2dfeeea78d84de047dbdd442f",
+  "acquired_at": "2026-11-15T18:32:12.123209+08:00",
+  "license_note": "Provider public feature download; dataset-specific usage terms still require review before publication.",
+  "bytes": 1228189774,
+  "actual_sha256": "c9e20c13ec0454d98bb9c1e520e490c75146bfa2dfeeea78d84de047dbdd442f",
+  "status": "downloaded_sha256_verified",
+  "path": "/root/autodl-tmp/expp/data/public/ch_sims/unaligned_39.pkl"
+}

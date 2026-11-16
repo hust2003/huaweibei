@@ -1,0 +1,161 @@
+$ .venv/bin/python -u scripts/run_publication_evaluations.py --training-stage result/20261115_205604_398774_publication_v1_mosi_foundation_three_seed_stage --training-stage result/20261115_211652_421043_publication_v1_mosi_TFR_three_seed_stage --training-stage result/20261115_213800_075217_publication_v1_mosi_EMT_three_seed_stage --training-stage result/20261115_215326_243723_publication_v1_mosi_context_four_controls_three_seed_stage --training-stage result/20261115_223035_266476_publication_v1_mosi_EMOE_three_seed_stage --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261116_005306_988643_publication_v1_mosi_all_completed_shared_evaluations
+Starting matched validation evaluation: TFR_1113
+RUN_DIR=/root/expp/result/20261116_005310_050418_publication_v1_mosi_TFR_1113_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_222608_041277_publication_v1_mosi_TFR_seed1113/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261116_005310_050418_publication_v1_mosi_TFR_1113_fixed_valid
+TFR seed1113: 1/127 validation conditions
+TFR seed1113: 11/127 validation conditions
+TFR seed1113: 21/127 validation conditions
+TFR seed1113: 31/127 validation conditions
+TFR seed1113: 41/127 validation conditions
+TFR seed1113: 51/127 validation conditions
+TFR seed1113: 61/127 validation conditions
+TFR seed1113: 71/127 validation conditions
+TFR seed1113: 81/127 validation conditions
+TFR seed1113: 91/127 validation conditions
+TFR seed1113: 101/127 validation conditions
+TFR seed1113: 111/127 validation conditions
+TFR seed1113: 121/127 validation conditions
+TFR seed1113: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "TFR",
+  "seed": 1113,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 19,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_222608_041277_publication_v1_mosi_TFR_seed1113/checkpoints/best.pt",
+    "bytes": 441927081,
+    "sha256": "085c694b62ddc8bb0a88b49a624b3bb6038cef2ead44c5cdb75f15bc337ef442"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 3.218650817871094e-05,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 1.8742570653243837,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "historical_prediction_within_original_mixed_tolerance": false,
+  "historical_clean_mae_delta": 6.115657793515084e-07,
+  "canonical_independent_reload_max_delta": 0.0,
+  "canonical_independent_reload_state_bitwise_verified": true,
+  "numerical_replay_policy": "Independent strict state reload, predictions atol=rtol=1e-5. Historical in-training prediction discrepancy additionally audited; if outside original mixed tolerance, require max_abs<=1e-4, no sign changes, abs(MAE_delta)<=1e-5. Uniform for all methods; original failed records retained.",
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261116_005310_050418_publication_v1_mosi_TFR_1113_fixed_valid
+Starting matched validation evaluation: EMOE_1112
+RUN_DIR=/root/expp/result/20261116_005431_400672_publication_v1_mosi_EMOE_1112_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_230838_123842_publication_v1_mosi_EMOE_seed1112/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261116_005431_400672_publication_v1_mosi_EMOE_1112_fixed_valid
+EMOE seed1112: 1/127 validation conditions
+EMOE seed1112: 11/127 validation conditions
+EMOE seed1112: 21/127 validation conditions
+EMOE seed1112: 31/127 validation conditions
+EMOE seed1112: 41/127 validation conditions
+EMOE seed1112: 51/127 validation conditions
+EMOE seed1112: 61/127 validation conditions
+EMOE seed1112: 71/127 validation conditions
+EMOE seed1112: 81/127 validation conditions
+EMOE seed1112: 91/127 validation conditions
+EMOE seed1112: 101/127 validation conditions
+EMOE seed1112: 111/127 validation conditions
+EMOE seed1112: 121/127 validation conditions
+EMOE seed1112: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "EMOE",
+  "seed": 1112,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 24,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_230838_123842_publication_v1_mosi_EMOE_seed1112/checkpoints/best.pt",
+    "bytes": 1269318635,
+    "sha256": "13780caf7298f83689cfcec5a0c0434fc4f2c658b3efce31611b5f0c97a2ad6d"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 1.424551010131836e-05,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.9047948372028014,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "historical_prediction_within_original_mixed_tolerance": true,
+  "historical_clean_mae_delta": -9.109880183544306e-09,
+  "canonical_independent_reload_max_delta": 0.0,
+  "canonical_independent_reload_state_bitwise_verified": true,
+  "numerical_replay_policy": "Independent strict state reload, predictions atol=rtol=1e-5. Historical in-training prediction discrepancy additionally audited; if outside original mixed tolerance, require max_abs<=1e-4, no sign changes, abs(MAE_delta)<=1e-5. Uniform for all methods; original failed records retained.",
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261116_005431_400672_publication_v1_mosi_EMOE_1112_fixed_valid
+Starting matched validation evaluation: EMOE_1113
+RUN_DIR=/root/expp/result/20261116_005529_943288_publication_v1_mosi_EMOE_1113_fixed_valid
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_232102_442553_publication_v1_mosi_EMOE_seed1113/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261116_005529_943288_publication_v1_mosi_EMOE_1113_fixed_valid
+EMOE seed1113: 1/127 validation conditions
+EMOE seed1113: 11/127 validation conditions
+EMOE seed1113: 21/127 validation conditions
+EMOE seed1113: 31/127 validation conditions
+EMOE seed1113: 41/127 validation conditions
+EMOE seed1113: 51/127 validation conditions
+EMOE seed1113: 61/127 validation conditions
+EMOE seed1113: 71/127 validation conditions
+EMOE seed1113: 81/127 validation conditions
+EMOE seed1113: 91/127 validation conditions
+EMOE seed1113: 101/127 validation conditions
+EMOE seed1113: 111/127 validation conditions
+EMOE seed1113: 121/127 validation conditions
+EMOE seed1113: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "EMOE",
+  "seed": 1113,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 17,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_232102_442553_publication_v1_mosi_EMOE_seed1113/checkpoints/best.pt",
+    "bytes": 1269318635,
+    "sha256": "8ccce8f60a5e650e6703a7bc4713508233dfa8b4ffc3dece0fb8f95f6be3f58a"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 1.3947486877441406e-05,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.8742373403374385,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "historical_prediction_within_original_mixed_tolerance": true,
+  "historical_clean_mae_delta": 1.31702839523129e-07,
+  "canonical_independent_reload_max_delta": 0.0,
+  "canonical_independent_reload_state_bitwise_verified": true,
+  "numerical_replay_policy": "Independent strict state reload, predictions atol=rtol=1e-5. Historical in-training prediction discrepancy additionally audited; if outside original mixed tolerance, require max_abs<=1e-4, no sign changes, abs(MAE_delta)<=1e-5. Uniform for all methods; original failed records retained.",
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}
+RUN_STATUS=succeeded EXIT_CODE=0 RUN_DIR=/root/expp/result/20261116_005529_943288_publication_v1_mosi_EMOE_1113_fixed_valid
+All 30 shared-mask publication validation runs completed.

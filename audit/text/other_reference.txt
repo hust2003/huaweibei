@@ -1,0 +1,914 @@
+=== PDF PAGE 1 ===
+Multimedia Systems (2026) 32:3
+https://doi.org/10.1007/s00530-025-02025-8
+
+ REGULAR PAPER
+
+
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation
+for deep convolutional neural networks
+
+Yizhou He1 · Jia Zheng2 · Erbo Zou1
+
+
+Received: 13 March 2025 / Accepted: 18 September 2025 / Published online: 4 December 2025
+© The Author(s) 2025
+
+Abstract
+Deep learning models, particularly convolutional neural networks (CNNs), have achieved remarkable success in solving
+complex computer vision problems. However, their lack of interpretability poses challenges for adoption in high-stakes
+domains. To address this, numerous saliency methods have been proposed to generate visual explanations of CNNs’ deci­
+sion processes. Existing methods often suffer from low explanation quality, high computational cost, or a lack of theoreti­
+cal foundation. In this work, we introduce SHARPEN-CAM, a novel visual explanation method that adopts a hierarchical
+“reunion-redistribution” strategy to assign importance coefficients to activation maps. SHARPEN-CAM  first reunites
+similar activation maps into groups and calculates SHAP values as group coefficients. It then redistributes these group
+coefficients to individual activation maps using Aumann-Shapley values derived from the integrated gradient method.
+Extensive experiments on ImageNet and VOC datasets demonstrate that SHARPEN-CAM outperforms state-of-the-art
+methods in terms of explanation quality, localization capability, and computational efficiency. By providing a clearer
+theoretical basis and practical implementation, SHARPEN-CAM offers a promising solution for interpreting deep neural
+networks, enhancing their transparency and trustworthiness.
+
+Keywords  Explainable · Artificial intelligence · Deep learning · Interpretability
+
+1  Introduction                                      networks to improve transparency of their internal function
+                                                    mechanisms is critical for adoption and deployment in high-
+ Deep learning has made great achievements and break    stakes domains such as transportation automation, financial
+through over various fields in recent years. Especially in     services, medical treatment, and public health.
+the field of computer vision, convolutional neural networks      Numerous saliency methods have been proposed  to
+(CNNs) have achieved remarkable performance and been    acquire insights about the internal behavior of deep neu­
+comprehensively adopted in plenty of real-world vision     ral networks. The methods that generate visual explana­
+tasks like image classification [1], object detection and track­    tion maps that depict importance for different parts of the
+ing [2, 3], semantic segmentation [4], etc. However, most    original input are responsible for the model decision have
+CNNs are data-driven and lack of interpretability. Explor­    been found to be of great use of interpreting the logic
+ing the rationale behind the response of such deep neural    behind the inference of deep learning models, particularly
+                                                               the CNNs. Visual explanation maps generated can also aid
+                                                                  in more sophisticated visual tasks such as camouflaged
+                                                               object detection or concealed object segmentation [5–7],Yizhou He and Jia Zheng contributed equally to this work.
+                                                                   either produce attention guidance in object detection tasks
+Communicated by Haojie Li                                      or pseudo labeling for weakly-supervised learning in object
+                                                          segmentation tasks. Early efforts towards a better under­
+   Yizhou He                                                            standing of CNNs mainly focus on generating interpreta­   Yizhou_He@outlook.com
+                                                                  tion in the form of saliency maps via gradients visualization
+1   Huazhong Institute of Electro-Optics, Wuhan National                [8], or perturbation methods [9]. These two widely adopted
+    Laboratory for Optoelectronics, Wuhan 430223, China            approaches both suffer from their own drawbacks caused by
+2  Wuhan National Laboratory for Optoelectronics, Huazhong          internal function mechanisms respectively. Gradient-based
+    University of Science and Technology, Wuhan 430074, China
+
+                                                                1 3
+=== PDF PAGE 2 ===
+3   Page 2 of 20                                                                                                                                                             Y. He et al.
+
+methods take the gradients backpropagated to the input     explicit theoretical foundation to set rigorous standards for
+layer to highlight regions of the input image that are of    properties of coefficients that ought to be satisfied to mould
+great significance to the model output. However, gradients    a good explanation. To address the issue that coefficients are
+flow through deep neural networks are commonly noisy    determined in a heuristic manner, XGrad-CAM [16] does its
+and could vanish due to the saturation problem, thus visual    best to derive the coefficients that satisfy the two suggested
+explanation maps based on gradients are generally noisy    axioms. However, their derivation only stands for ReLU-
+and of low quality. Perturbation-based approaches operate   CNNs. LIFT-CAM [17] leverages the linearity of CAM and
+by perturbing the original inputs and evaluating the impor­    calculates the coefficients theoretically with the aid of game
+tance of input regions according to changes in the model    theory, whereas the approximation made by LIFT-CAM
+prediction. Saliency maps generated through perturbation    only stands for the architectures that contain few non-lin­
+require repeatedly measuring model outputs of perturbed     earities in the latter deduction part.
+inputs, therefore the explanation production process is time-       In this work, we revisit previous state-of-the-art CAMs,
+consuming in general.                                   and discuss the suboptimal tactics taken by these methods
+  Another widely used technique towards comprehen­    lead to their deficiency respectively. To improve the inad­
+sion of CNNs adopts class activation mapping (CAM)    equacy in previous CAM methods that coefficients assign­
+based methods, a linearly weighted combination of the   ment lacks laof clear theoretical basis beyond heuristics,
+responses from a convolutional layer is utilized to provide    explanation performance is sensitive to the non-linearities in
+a visual explanation. Further studies [10, 11], demonstrate    the neural networks, and insufficient attention is paid to the
+CAM-based methods’ capability of producing higher qual­     efficiency, we propose a novel hierarchical scheme to derive
+ity results than gradient-based methods and are generally    coefficients of perception maps, namely activation maps, of
+more computationally efficient than perturbation methods.   CNNs to generate a saliency map for explanation, account­
+Since the responses, activation maps, from a certain con­    ing for all the issues mentioned above. In the first stage
+volutional layer are intact for a pair of fixed CNN models    of the hierarchical scheme, activation maps are reunited
+and given input, the coefficients of the linear combination    to different groups, each of which contains members rep­
+then dominate the performance of the explanation acquired    resent a high degree of semantic similarity. Each group of
+from CAM-based methods. The prototype of CAM formu­    activation maps is then treated as an individual feature in
+lation [12] needs to modify the original network and takes    additive feature attribution methods [1, 18, 19]. Naturally,
+a retraining procedure to obtain the coefficients of activa­    importance coefficients of each group can be determined by
+tion maps, which introduces confusion to the final expla­    Shapley Additive exPlanations (SHAP) [18], which intro­
+nation as the target model has changed and also confines    duces a unified measure of feature importance, SHAP val­
+the application versatility of the method since it is archi­    ues, satisfying properties desirable for better explanation:
+tecture sensitive. The variants of CAM, Grad-CAM [13]    local accuracy, missingness, and consistency. In the second
+and Grad-CAM++ [14], generalize CAM to models through    stage of coefficient assignment, we redistribute the impor­
+substituting weights obtained by retraining modified neu­    tance coefficients of reunited groups to each activation map
+ral networks with coefficients calculated with gradients    following a fair allotment, where the share each activation
+backpropagated to activation maps, and also prove they   map holds within the group is weighted by the Aumman-
+are mathematically equivalent to the original CAM. Coeffi­    Shapley value calculated with the IntGrad method [8]. We
+cients derived with gradient information are also influenced    perform extensive experiments to compare the novel CAM
+by noise and saturation problems, and may not be an opti­   method proposed in this work, called SHARPEN-CAM,
+mal solution. Thus, gradient-free explanation methods were    with other successful CAM algorithms, so-called state-of-
+proposed to compute the importance coefficients by either     the-art (SOTA) methods. Both quantitative and qualitative
+utilizing activation maps as masks to renormalize the input,     results show that SHARPEN-CAM, who assigns Shapley
+such as Score-CAM [10], or directly manipulating activa­    values to perception maps of CNNs after reunion by similar­
+tion maps before the deduction submodule, such as Abla­     ity could efficiently generate saliency map to nail the visual
+tion-CAM [15]. Gradient-free methods generally require    explanation.
+plenty of queries to the neural networks therefore not very     The main contributions in this work are summarized as
+efficient. Group-CAM [11] aims to mitigate the computa­    follows:
+tion burden by randomly splitting the activation maps into    We propose a novel hierarchical scheme for an efficient
+groups to reduce the amount of queries, but the random­    and plausible visual explanation model, SHARPEN-CAM,
+ness in the grouping strategy is likely to cause instablity   which adopts a two-stage “reunion-redistribution” strategy
+of performance. In addition to the inefficiency issue men­    for coefficients assignment in class activation mapping.
+tioned above, the majority of gradient-free CAMs lack of an   The visual explanation map in SHARPEN-CAM is derived
+
+1 3
+=== PDF PAGE 3 ===
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation for deep convolutional neural networks                     Page 3 of 20  3
+
+beyond heuristics in a framework of additive feature attri­   method not to treat the activation map as a whole but to go
+bution methods for addressing issues about unfaithfulness,    deep into neurons within activation maps, the positive influ­
+inefficiency and sensitivity to non-linearity concerned in    ence of which is calculated with higher-order derivatives.
+previous studies.                                       However, gradients of deep neural networks are haunted by
+  We  rationale  the  “reunion-redistribution”  strategy    the noise and saturation problem, leading to either capturing
+adopted in Sharpen-CAM with clear mathematical expla­    too much meaningless information or failure of localization.
+nations, which aims to achieve better approximation, of     To get over the drawbacks of CAMs that are built on
+SHAP-CAM, a precise yet very expensive CAM method, to    gradient information, gradient-free CAMs stand out. Score-
+provide precise visual explanation with affordable compu­  CAM [10] generates masks for the original input image
+tational consumption.                                             utilizing each of the activation maps and calculates the dif­
+  We conduct extensive experiments to present a compre­    ference between the outputs of the model before and after
+hensive comparison among the proposed SHARPEN-CAM    the input image is overlapped with the mask and fed to the
+and recent SOTA CAM methods. Evaluation criterion is not    original neural networks to quantify the importance of the
+only limited to the faithfulness, but localization capability    corresponding activation map. Ablation-CAM directly per­
+and efficiency are also taken into account. In the aspects of    turbs the activation map by switching off each activation
+quality and quantity, our Sharpen-CAM achieves better per­   map at once and calculates the fraction of decline in the
+formance compared to previous CAM methods.             model output to define the coefficient of the associated acti­
+                                                             vation map. Though gradient-free methods avoid the com­
+                                           mon issues of noise and saturation, they are in general very
+2  Related work                                      time-consuming. Normally, hundreds of forward propaga­
+                                                                      tions, as many as activation maps, are required to obtain the
+2.1  Class activation mapping                                 coefficients. To reduce the computation cost, Group-CAM
+                                                               [11] adopts a simple uniform and adjacent strategy to split
+CAM methods leverage a linear combination of activation    activation maps into groups, then takes the average of the
+maps of CNNs to generate visual explanation in form of    activation maps that belong to the same group along the
+saliancy map, and this concept of linearity was inherited in    channel dimension to generate masks and follows the same
+the later variants. Assume f(g(X)) is a CNN model that g(⋅)    procedure in [10] to measure the importance coefficient of
+are the convolutional layers taking image X as the input and    the associated group. However, randomness in the procedure
+encoding the row data into deep features in most case rep­    of grouping the activation maps could result in instability of
+resented in form of activation maps A, and f(⋅) consists of    the performance of the explanation map. Recipro-CAM [20]
+fully connected layers takes deep features A as the input to    instead of using activation maps as masks, spatially masks
+predict the model output normally are the probabilities or    the extracted feature maps to directly obtain the spatial dis­
+scores of different classes. CAMs aim to explain the model    tribution of importance scores.
+decision such as target class c in classification tasks for a      Besides the problems mentioned above that accompany
+given input image by generating a visual explanation map    current CAM methods, it was not taken seriously enough
+with Ak denotes the k-th activation map and α k is the     that most CAMs suffer from a lack of theoretical guidance
+importance coefficient attached to Ak. N indicates the num­    to determine what fundamental axioms a faithful explana­
+ber of activation maps of the target layer.Φ (·) is the activa­    tion model ought to satisfy. To address the issue that coef­tion function, most previous state-of-the-art CAMs used the     ficients in most CAMs are determined in a heuristic way,
+ReLU function because only the features having a positive   XGrad-CAM [16] formalizes two axioms that are self-
+influence on the target output are of interest.                   evident properties to better visualize and obtain a reliable
+                                                            explanation of CNN’s output but only verifies their deriva­
+             N                                            tion for ReLU-CNNs. LIFT-CAM [17] reframes the deter­
+LcCAM (A) = Φ    αkAk                             (1)    mination of coefficients in CAM in a novel framework        ( k=1   )     ∑                                       using the additive feature attribution method and derives the
+                                                         importance coefficients on the basis of game theory, never­
+2.2  Variants of CAM                                          theless LIFT-CAM approximates SHAP values with Deep
+                                                         Learning Important FeaTures (DeepLIFT) method, which
+For circumvention of altering and retraining the target model,   may deviate from the true SHAP values when the assump­
+Grad-CAM [13] calculates the coefficient of each activation    tion of linearity is compromised.
+map by averaging gradients of all activation neurons within
+that map. Grad-CAM++ [14] develops the Grad-CAM
+
+                                                                1 3
+=== PDF PAGE 4 ===
+3   Page 4 of 20                                                                                                                                                             Y. He et al.
+
+2.3  Additive feature attribution method                 the target model and has an advantage only a few calls are
+                                                             required to the standard gradient operator.
+The additive feature attribution method defines an explana­      Let f(⋅) denote the target model, x represents the input
+tion framework as follows:                               and the baseline is denoted by xb. Zero-embedding vectors
+                                                             or matrices are usually employed to be the baseline. Inte­
+          N                                              grated gradients adopts the path integral of the gradients
+e (z) = ϕ0 +     ϕizi                                    (2)                                                         along a straight-line path from xb to x. To be more specific,
+             i=1    ∑                                            consider a straight-line path from the preset baseline xb to
+where e defines an explanation model of a target model f(⋅)     x, accumulate the gradients at all points along the path to
+for a specific input x =     x2,       and model predic­    obtain integrated gradients.                      {x1,      · · · xN}                                                   The importance coefficient of the i-th feature of input x
+tion. N is the number of input features, z∈{0, 1}N is a binary    given baseline xb is defined by integrated gradient along thevector of which each element indicates the existence of the
+                                                                         i-th dimension thatcorresponding input feature xi: 1 for existence and 0 for the
+opposite. ϕi represents the importance of the i-th feature xi                                                                                                                ∂f xb + γ x                                                                                                  dγ      (4)                                                                                             γ=0                                                                                                                                                                                                              i                                                                                                       ∫1and ϕ0 works as a baseline explanation. In this framework,     IntegratedGradsi (x) =  xi −xb                                                                                                               (     ∂xi( −xb))explanation model e(z) is expected to well approximate                           (       )
+f (hx (Z)) where hx is a mapping function that maps binary
+                                                    Note that the deep network built out of operators such asvector z to the input feature space with hx (zi) = xi when
+                                                         Sigmoids, ReLUs, and pooling meet the requirement thatzi = 1, otherwise 0 value or a preset reference value.
+                                                                               f(⋅) is differentiable almost everywhere, then coefficients
+   SHapley additive exPlanations: Though several exist­    derived with integrated gradients satisfy the equivalence
+ing explanation methods  [1, 19] adopt the framework     that
+described by Eq. 2 and use various approaches to calculate
+the attribution of input features, only one possible explana­    N
+                                                           IntegratedGradsi (x) = f (x)                       (5)tion model is found to satisfy all three desirable properties                        −ffor fairness and fidelity of model explanation: local accu­ ∑i=1                              ( xb)
+racy, missingness, and consistency [18]. SHapley Addi­
+tive exPlanations (SHAP) values are proposed as a unified   Note that if we set ϕi=IntegratedGradsi(x) and ϕ0=f(xb),
+measure of feature attribution, closely align with the classic    then integrated gradient methods can fit in the framework of
+Shapley value, in combined cooperative game theory [21].     additive feature attribution method described by Eq. 2. The
+  SHAP values that define feature attribution advocates the     result of the integrated gradient method can be viewed to
+three desirable properties mentioned above are formulated    extend the concept of Shapley values from discrete setting
+by:                                                              to continuous setting, obeying axioms of sensitivity, com­
+                                                                 pleteness, and symmetry-preserving, properly emulating
+          (Nϕi =            −|z|)! (|z| −1)! [f (hx (z))    (hx                   the properties of Shapley values. It also equals the Aumann-                  N!            −f     (z\i))]      (3)                                                       Shapley value [22] with baseline xb= 0. Thus, integrated     z∈{0,1}N∑
+                                                              gradient can used to efficiently approximate SHAP values.
+where |z| denotes the capacity of the subset contains all non-
+zeros elements of z. z\i indicates the i-th element of z vector
+zi=0 means absence of the i-th feature while evaluating the    3  Methodology
+prediction of f(⋅).
+                                                         This section first retrospects previous SOTA CAMs and digs
+2.4  Integrated gradient                                     into the tactics they took that limit explanation performance,
+                                                                therefore evoking the motivation behind the hierarchical
+The integrated gradient method proposed sensitivity and   scheme adopted by a novel CAM method, SHARPEN-
+implementation invariance, which are two fundamental axi­   CAM, proposed in this work to produce visual explana­
+oms desirable for feature attribution methods that could not    tions both faithfully and efficiently. The SHARPEN-CAM
+be simultaneously satisfied in previous attribution methods    determines the coefficients of CAMs following a reunion-
+such as LRP [1], and DeepLIFT [19]. The integrated gradi­    redistribution strategy. The activation maps of deep net­
+ent method utilized the identified axioms to guide the design   works are reunited to groups on account of similarity in the
+of the explanation model. The method makes no change to    reunion stage, and then the importance coefficient of each
+                                                       group is determined by the SHAP values formulated as a
+
+1 3
+=== PDF PAGE 5 ===
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation for deep convolutional neural networks                     Page 5 of 20  3
+
+unified solution in an additive feature attribution framework    in the network’s prediction brought by perturbation trans­
+adjusted for the CNNs. In the redistribution stage, the inte­    formed from the activation maps that resemble each other
+grated integral method is used to approximate Shapley val­    are expected to be minor. Thus, measuring the importance
+ues to redistribute the group coefficient to each individual    score for the group of similar activation maps as a whole
+activation map. In the end, we also rationale the reunion-    could yield a good approximation of the final explanation
+redistribution strategy adopted by Sharpen-CAM to acquire    while mitigating computation redundancy. Ablation-CAM
+importance coefficients that better approximate exact SHAP   computes the coefficients of each individual activation map
+values with clear mathematical explanations under the cir­   by switching off the corresponding channel to measure the
+cumstance that deep networks only contain a few non-lin­    change in the classification score. However, with only one
+earities (see Fig. 1).                                        channel switched off at once, the change in the final clas­
+    It’s found that there  is a great chance of observing     sification score may not be significant enough to reflect
+remarkable resemblance among activation maps in CNNs.    the actual importance of that channel due to the existence
+Treating similar activation maps as a unit can effectively    of other channels of similar semantics being activated. To
+avoid confusion and computation redundancy suffered by    evaluate the contribution of similar activation maps taken as
+previous CAM methods.                                   a whole can effectively avoid confusion and further improve
+                                                               the discriminability of the visual explanation map. LIFT-
+3.1  Motivation raised from revisiting SOTA cams    CAM proposes a novel framework for generating the visual
+                                                            explanation map, the explanation model is formulated as a
+The idea of reuniting activation maps and treating them in    linear function of binary variables denoting the existence
+the unit of a group is enlightened by revisiting previous gra­    of corresponding activation maps, and SHAP values are
+dient-free CAM methods being aware of the fact that some    derived as a unified solution for importance coefficients of
+of the activation maps drawn from a specific convolutional    activation maps in the proposed framework. A defect that is
+layer of CNNs may bear a striking resemblance.              hard to ignore is the computation complexity grows expo­
+  Score-CAM perturbs the input image with normalized    nentially with the channel number of activation maps and
+activation maps and observes the change in the output of   makes calculating the exact SHAP value almost impossible.
+the network used as importance weights for a linear combi­    Deriving SHAP values as the importance coefficients for
+nation of the activation maps. Since quite a few activation    groups after the reunion of activation maps could greatly
+maps are of high similarities, differences among the changes    reduce the computation complexity.
+
+
+
+
+
+Fig. 1  Motivation for SHARPEN-CAM was raised from a revisit of previous CAMs
+
+                                                                1 3
+=== PDF PAGE 6 ===
+3   Page 6 of 20                                                                                                                                                             Y. He et al.
+
+3.2  SHARPEN-CAM                                          activation maps utilizing dimension reduction techniques
+                                                    aimed at mitigating the curse of dimensionality to facilitate
+This section introduce the SHARPEN-CAM algorithm,   downstream clustering algorithms. Dimension reduction
+including hierarchical scheme and reunion-redistribution    will remove noisy or irrelevant signals that are detrimental
+strategy adopted for the determination of feature impor­    to the performance of clustering algorithms, and reducing
+tance. The pipeline of high-level steps of SHARPEN-CAM    the complexity of data by projecting it onto a lower-dimen­
+is shown in Fig. 2.                                              sional space can also be friendly to the efficiency of cluster­
+   First, we reunite the activation maps into groups accord­    ing algorithms and make it easier to interpret and analyze.
+ing to their similarities at the target layer and calculate the       In this work, we adopt a dimensionality reduction tech­
+SHAP value as the importance coefficient of each group.    nique in the reunion step to project the activation maps onto
+Next, we apply the integrated gradient method to activation    a lower-dimensional space while preserving the pairwise
+maps to acquire Aumann-Shapley value for each activa­    distances between the activation maps in Euclidean space
+tion map, and then redistribute the group coefficient to their    or a constructed nonlinear space before being clustered and
+members referring to Aumann-Shapley values to derive the    assigned to different groups. Our choice of dimensionality
+importance coefficient of each activation map. Finally, we    reduction technique would not only improve the efficiency
+perform a linear combination of importance coefficients and    of the reunion step but preservation of the pairwise dis­
+activation maps and postprocess the resulting map to obtain    tances would also ensure the approximation to the explana­
+the explanation map.                                            tion generated with exact SHAP values.
+                                                                  Currently, there are various available dimension reduc­
+3.2.1  Activation map reunion                                   tion techniques, ranging from linear to nonlinear regions
+                                                        such as principal component analysis (PCA), t-distributed
+Activation maps are in general high dimensional data even    stochastic neighbor embedding (t-SNE) [23] and isometric
+if drawn from deep layers of the networks, and the sparsity   mapping (Isomap) [24]. In this work, we compare differ­
+of the high dimensional data generally makes it difficult to    ent techniques of dimension reduction in consideration of
+identify meaningful patterns and relationships. In order to    both effectiveness and efficiency on encoding activation
+group similar activation maps together based on their intrin­   maps to a lower dimension assistant for the K-Means clus­
+sic properties, a common strategy is to preprocess the raw    tering method grouping activation maps represent similar
+
+
+
+
+
+Fig. 2  Overview of SHARPEN-CAM
+
+1 3
+=== PDF PAGE 7 ===
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation for deep convolutional neural networks                     Page 7 of 20  3
+
+                                                             Figure 3 visualizes matrices proposed to evaluate how
+                                                                    different dimension reduction methods facilitate the follow-
+                                                   up clustering. Table 1 reports the ablation study of different
+                                                                                                                   2 to mea­                                                             reduction methods for clustering, we use || A −B ||2
+                                                             sure the distance between 2 matrices d( A, B). The Isomap
+                                                     and PCA outperform t-SNE on the Mdist and Mcor,whereas
+                                                   t-SNE is more computationally consuming so we put it off
+                                                               the list. Isomap is found slightly better than the PCA in the
+                                                                 correlation and distance tests, and speed up the clustering
+                                                         procedure almost an order of magnitude faster compare toFig. 3  Visualization of proposed Mcor and Mdist                                                           skipping dimension reduction step without compromise on
+                                                                 clustering performance. We finally choose to adopt IsomapTable 1  Ablation study of different reduction methods for clustering
+                                                                  in SHARPEN-CAM.Evaluation  Clustering time(s)                       d (Mcor, IK)   Mdist, 1K×K                                     −IK× Reduction 0.209            1.40*        3.25d(              )                                                                       3.2.2  Group coefficients beyond heuristicsPCA        0.027            1.42         3.67
+Isomap     0.032*           1.33        3.59*
+t-SNE        0. 687            1.48         3.78             SHAP values as the single unique solution satisfying the
+Bold text for the best and * for the second best performace             local accuracy, missingness, and consistency properties in
+                                                               the framework of additive feature attribution methods are
+semantics. For a fair evaluation of the performance of differ­    desirable for measuring the importance of input features.
+ent methods, we propose to calculate the similarity matrix    However, exact SHAP values normally mean tremendous
+for the final reunion results of activation maps.               computational cost exponentially grows with the number of
+  Drawn form a specific layer of the target CNNs that con­    input features. Current widely used deep neural networks
+tains N channels of activation maps A = {A1, A2, · · · AN}   commonly contain hundreds of activation maps in a certain
+are divided into K  different groups {G1, G2, · · · , GK}     layer, which makes the calculation of exact SHAP values forthrough clustering methods. We propose two matrices Mcor    each individual map almost impractical. Though great effort
+and Mdist to measure the similarity among activation maps    has been made to find efficient substitution to SHAP values,
+classified to same group or belongs to different divisions.    these methods [8, 17] are often facing their own limits to
+The elements of matrix Mcor is defined by                  be model-agnostic or practically efficient. The simplest yet
+                                                               the most effective way to reduce the computational burden
+              1Mcor (i, j) =                  Rs (Am, An)               turns out to be confining the input dimension. The reunion                                                          (6)                                                                strategy in Sect. 3.2.1 that clusters similar activation maps              |Gi| |Gj| Am∈Gi∑  An∈Gj∑                                                              together taken as a whole to be one of the input features
+where |Gi| and |Gj| are the number of activation maps   makes it possible to evaluate the importance of a group of
+belongs to group Gi and Gj. Rs denotes the Spearman’s    action maps to model prediction using exact SHAP values.
+rank order correlation. The elements of matrix Mdist is cal­      Let g(⋅) be the deep feature extraction part of the origi­
+culated by                                                    nal model where activation maps drawn from A = g(X) and
+                                                                               f(⋅) be the deduction part to infer the model prediction f(A).
+                   D (Am, An)            Assume the activation map reunion divides A into K groupsMdist (i, j) =     Am∈Gi   An∈Gj                      (7)       ∑          ∑      ,N}D              |Gi|                  |Gj| maxk.l∈{1,2,···                                     (Ak, Al)       A = G1 ∪G2 ∪· · · ∪GK, we define a mapping function
+                                                       hG(· ) converts binary vector zG ∈{0, 1}K into embedding              ) denotes the distance between two activation    space of activation maps. hG follows the rule that zGi = 1 iswhere D(·                 , ·
+maps in euclidean space.                              mapped to Gi and zGi = 0 means the value of all neurons in
+  The elements of matrices Mcor and Mdist we proposed    the activation maps belonging to Gi are set to 0 represent
+can be somehow viewed as an analogue to the measurement    missingness of the features. SHAP value of a specific fea­
+of similarity of waveform and magnitude when compare    ture group Gi with respect to the target model output equals
+two complex signals, and are often adopted to measure the    to the mean of differences between marginal prediction with
+similarity among attributions in visual explanation method    the presence or absence of Gi across all possible combina­
+[22]. The Mcor and Mdist are expected to approach to iden­    tions of reunited activation map groups, formulated by
+tity matrix IK and 1K×K −IK respectively when similaractivation maps are clustered into the same group.
+
+
+                                                                1 3
+=== PDF PAGE 8 ===
+3   Page 8 of 20                                                                                                                                                             Y. He et al.
+
+           K   zG   !  zG         !αSHAPGi  =        −       −1                       3.2.4  Rethinking reunion-redistribution strategy                        K!                                                          (8)         zG∈{0,1}K                                                             In this section, we rationale the reunion-redistribution strat­
+               f hG zG  −f hG zG\i                      egy adopted in the hierarchical scheme of SHARPEN-CAM
+                                                        proposed in this work for a high-quality yet efficient visualwhere αSHAPGi   denotes the SHAP value of Gi and zG\i means                                                              explanation. SHAP values mentioned in Sect. 2.3 satisfy
+absence of the i-th group of activation maps. f(⋅) tells the                                                                desirable  properties  for producing convincing explana­
+model prediction to the presence of a corresponding combi­                                                                  tions whereas too computationally expensive to be directly
+nation of activation map groups.                                                        adopted in CAM methods. The guideline of the reunion-
+                                                                  redistribution strategy in SHARPEN-CAM is to acquire a
+3.2.3  Redistribution of coefficient via efficient                 saliency map that can better approximate the visual expla­
+approximation                                               nation map obtained using exact SHAP values. We illustrate
+                                                                      tactics adopted in SHARPEN-CAM with a clear mathemati­
+By grouping the similar activation maps together viewed as    cal explanation assuming a fully linearized architecture of
+an elementary entity of input feature in the framework of    the deduction part of the networks. The assumption of lin­
+the additive feature attribution method, we obtain the coef­    earity is adopted in the illustration considering that shallow
+ficient of each group that satisfies desirable properties for a    layers of deep networks closer to the input are found insen­
+fair importance attribution. To further explore the contribu­     sitive to the final model prediction. For choice of activation
+tion of each individual activation map, we adopt a redis­    maps, most state-of-the-art CAMs aim to the convolutional
+tribution strategy that the importance coefficient derived    layer at the bottom, and almost all deduction part, f(⋅), of
+in Sect. 3.2.2 for each activation map group is hierarchi­    current SOTA architectures only contain few non-linearities
+cally assigned to all the members allocated to the respective     (e.g., AlexNet, GoogleNet, and the VGG family).
+group preserving the conservation law as below:
+                                                            Proposition 1  (reunion of similar activation maps towards
+      αSHARPENk     = αSHAPGi                               (9)    better approximation of visual explanation with exact SHAP
+                                                                values): For a deep neural network with deduction part f(⋅)k:Ak∈Gi∑
+                                                                            is fully linearized, if the activation maps are divided into
+SHARPEN-CAM is proposed in this work that distribute the  K different groups, upper bound of the difference between
+SHAP values of reunited groups to group members referring    explanation map acquired with SHAP values  of each
+to the Aumann-Shapley value calculated for each activation    group and exact SHAP values of each individual map,
+map with integrated gradient methods. For the k-th activa­   ∆e(m, n)= eSHARPEN(m, n) −eSHAP(m, n), is given bytion map that belongs to the i-th group Gi
+                                                                    ∆αSHAPk1,k2                                                                                 Ek1,k2∈Gp                              1                                                                                                                  (12)
+                                          Gi                                                    k              )    (10)   |∆e (m, n)| ≾NlEGp                                  −2αAumann−SHAP                                                                                 Ek1,k2∈Gp                                                                                             [|∆Ak1,k2                                                                                       (m, n)|]αSHARPENk     = 2αAumann−SHAPk       + |Gi|(αSHAP
+where Aumann-Shapley value of each activation map is   where Gp denotes the p-th group of  activation maps,
+equal to the summation of the integral of the gradients of all   ∆αSHAPk1,k2  and ∆Ak1,k2(m, n) are the differences between
+neurons, expressed as below:                                  the exact SHAP values and neuron values whose grid coor­
+                                                               dinates are denoted by m, n of k1-th and k2-th activation                                   ∂f (A1,      , γAk,      , AN)                                                                      ·                                                                                  · · ·                          γ=0            · ·                                                      (11)    maps.αAumann−SHAPk       =    Ak (i, j) ∫1                                                                   (i, j)                                 ∂Ak                     i,j∈Λ∑
+where Λ = {1, · · ·                             , H} × {1, · · ·                                                  , W} defines a discrete    Proposition 1  indicates that we can minimize the uppergrid coordinates for activation maps and Ak (i, j) is the   bound  of  the  difference  between  explanation  maps
+activation value of at location of (i, j)-th grid of Ak. From   eSHARPENand  eSHAP   through   reuniting   activation
+another perspective, the redistribution strategy can also be   maps into groups according to their degree of similar­
+viewed as a calibration of importance coefficients based on     ity, which would  effectively reduce  the magnitude  of
+Aumann-Shapley values so that the summation of coeffi­    Ek1,k2∈Gp [|∆Ak1,k2 (m, n)|]. Proposition 1 explains whycients of activation maps within the same group is shifted    the reunion strategy adopted in SHARPEN-CAM helps to
+to a value equals to exact SHAP value calculated for the
+corresponding group.
+
+
+1 3
+=== PDF PAGE 9 ===
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation for deep convolutional neural networks                     Page 9 of 20  3
+
+better emulate the visual explanation derived with exact    package is analyzed for the experiments. The number of
+SHAP value of each individual activation map.                  cluster of activation maps after reunion step is set to 5 since
+                                            we find increasing the cluster number from here will not
+Particularly, we can obtain the exact SHAP values of each    significantly improve the quality of saliency map but com­
+activation map using SHARPEN-CAM for the fully linear­    putation complexity grows rapidly in the experiments.
+ized architectures of f(⋅) (e.g., the ResNet family).
+                                                               4.1  Performance evaluation of SHARPEN-CAM
+Proposition 2  (redistribution of group coefficients precisely
+reproduce the exact SHAP values):                                4.1.1  Qualitative evaluation
+
+The coefficient of each activation maps obtained through   We show that saliency maps of SHAPRN-CAM provide
+redistributing the importance coefficients derived for cor­   more compelling explanation than other methods by yield­
+responding group in SHARPEN-CAM is as same as the    ing more accurate location information and containing less
+SHAP values of each individual activation map when fol­    noise.
+lowing deduction part is fully linear.                            Figure 4 compares various saliency methods in the quali­
+                                                                     tative aspect via representing the visualization of explana­
+αSHARPENk     = αSHAPk      , ∀k ∈{1, 2, · · ·                                                        , N}            (13)    tion for different datasets and deep networks. In all cases,
+                                         SHARPEN-CAM, yields visually interpretable explanation
+                                                      maps. When compared to the other methods, SHARPEN-
+Proposition 2  validate  the  redistribution  strategy taken  CAM does a better job on pinpointing the specific objects
+by SHARPEN-CAM which can help to acquire the exact    essential for classification. Furthermore, SHARPEN-CAM
+SHAP values in the linear case.                                  alleviates pixel noise and neglects trivial evidence. Last, the
+                                                   method succeed in locating multiple objects in Warplane
+Mathematical proof for Proposition 1 and Proposition 2    case by obtaining saliency map focusing the meaningful
+are attached in Appendix. Even the reasoning above is con­    object with sharpen edge.
+ducted assuming a fully linear architecture for deduction
+part of the deep networks, we show in experiments the hier­     4.1.2  Faithfulness evaluation
+archical scheme we propose helps SHARPEN-CAM to bet­
+ter deal with the non-linearities than approximations taken   We first introduce several metrics are widely adopted to
+by other CAMs [17] in the Sect. 4.                            evaluate faithfulness of the CAMs.
+                                                           IC, AD, and ADD. Intuitively, visual explanation map
+                                                           generated by CAM methods LCAM ought to highlight the
+4  Experiments and results                           regions of related input image x are the essences to deter­
+                                                   mine the final prediction of the target model. Set off from
+In this section introduces the experiments conducted and     this point, two metrics Increase in Confidence (IC) and
+contains analysis of the results. In Sect. 4.1, we first compare    Average Drop (AD) are proposed by [14] to evaluate the
+the performance of SHARPEN-CAM with other CAM vari­    faithfulness of visual explanation map for its capability of
+ates adopting the metrics are widely used in previous CAMs    object recognition. An explanation mask me is firstly gener­
+to evaluate generated explanation in the aspects of quality    ated from LCAM that
+and confidence. Derivation of importance coefficients of
+SHARPEN-CAM is justified by demonstrating how closely   me = r (s (LCAM))                                   (14)
+it approximates the exact shape values, superiority of which
+are validated in faithfulness evaluation in Sect. 4.2. Finally,   where s (·) denotes the upsampling operation that adjustwe report the ablation studies to thoroughly investigate    the explanation map to match the same dimension of input
+the influence of “reunion-redistribution” strategy designed   image and r (·) denote the normalization operation that lin­under the hierarchical scheme of SHARPEN-CAM on the    early rescale the value range of explanation map to [0,1].
+visual explanation performance.                            Thus, by overlapping the explanation map to the original
+  The well-kown public classification datasets: PASCAL    image, me ⊙x can preserves the information in the regionVOC (2007 test set), ImageNet (ILSVRC 2012 validation    of input that LCAM regards more influential to the model
+set) and MS COCO (2014 validation set) are used for all    prediction. IC and AD are then defined as
+experiments. In addition, the VGG16 and VGG19 net­
+work pretrained on ImageNet dataset from the torchvision
+
+                                                                1 3
+=== PDF PAGE 10 ===
+3   Page 10 of 20                                                                                                                                                           Y. He et al.
+
+Fig. 4  Visual explanation maps of
+current SOTA saliency methods
+and SHARPEN-CAM proposed
+in this work
+
+
+
+
+
+Table 2  Comparison of various cams on faithful evaluation metrics
+Faithfulness metrics            IC                    AD                   ADD
+                            ImageNet  VOC    COCO    ImageNet  VOC    COCO    ImageNet  VOC    COCO
+VGG16   GradCAM           21.0         21.3       31.9       31.94        50.38     30.74      34.62        48.37     25.66
+         GradCAM++        20.1         23.6       35.5       31.67        48.04     20.87      33.44        47.45     24.16
+         Score-CAM         21.7         22.6       23.9       29.85        46.78     23.66      35.48        49.52     17.35
+          Ablation-CAM      22.4         25.8       35.0       29.03        43.55     23.99      36.52        51.97     26.75
+          Recipro-CAM       22.6         2555.9    35.6       29.57        46.56     23.78      35.74        49.06     25.72
+         LIFT-CAM         25.7*        27.9       39.3       28.16        40.19     18.65*    37.95*      53.81     26.34*
+        SHARPEN-CAM    26.9         27.6*     39.1*     28.40*      41.17*    18.27      38.11        53.35*    26.12
+VGG19   GradCAM           23.5         25.3       32.4       30.45        49.36     29.36      36.76        50.90     27.98
+         GradCAM++        23.3         27.6       32.1       30.13        43.20     18.97      36.34        48.55     28.63
+         Score-CAM         23.2         26.7       25.6       29.98        47.64     22.48      37.25        49.73     24.97
+          Ablation-CAM      23.9         29.1       37.3       28.11        39.43     21.73     39.47*      51.36     28.75
+          Recipro-CAM       23.1         28.7       36.9       29.34        42.12     20.64      38.20        50.89     27.17
+         LIFT-CAM         24.3*        30.5*     40.5*     27.62*      38.75*    17.26*    38.84       51.52*    29.44*
+        SHARPEN-CAM    25.1         31.7       41.2       27.33        37.18     16.98      39.80        52.47     30.13
+Bold text for the best and * for the second best performace. Higher is better for the IC and ADD. Lower is better for the AD
+
+     1 NIC =        I[Yi<Oi]   100                          (15)    parts explanation map considers contributing the most to   N           ×                                        the model prediction is expected to reduce the confidence         i=1  ∑                                                            score of the final output significantly. Thus, Average Drop
+        N                                                     in Deletion (ADD) is put forward, defined as
+AD =      1   max (0, Yi −Oi)   100                (16)    N          Yi    ×                             N          i=1                                                1    Yi   ∑                                  ADD =       −Di   100                       (17)                                       N      Yi  ×where Yi and Oi are the confidence scores predicted by    ∑i=1
+the model when the i-th input image is fed before and after
+masked by the explanation map, respectively. N is the num­   where Di is confidence score when the inverted explanation
+ber of images randomly chosen in evaluation experiments. I   mask is exerted to the input image (1 −me) ⊙x.is an indicator function. In general higher the IC and lower      Table 2 presents the comparison of various CAMs on
+the AD indicates better explanation.                              faithful evaluation metrics shows introduced applied to
+   Besides metrics IC and AD evaluating the visual expla­   VGG16 and VGG19 networks respectively through analyz­
+nation performance in perspective of preservation [17],    ing 1000 randomly selected images from different datas­
+propose a novel metric that evaluates the performance of     ets. Better explanation is expected to obtain higher score
+explanation via the deletion perspective. Muting the input    in the IC and ADD and just the reverse in the AD. Table 1
+
+1 3
+=== PDF PAGE 11 ===
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation for deep convolutional neural networks                    Page 11 of 20  3
+
+shows the results of different faithfulness metrics for vari­    the faithfulness. The deletion test is conducted in an oppo­
+ous CAMs. IC, AD and ADD work in a complementary     site manner, the test starts with the original input image and
+manner were proposed in previous work to reflect the object     iteratively remove δ percentile pixels that are viewed most
+recognition capability of the saliency methods. SHARPEN-    important by the explanation map.
+CAM gain the best scores in most cases, except for several     The deletion curve is expected to drop faster for a bet­
+trials with VGG16 model where LIFT-CAM outperforms     ter explanation, the AUC should be small, while it works
+methods proposed in this work. However, the gap between    in an opposite way for increase curve, which is expected to
+LIFT-CAM and SHARPEN-CAM  is negligible.  It’s not    increase faster for better explanation where the AUC should
+surprising to observe the results since both LIFT-CAM and    be large.
+SHARPEN-CAM aim to approximate SHAP values as the       Figure 5 show the probability curve as a function of per­
+coefficients of combination weights in CAM. The results    centile of pixels, δ, being inserted or deleted in insertion and
+show SHARPEN-CAM has advantage over LIFT-CAM in    deletion tests respectively with different models for Ima­
+the experiments with VGG19 model, indicating our method    geNet dataset. Figure 6 show the results for same experi­
+deals better with the non-linear cases.                      ments conducted on VOC dataset.
+   Area under confidence curve. Though IC, AD, and      Table 3 shows the results of AUC for various CAMs
+ADD only requires one forward run of the target model,    applied to both VGG16 and VGG19 in terms of the faithful­
+metrics mentioned above are all mingled with magnitude    ness evaluation metrics defined by insertion and deletion.
+information of the explanation map, which may interfere   1000 images are randomly selected from each dataset for
+the fairness of the experiments. To eliminate the influence    analysis. Higher is better for insertion and lower is better
+of the magnitude [9], propose insertion and deletion tests    for deletion. Table 2 reports the results of area under the
+which only utilize the rank information derived from the    probability curve. SHARPEN-CAM provides the most reli­
+explanation map. Insertion test starts with a blank image    able explanation achieving the highest score for insertion
+and gradually fill in with the content of the original image  AUC and the lowest score for deletion AUC in most cases,
+ranked by the importance according to explanation map. In    with exception for several trials with VGG16 model where
+the insertion test, we iteratively recover δ percentile pix­   LIFT-CAM show comparable performance. The experi­
+els of the original input image and measure the confidence    ments demonstrate that SHARPEN-CAM excels in sorting
+score which are generally acquired from softmax output of    the pixels based on its relevance to the model prediction,
+the model indicating the probability. In this work δ is set to    especially for models with non-linear deduction part.
+be 0.025 and a confidence curve can be drawn as a function
+of δ. Finally, the area under the confidence curve (AUC)
+is taken to reflect the performance of explanation map on
+
+
+
+
+
+Fig. 5  Results average on 1000 images randomly selected from ImageNet dataset for insertion and deletion test in terms of insertion curve and
+deletion curve
+
+                                                                1 3
+=== PDF PAGE 12 ===
+3   Page 12 of 20                                                                                                                                                           Y. He et al.
+
+
+
+
+
+Fig. 6  Results average on 1000 images randomly selected from VOC dataset for insertion and deletion test in terms of insertion curve and deletion
+curve
+
+4.1.3  Average DCC                                          focuses on containing all relevant features and complex­
+                                                                        ity focuses on the minimum set to do so while Complexity
+Although AD, IC, Insertion and Deletion metrics are widely    evaluates the simplicity and interpretability of the expla­
+applied to evaluate the performance of CAM based methds    nation. By combining these aspects into a single score,
+[25], clearly demonstrated that these metrics can be easily  ADCC provides a holistic assessment of the quality and
+tampered with to produce artificially high results. To coun­    effectiveness of an explanation method. The calculation
+ter this [25], proposed the Average DCC metric (ADCC).    of ADCC involves computing the harmonic mean of these
+It takes into consideration multiple aspects, including the    components:
+average drop in model confidence (Average Drop), the
+coherence of the explanation (Maximum Coherence), and
+the complexity of the explanation (Complexity). Coherency
+
+1 3
+=== PDF PAGE 13 ===
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation for deep convolutional neural networks                    Page 13 of 20  3
+
+Table 3  Results of AUC for various cams in terms of the faithfulness evaluation metrics defined by insertion and deletion
+Faithfulness metrics                   IC                             AD
+                                    ImageNet     VOC       COCO         ImageNet     VOC       COCO
+VGG16      GradCAM              0.4811           0.3000         0.4427          0.1176           0.0562         0.0891
+            GradCAM++            0.4869          0.3228         0.4350          0.1147           0.0506         0.0969
+             Score-CAM             0.5095          0.3214         0.4345         0.1046          0.0476         0.1002
+              Ablation-CAM          0.5032          0.3369         0.4685         0.1061          0.0490         0.0873
+             Recipro-CAM           0.4977          0.3412         0.4576         0.1033          0.0487         0.0954
+            LIFT-CAM             0.5262*         0.3547         0.4712         0.0947          0.0447*        0.0866*
+           SHARPEN-CAM        0.5347          0.3544*        0.4698c        0.0953*         0.0436         0.0852
+VGG19      GradCAM              0.5105          0.1315         0.4671         0.3073          0.0615         0.1874
+            GradCAM++            0.5173          0.1301         0.4592         0.3078          0.0588         0.1786
+             Score-CAM             0.5391           0.1179          0.4437         0.3149          0.0614         0.1793
+              Ablation-CAM          0.5212          0.1284         0.4846         0.3218          0.0579         0.1527
+             Recipro-CAM           0.5254          0.1268         0.4732         0.3146          0.0637         0.1512
+            LIFT-CAM             0.5454*         0.1177*        0.5016*        0.3334*         0.0526*        0.1311*
+           SHARPEN-CAM        0.5598           0.1128          0.5147         0.3457          0.0498         0.1208
+Bold text for the best and * for the second best performace. Higher is better for the IC. Lower is better for the AD
+
+Table 4  Average DCC for various cams
+Faithfulness metrics        VGG16                                  VGG19
+                           ImageNet       VOC        COCO          ImageNet       VOC        COCO
+GradCAM                    53.52               51.41             54.78             69.78               63.23             66.90
+GradCAM++                 75.65               73.32             74.16             74.42               73.85             74.57
+Score-CAM                   81.66               79.86            80.45*           77.56               79.04             78.62
+Ablation-CAM                76.36               74.43             73.89             72.14               70.94             73.11
+Recipro-CAM                 80.27               80.08             79.14            79.87*             80.47*           81.23
+LIFT-CAM                   78.62               75.27             78.92             78.08               74.12             79.24
+SHARPEN-CAM             80.97*             79.92*           80.79             81.87               81.15            80.89*
+Bold text for the best and * for the second best performace
+
+                  1                 1          −1                                      e (i, j)                 +            Coherency (x)                            1               (x)              Proportion =    (i,j)∈Λbbox                          (19)                                                                                  e (i, j)ADCC = 3                           −Complexity        (18)        ∑                  1                                                                                              (i,j)∈Λ        +                                                                            ∑              1 −AD (x)                                     where           Λ =            ,                    ,                                                                                           {1, · · · H} × {1, · · · W}Table 4 reports the results of Average DCC. SHARPEN-     is   the  dimension   of   the   explanation  map  and
+CAM provides the most reliable explanation achieving the   Λbbox = {h1, · · ·                                                                                                                       , h2} × {w1, · · · , w2}    denotes    thehighest score.                                          bounding box attached to the target object.
+                                                            Table 5 shows the proportions of energy located in
+4.1.4  Localization evaluation                             bounding boxes for various CAMs applied to both VGG16
+                                                     and VGG19 models averaged on 1000 randomly selected
+A reliable explanation ought to more clearly indicate what    images. Localization evaluation are conducted on both
+content in the input influence model decision the most.   ImageNet and VOC datasets. Higher is better for the value
+Specifically, highlighted region in the explanation map is    of localization proportion. Table 3 shows that SHARPEN-
+expected to overlap with the target in an object recognition  CAM outperforms previous methods, great more energy
+task. Therefore, energy-based pointing game was proposed    of saliency map are localized in the ground truth bound­
+in [10] employing the localization ability to assess the reli­    ing box. It also corroborates that saliency map generated by
+ability of the explanation. This evaluation metric require   SHARPEN-CAM effectively reduce noises. Neat saliency
+to calculate the proportion of the energy containing in the   maps are expected to work better as “weak” labels for
+bounding box adhere to the object determine the model pre­    weakly-supervised semantic segmentation, which ought to
+diction to the total energy of the explanation map. The met­    be examined in future work.
+ric is formulated as follows:
+
+
+
+                                                                1 3
+=== PDF PAGE 14 ===
+3   Page 14 of 20                                                                                                                                                           Y. He et al.
+
+Table 5  Proportions of energy located in bounding boxes for various cams
+Faithfulness metrics        VGG16                                  VGG19
+                          ImageNet      VOC         COCO           ImageNet      VOC         COCO
+GradCAM                   0.4335             0.4152            0.4723            0.3478             0.3237            0.3612
+GradCAM++                0.4523             0.4363            0.4617            0.3649             0.3358            0.3498
+Score-CAM                 0.5103            0.4986*           0.4984            0.4365             0.4013           0.4617*
+Ablation-CAM               0.4663             0.4634            0.4701            0.4172             0.4094            0.4253
+Recipro-CAM                0.4917             0.4829            0.4942            0.4297             0.4056            0.4574
+LIFT-CAM                  0.5163*           0.4972           0.5146*          0.4458*           0.4126*           0.4592
+SHARPEN-CAM             0.5272             0.5182            0.5217            0.4587             0.4415            0.4706
+Bold text for the best and * for the second best performace.
+
+
+
+
+
+Fig. 7  Results of sanity check while both cascade and independent randomization are resorted to CNNs
+
+4.1.5  Sanity check                                                different networks. The visual explanation result obtained
+                                                   by SHARPEN-CAM can reflect the variation of model
+Previous studies have found several attribution methods    parameters and therefore can illustrate the evolution of
+such as LRP [1] generate the same result even the param­   model performance.
+eters of deep models are randomly perturbed, which implies     The following columns are results after randomizing
+the explanation generated by those methods can not be used   from top the layers or only the target layer for cascade and
+to unveil the internal function mechanism of the netwroks.    independent randomization respectively. Results show that
+To further examine the reliability of SHARPEN-CAM, we   SHARPEN-CAM is sensitive to the evolution of the net­
+conduct sanity check [26] on SHARPEN-CAM. We take   work parameters and its performance.
+both cascade randomization and independent randomiza­
+tion, successively replace parameters of the network by     4.1.6  Efficiency evaluation
+random values from the last to the first layer and directly
+randomize weights of a certain layer respectively in the trial.    Visual explanation maps obtained by CAM based meth­
+  As shown in Fig. 7, as the same as its CAM-based pre­    ods have been more and more employed to assist computer
+decessors [10], SHARPEN-CAM passes the sanity check    vision tasks such as weakly-supervised semantic segmenta­
+in both cascade and independent randomization case for    tion [27], guideline for attention mechanism [28], fine-tuning
+
+1 3
+=== PDF PAGE 15 ===
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation for deep convolutional neural networks                    Page 15 of 20  3
+
+
+
+
+
+Fig. 8  Results of computation consumption and performance (ADCC) with respect to cluster count of SHARPEN-CAM
+
+Table 6  Evaluation in terms of running time for various cams           0.1s rapidly. So we choose the parameter cluster count k
+Run­   GradCAM    Score-CAM   Abla­ LIFT- SHARPEN-    = 5 for SHARPEN-CAM to reconcile both efficiency and
+ning                                       tion- CAM CAM                                                        performance gains.Time                   CAM
+(s)                                                          Table 6 shows evaluation in terms of running time for
+VGG16 0.019         1.384         0.082  0.028  0.067           various CAMs explaining both VGG16 and VGG19 net­
+VGG19 0.022         1.647         0.097  0.031  0.076          works, results are averaged for processing 5000 images cho­
+                                                         sen from ImageNet dataset. Table 6 shows Score-CAM may
+classification [11], and adversarial attack enhancement [29],    require several seconds to generate explanation for classifi­
+etc. Thus, not only the faithfulness and reliability, also the    cation results in experiments with VGG models. Whereas,
+computational efficiency of the explanation methods has   SHARPEN-CAM proposed in this work is as efficient as
+acquired more attention.                             Grad-CAM, Ablation-CAM and LIFT-CAM, only takes
+  We  first discuss the trade-offs between computational     less than 0.1 s, several orders of magnitude faster than the
+efficiency with respect to the cluster count (k) in SHAP com­   Score-CAM.
+putation and performance gains. In the LIFT-CAM paper      Table 7 shows memory consumption for saving inter­
+[2], expriments shows exact SHAP value calculated for each    mediate results to calculate explanation maps for various
+activation map evnentually leads to idea explanation map,   CAMs, in addition to the memory space (denoted by M)
+thus growth of the cluster count (k) will help better approxi­    required to save neuron values of activation maps, Grad-
+mation of exact SHAP values in SHARPEN-CAM, which  CAM and LIFT-CAM requires extra memory for saving
+is also supported by supplementary expriments. However,    either the gradients by back-propogation or contribution
+due to the rule of SHAP value calculation computation    scores calculated by DeepLIFT methods for each neu­
+consumption grows expotentially with cluster count k. As    ron of the activation maps, which leads to a double size
+shown in Fig. 8, the growth of performance gain reflected    of memory comsumption compare to SHARPEN-CAM,
+by ADCC is slowed down after k ≥ 5 while the time con­   Score-CAM and Ablation-CAM. Grad-CAM + + requires
+sumption increases in an expotential manner and exceed    to calcalute higher order derivatives, includes 2nd and 3rd
+
+                                                                1 3
+=== PDF PAGE 16 ===
+3   Page 16 of 20                                                                                                                                                           Y. He et al.
+
+Table 7  Evaluation in terms of     Memory Consumption GradCAM     GradCAM++        LIFT-CAM       SHARPEN-
+memory consumption for various                                                            CAM/
+cams                                                                                                Score-CAM/
+                                                                                                         Ablation-CAM
+                         VGG16/VGG19      ~ 2×M         ~ 4×M              ~ 2×M         ~M
+
+Table 8  Cosine similarities between the coefficients obtained by vari­      Table 8 shows mean of cosine similarities between the
+ous cams and approximation of SHAP values                           coefficients obtained by various CAMs and those from
+Cosine similarity   VGG16                              VGG19                                     SHAP −CAM|20K| for 1000 randomly selected images for                  ImageNet  VOC                                       ImageNet  VOC                                                         both ImageNet and VOC dataset. Table 5 shows SHARPEN-
+GradCAM          0.485       0.441     0.427       0.435    CAM approximates exact SHAP the best on both ImageNet
+GradCAM++        0.437       0.334     0.389       0.348                                                     and VOC datasets, which indicates that coefficients obtained
+Score-CAM         0.389       0.352     0.335       0.358                                                   by SHARPEN-CAM can better approximate the SHAP val­Ablation-CAM      0.943       0.937     0.942       0.926
+                                                                ues, exact solution of whom requires extremely large amountLIFT-CAM         0.981       0.945*    0.973*      0.932*
+                                                             of time. We also find that SHARPEN-CAM, LIFT-CAM andSHARPEN-CAM    0.979*      0.986     0.978       0.987
+Bold text for the best and * for the second best performace          Ablation-CAM demonstrate much higher similarity (greater
+                                                           than 0.9) than Grad-CAM and Grad-CAM++, which may
+order derivatives, even causes higher memory consumption,    explain the superiority of former ones in different evalua­
+roughly 4 times of the memory space is needed compare to    tion metrics. We notice that Score-CAM presents low simi­
+SHARPEN-CAM.                                                   larity even lower than Grad-CAM and Grad-CAM + + still
+                                                         has comparable performance with Ablation-CAM. Unlike
+4.2  Approximation performance of SHARPEN-CAM      other CAMs in the comparison that only need access to the
+                                                          deduction part of the model to derive the importance coef­
+To justify the better performance of SHARPEN-CAM, we     ficients of activation maps, Score-CAM perturbs the input
+show that it better approximates the explanation map gen­   image and require to rerun the whole model. The idea of
+erated using the exact SHAP values whose superiority are    perturbation may lead us to other optimal solution to CAM
+validated in faithfulness evaluation in [17]. In consideration    methods, but computation costs are relatively high and final
+of the number of activation maps are normally in order of    performance is less desirable for now.
+hundreds, which makes calculating exact SHAP values
+unpractical. Instead, we use the coefficients derived with    4.3  Ablation study
+KernelSHAP [18], a widely acknowledged approximation
+approach, as the weights for linear combination of activation    In the ablation study, we mainly explore how the techniques
+maps to generate visual explanation map for comparison.    adopted in the SHARPEN-CAM affect performance of the
+We sample |Π| orderings from {z|z∈{0, 1}N} for approxi­    visual explanation from two aspects. We first investigatemation algorithm denoted by SHAP                    . Accord­    the influence of “reunion-redistribution” strategy designed                       −CAM|Π|ing to law of large numbers, the more orderings we sample,    under the hierarchical scheme. As a two-step algorithm,
+the closer coefficients from SHAP            converge to   we design control experiments  to show how well the                      −CAM|Π|the exact SHAP values. The claim above is also validated     results of experiment support the mathematical reflection
+in [17]. Table 5 shows the cosine similarity between coeffi­    in Sect. 3.2.4 and validate the improvement introduced by
+cients derived from various CAMs and SHAP                    .    reunion and redistribution on performance.                             −CAM|Π|                                                            Table 9 presents the summary of visual explanation per­
+                                                      formance represented on various metrics for ablation study
+
+Table 9  Summary of visual explanation performance represented on various metrics for ablation study
+Metrics         IC + ADD-AD (%)              Insertion-Deletion             Loc. proportion                  Similarity
+             VGG16     VGG19     VGG16     VGG19     VGG16     VGG19     VGG16     VGG19
+× reuni. &        32.81          33.05         0.3238        0.3419        0.4393         0.4376         0.325          0.318
+× redis.
+× reuni. &        36.19*        34.38         0.3607*       0.3524        0.5084         0.4685         0.959          0.938
+✓ redis.
+✓ reuni. &        36.12         37.23*        0.3588        0.3872*       0.5105*       0.5096*       0.961*        0.967*
+× redis.
+SHARPEN        36.61          37.57         0.3666        0.3945        0.5272         0.5182         0.978          0.987
+✓ both
+Bold text for the best and * for the second best performace
+
+1 3
+=== PDF PAGE 17 ===
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation for deep convolutional neural networks                    Page 17 of 20  3
+
+                                                          For a given k0       2,      ,    we haveof “reunion-redistribution” strategy adopted by SHARPEN-                ∈{1,    · · ·  Nl},
+CAM. Key steps of the proposed method, including reunion                      (Nl                                                          αSHAPk0  =            −|A′| −1)! |A′|! [f (A′          (A′)and  redistribution  are compared. The  best  results  are                              Nl!            ∪k0) −f                                                                              A′⊆A/Ak0∑marked in bold and second best are denoted by * as super­
+                                                                            Nl−1      (Nlscript. Table 6 reports the results of ablation experiments for       =    Cs     −s −1)!s!      wk0 (i, j) Ak0 (i, j)                                                                                 Nl−1      Nl!                                                                                s=0proposed “reunion-redistribution” strategy. We show that as     ∑                           (i,j)∈Λ∑                    (21)
+the two components of the proposed two-step strategy, the             Nl−1 1                                              =             wk0 (i, j) Ak0 (i, j)
+reunion step and redistribution step contribute the same to              s=0 Nl                          ∑     (i,j)∈Λ∑
+enhance the explanation on VGG16 model. Whereas for the       =      wk0 (i, j) Ak0 (i, j)VGG19 whose deduction part is of less linearity, the reunion                 (i,j)∈Λ∑
+step are more effective than the redistribution.
+                                                                                If we split the activation maps A into separate groups A
+                                                  ={G1, G2, · · · , GK}, model prediction can be rewritten as
+5  Conclusion
+                                                K
+                                                                                    f (A) =              wk (i, j) Ak (i, j)   b     (22)We propose a hierarchical scheme that the coefficients of                                                                                        p=1                                                              Ak∈Gp (i,j)∈Λ∑CAM is calculated by adopting a “reunion-redistribution”                    ∑ ∑                                                    +
+strategy,  using  additive  feature  attribution methods  to                                                          Then, following similar derivation process, the SHAP
+acquire the importance coefficients of clustered percep­                                                            values of specific group G0 can be expressed as
+tion maps and redistribute to each individual one. This pro­
+cess can also be viewed as recalibration of the coefficients   αSHAPG0  =          wk (i, j) Ak (i, j)                                                                                                                  (23)derived from integrated gradient method with the group                                                            Ak∈G0∑  (i,j)∈Λ∑coefficients. In the paper and supplementary material, we
+introduce a novel approach SHARPEN-CAM as a desirable     Compare the saliency map generated by the exact SHAP
+solutions for the explanation model with more details.         values of each activation map
+  SHARPEN-CAM obtains better approximation on the
+SHAP values, which prove to be a unified and desirable                      Nl
+                                                 eSHAP (m, n) =   αSHAPk   Ak (m, n)                 (24)solution for explaining deep neural networks. It also getsover the drawback of the latter one that results come with      ∑k=1
+economical and practical computation consumption. The      and the explanation map obtained using the SHAP value
+method qualitatively enhances iclarity of visual explana­    of each group for approximation
+tions compare to other SOTA CAMs. It also take the lead on
+comprehensive quantitative evaluation metrics.                                          Nl  K           αSHAPGp
+                                                         eSHARPEN (m, n) =       1 {Ak ∈Gp}      Ak (m, n)    (25)                                                                                  k=1 p=1              |Gp|                           ∑ ∑
+Appendix                                             and the difference between each pixel of the two saliency
+                                            map can be formulated as
+Mathematical explanation  for  the  reunion-redistribution
+strategy.                                              ∆e (m, n) =eSHARP EN (m, n) −eSHAP (m, n)
+   Proof of Proposition 1.                                                            Nl                                        Nl K                                                  =         wk (i, j) Ak (i, j)    (m, n)         1                                                                                   −       {Ak ∈Gp}  Assuming the deduction part of the deep convolutional                k=1                                   k=1 p=1                                                                                                                  (i,j)∈Λ                            ∑                                        ∑                                         ∑                               ∑                                                                              Ak(i, j)neural networks f(⋅) is fully linear, the model output of inter­                                                                                       Ak′∈Gp                                                                                                                         (i,j)∈Λ wk′ (i, j) Ak′                                                                                                                       n)                                                                                               Ak (m,est can be expressed as                          ∑   ∑    |Gp|
+                                                                                                                  (26)
+         Nl
+f (A) =        wk (i, j) Ak (i, j) + b               (20)  ∑       k=1 (i,j)∈Λ∑                                                            Notice that    wk (i, j) Ak (i, j) in the equation equals
+  where wk indicates the weights with respect to the k-th                    i,j∈Λ                              ∑                                                                  to the exact SHAP                                                                             value αSHAPk       , andactivation map Ak and b indicates the bias for the target
+output, respectively.
+
+
+
+                                                                1 3
+=== PDF PAGE 18 ===
+3   Page 18 of 20                                                                                                                                                           Y. He et al.
+
+
+
+             Nl         K                 αSHAP
+∆e (m, n) =    αSHAPk          1             Ak′∈Gp   k′     Ak (m, n)              −                          {Ak ∈Gp}                                              ]                  ∑                         p=1           k=1 [                                                 |Gp|    ∑    ∑
+             Nl  K
+                              αSHAPk   −αSHAP                   1                                                                      k′        (m, n)      =               {Ak ∈Gp}                           k=1                                              |Gp|    ∑ ∑                p=1            Ak′∈Gp∑         K      K                    Ak
+                                    αSHAPk   −αSHAP                                                                               k′        (m, n)      =               1                   {Ak ∈Gp}                             p′=1                                                      |Gp|                       p=1            Ak′∈Gp∑    ∑ Ak∈Gp′∑ ∑         K  K                              Ak
+                                   αSHAPk   −αSHAP      =             1                                                                             k′   Ak (m, n)                       {Ak ∈Gp}             p′=1                                                    |Gp|    ∑ ∑               p=1 Ak∈Gp′∑              Ak′∈Gp∑
+         K  K                  αSHAPk            k′      =        δ (p                  −αSHAP Ak (m, n)                    −p′)             p′=1                                                 |Gp|    ∑ ∑               p=1         Ak∈Gp′∑  Ak′∈Gp∑
+         K   1                                                                                               (27)
+                                                                                      k1     Ak2 (m, n)      =              αSHAPk1   −αSHAP                                                 k2     Ak1 (m, n) + αSHAPk2   −αSHAP    ∑           p=1 |Gp| k1,k2∈Gp∑   [(                )             (                )           ]
+         K   1                                                         (m, n))                                                k2     (Ak1 (m, n)      =             αSHAPk1   −αSHAP                                          −Ak2    ∑           p=1 |Gp| k1,k2∈Gp∑   (                )
+
+  The upper bound of the absolute value of the difference                                ∂γwk (i, j) Ak (i, j)
+                                                                                               γ=0                                                            αAumann−SHAPk       =     Ak (i, j) ∫1                                                                                      ∂Ak (i, j)    dγbetween two saliency map can be obtained with the inequal­                                                                                                           (i,j)∈Λ∑ity that                                                                                               γ=0 γdγ                   (30)                                                  =     Ak (i, j) ∫1         K                                                                                         (i,j)∈Λ∑                1                                                 k2                            =1                                                                                                k                       αSHAPk1   −αSHAP                                                                  2αSHAP∆e (m, n) = p=1 |Gp| k1,k2∈Gp
+            (Ak1 (m, n) −Ak2 (m, n))                                     recall that            K        1                      |Gp|                                                             k2        (28)       ≤Nl    p=1                              αSHAPk1   −αSHAP                   Nl                           |Gp|2 k1,k2∈Gp                       αSHAPGp  =          wk (i, j) Ak (i, j) =     αSHAPk               (m, n)      (m,                                                                                      (31)      × |(Ak1     −Ak2     n)|                                        Ak∈Gp∑  (i,j)∈Λ∑                   Ak∈Gp∑
+                      ∆αSHAPk1,k2  ×         ∼=NlEGp  Ek1,k2∈Gp         (m,                              thus, coefficient of Ak in SHARPEN-CAM is                              |∆Ak1,k2     n)|
+   Since only minor correlation between ∆αSHAPk1,k2  and    αSHARPENk       =2αAumann−SHAPk
+∆Ak1,k2 are observed in the experiments, the upper bound                 1
+                                             +        Gi            αAumann−SHAPjof the absolute value of difference can be written as                   −2                                                                                                |Gi|              j:Aj∈Gi∑                                                             αSHAP                                                                    =21                                                                                         k                                     (32)                     Ek1,k2∈Gp  ∆αSHAPk1,k2                                                               2αSHAP                                                     (29)   (m,   ≾NlEGp|∆e    n)|                         (m,                     Ek1,k2∈Gp [|∆Ak1,k2     n)|]                          1                         1                                             +          αSHAPk                         j                                                   −2      2αSHAP    Proof of Proposition 2.                                                        |Gi|                                                                              Ak∈Gi            j:Aj∈Gi∑                          ∑                                                              Assuming a fully linearized architecture for f(⋅), then the           =αSHAPk
+Aumann-Shapley value of activation map Ak is
+                                                       which is exactly the same as the SHAP value of Ak.
+
+
+
+
+
+1 3
+=== PDF PAGE 19 ===
+SHARPEN-CAM: efficient hierarchical SHAP-based visual explanation for deep convolutional neural networks                    Page 19 of 20  3
+
+Author  contributions  Conceptualization:   Y.Z.H.;  Methodology:     7.   He, C.: RUN: Reversible unfolding network for concealed object
+Y.Z.H., J.Z., E.B.Z.; Formal analysis and investigation: J.Z., E.B.Z.;         Segmentation, <i> arXiv  e-prints, Art. no. arXiv:2501.18783,
+Writing - original draft preparation: Y.Z.H; Writing -review and edit­          2025</i> . ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​4​8​5​5​0​/​a​r​X​i​v​.​2​5​0​1​.​1​8​7​8​3
+ing: Y.Z.H., J.Z., E.B.Z.; Resources: Y.Z.H.; Supervision: Y.Z.H.           8.   Sundararajan, M., Taly, A., Yan, Q.: Axiomatic attribution for
+                                                                    deep networks, Proceedings of the 34th International Conference
+Funding  This research did not receive any specific grant from funding        on Machine Learning, ICML 2017, Sydney, NSW, Australia,
+agencies in the public, commercial, or not-for-profit sectors.                6–11 August 2017, Vol. 70 of Proceedings of Machine Learning
+                                                                          Research, PMLR, pp. 3319–3328. (2017)
+                                                                                9.   Petsiuk, V., Das, A., Saenko, K.: RISE: randomized input sam­Data availability  No datasets were generated or analysed during the                                                                              pling for explanation of black-box models, British Machinecurrent study.                                                                          Vision Conference 2018, BMVC 2018, Newcastle, UK, Septem­
+                                                                           ber 3–6, 2018, BMVA Press, p. 151. (2018)
+Declarations                                                        10. Wang, H., Wang, Z., Du, M., Yang, F., Zhang, Z., Ding, S.,
+                                                                           Mardziel, P., Hu, X.: Score-cam: Score-weighted visual explana­
+Conflict of interest  The authors report there are no competing interests          tions for convolutional neural networks, 2020 IEEE/CVF Con­
+to declare.                                                                  ference on Computer Vision and Pattern Recognition, CVPR
+                                                                Workshops 2020, Seattle, WA, USA, June 14–19, Computer
+                                                                          Vision Foundation / IEEE, 2020, pp. 111–119. (2020)Open Access   This article is licensed under a Creative Commons
+                                                                          11.  Zhang, Q., Rao, L., Yang, Y.: Group-cam: group score-weightedAttribution-NonCommercial-NoDerivatives 4.0 International License,
+                                                                                visual explanations for deep convolutional networks. CoRR. Abswhich permits any non-commercial use, sharing, distribution and
+                                                                             (2021). arXiv:2103.13859reproduction in any medium or format, as long as you give appropri­
+                                                                        12.  Zhou, B., Khosla, A., Lapedriza, À., Oliva, A., Torralba, A.:ate credit to the original author(s) and the source, provide a link to the
+                                                                       Learning deep features  for discriminative  localization, 2016Creative Commons licence, and indicate if you modified the licensed
+                                                           IEEE Conference on Computer Vision and Pattern Recognition,material. You do not have permission under this licence to share
+                                                 CVPR 2016, Las Vegas, NV, USA, June 27–30, IEEE Computeradapted material derived from this article or parts of it. The images or
+                                                                                Society, 2016, pp. 2921–2929. (2016)other third party material in this article are included in the article’s Cre­
+                                                                        13.  Selvaraju, R.R., Cogswell, M., Das, A., Vedantam, R., Parikh, D.,ative Commons licence, unless indicated otherwise in a credit line to
+                                                                                Batra, D.: Grad-cam: Visual explanations from deep networksthe material. If material is not included in the article’s Creative Com­
+                                                                               via gradient-based localization, IEEE International Conferencemons licence and your intended use is not permitted by statutory regu­
+                                                                on Computer Vision, ICCV 2017, Venice, Italy, October 22–29,lation or exceeds the permitted use, you will need to obtain permission
+                                                           IEEE Computer Society, 2017, pp. 618–626. (2017)directly from the copyright holder. To view a copy of this licence, visit ​
+                                                                        14.  Chattopadhyay, A., Sarkar, A., Howlader, P., Balasubramanian,h​t​t​p​:​/​/​c​r​e​a​t​i​v​e​c​o​m​m​o​n​s​.​o​r​g​/​l​i​c​e​n​s​e​s​/​b​y​-​n​c​-​n​d​/​4​.​0​/.
+                                                                            V.N.: Grad-cam++: Generalized gradient-based visual explana­
+                                                                                  tions for deep convolutional networks, 2018 IEEE Winter Con­
+                                                                            ference on Applications of Computer Vision, WACV 2018, Lake
+References                                                        Tahoe, NV, USA, March 12–15, 2018, IEEE Computer Society,
+                                                                             pp. 839–847. (2018)
+                                                                        15.  Desai, S., Ramaswamy, H.G.: Ablation-cam: Visual explanations1.   Krizhevsky, A., Sutskever, I., Hinton, G.E.: Imagenet classififica­
+                                                                                  for deep convolutional network via gradient-free localization,     tion with deep convolutional neural networks. Commun. AC. 60,
+                                                           IEEE Winter Conference on Applications of Computer Vision,    84–90 (2017)
+                                           WACV 2020, Snowmass Village, CO, USA, March 1–5, 2020,2.  Redmon,  J., Farhadi, A., YOLO9000: better, faster, stronger,
+                                                                  IEEE, pp. 972–980. (2020)    IEEE Conference on Computer Vision and, Recognition,  P.:
+                                                                        16.  Fu, R., Hu, Q., Dong, X., Guo, Y., Gao, Y., Li, B.: Axiom-based   CVPR 2017, Honolulu, HI, USA, July 21–26, 2017, IEEE Com­
+                                                                       grad-cam: Towards accurate visualization and explanation of     puter Society, 2017, pp. 6517–6525. (2017)
+                                                                             cnns, 31st British Machine Vision Conference 2020, BMVC3.   Li, B., Yan, J., Wu, W., Zhu, Z., Hu, X., High performance visual
+                                                                       2020, Virtual Event, UK, September 7–10, 2020, BMVA Press,     tracking with siamese region proposal network, IEEE Conference
+                                                                        (2020)    on Computer Vision and, Recognition, P.: CVPR 2018, Salt Lake
+                                                                        17.  Jung, H., Oh, Y.: Towards better explanations of class activation     City, UT, USA, June 18–22, 2018, Computer Vision Foundation /
+                                                                    mapping, 2021 IEEE/CVF International Conference on Com­    IEEE Computer Society, 2018, pp. 8971–8980. (2018)
+                                                                              puter Vision, ICCV 2021, Montreal, QC, Canada, October 10–17,4.   Chen, L., Zhu, Y., Papandreou, G., Schroffff,  F., Adam, H.:
+                                                                       2021, IEEE, pp. 1316–1324. (2021)    Encoder-decoder with atrous separable convolution for seman­
+                                                                        18.  Lundberg, S.M., Lee, S.: A unifified approach to interpreting      tic image segmentation, Computer Vision - ECCV 2018–15th
+                                                                model predictions, Advances in Neural Information Processing    European Conference, Munich, Germany, September 8–14, 2018,
+                                                                   Systems 30: Annual Conference on Neural Information Process­     Proceedings, Part VII, Vol. 11211 of Lecture Notes in Computer
+                                                                           ing Systems 2017, December 4–9, 2017, Long Beach, CA, USA,     Science, Springer, pp. 833–851. (2018)
+                                                                             pp. 4765–4774. (2017)5.   He,  C.,  et  al.: Camouflaged Object Detection with Feature
+                                                                        19.  Shrikumar, A., Greenside, P., Kundaje, A.: Learning important    Decomposition and Edge Reconstruction, 2023 IEEE/CVF Con­
+                                                                                 features through propagating activation difffferences, Proceed­     ference on Computer Vision and Pattern Recognition (CVPR),
+                                                                             ings of the 34th International Conference on Machine Learning,    Vancouver, BC, Canada, 2023, pp. 22046–22055. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​
+                                                   ICML 2017, Sydney, NSW, Australia, 6–11 August 2017, Vol. 70        1​0​.​1​1​0​9​/​C​V​P​R​5​2​7​2​9​.​2​0​2​3​.​0​2​1​1​1
+                                                                             of Proceedings of Machine Learning Research, PMLR, pp. 3145–6.   Li, X., Liu, X., Qi, L., Dong, J.: Weakly supervised camouflaged
+                                                                       3153. (2017)     object detection based on the SAM model and mask guidance.
+                                                                        20.  Byun, S.-Y.: and W. Lee,ReciproCAM: Lightweight Gradient-    Image Vis. Comput. 159, 0262–8856 (2025)
+                                                                                  free Class Activation Map for Post-hoc Explanations, in Pro­
+                                                                         ceedings of the IEEE/CVF Conference on Computer Vision and
+                                                                               Pattern Recognition (CVPR) Workshops, pp. 8364–8370. (2024)
+
+                                                                1 3
+=== PDF PAGE 20 ===
+3   Page 20 of 20                                                                                                                                                           Y. He et al.
+
+21.  Shapley, L.S.: A value for n-person games, title (1952)               27.  Chen, Z., Wang, T., Wu, X., Hua, X., Zhang, H., Sun, Q.: Class
+22.  Khakzar, A., Baselizadeh, S., Khanduja, S., Rupprecht, C., Kim,          re-activation maps for weakly-supervised semantic segmentation,
+     S.T., Navab, N.: Neural response interpretation through the lens       IEEE/CVF Conference on Computer Vision and Pattern Recogni­
+     of critical pathways, IEEE Conference on Computer Vision and           tion, CVPR 2022, New Orleans, LA, USA, June 18–24, IEEE,
+     Pattern Recognition, CVPR 2021, virtual, June 19–25, 2021,         2022, pp. 959–968. (2022)
+    Computer Vision Foundation / IEEE, pp. 13528–13538. (2021)       28.  Xu, S., Chang, D., Xie, J., Ma, Z.: GRAD-CAM guided channel-
+23.  van der Maaten, L., Hinton, G.: Visualizing data using t-sne. J.           spatial attention module for fifine-grained visual classifification,
+    Mach. Learn. Res. 9, 2579–2605 (2008)                            2021 IEEE 31st International Workshop on Machine Learning
+24.  Tenenbaum, J.B., de Silva, V., Langford, J.C.: A global geomet­          for Signal Processing (MLSP), Gold Coast, Australia, October
+      ric framework for nonlinear dimensionality reduction. Sci. 290,         25–28, IEEE, 2021, pp. 1–6. (2021)
+    2319–2323 (2000)                                                 29.  Jalwana, M.A.A.K., Akhtar, N., Bennamoun, M., Mian, A.:
+25.  Poppi, S., Cornia, M., Baraldi, L., Cucchiara, R.: Revisiting The      CAMERAS: enhanced resolution and sanity preserving class
+     Evaluation of Class Activation Mapping for Explainability: A          activation mapping for image saliency, IEEE Conference on
+    Novel Metric and Experimental Analysis, 2021 IEEE/CVF Con­        Computer Vision and Pattern Recognition, CVPR 2021, virtual,
+     ference on Computer Vision and Pattern Recognition Workshops         June 19–25, 2021, Computer Vision Foundation  / IEEE, pp.
+    (CVPRW), Nashville, TN, USA, pp. 2299–2304, (2021). ​h​t​t​p​s​:​/​/​d​        16327–16336. (2021)
+        o​i​.​o​r​g​/​1​0​.​1​1​0​9​/​C​V​P​R​W​5​3​0​9​8​.​2​0​2​1​.​0​0​2​6​0
+26.  Adebayo, J., Gilmer, J., Muelly, M., Goodfellow, I.J., Hardt, M.,     Publisher’s note  Springer Nature remains neutral with regard to juris­
+    Kim, B.: Sanity checks for saliency maps, Advances in Neural     dictional claims in published maps and institutional affiliations.
+     Information Processing Systems 31: Annual Conference on Neu­
+      ral Information Processing Systems 2018, NeurIPS 2018, Decem­
+     ber 3–8, Montréal, Canada, 2018, pp. 9525–9536. (2018)
+
+
+
+
+
+1 3

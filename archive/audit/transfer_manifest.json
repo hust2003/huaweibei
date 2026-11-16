@@ -1,0 +1,1242 @@
+[
+  {
+    "path": "audit/archive_contents.json",
+    "bytes": 45889,
+    "sha256": "2d06b5a8034956e0a9bb9d2281d61a5039841fa9cc115b3387b9db871983fc59"
+  },
+  {
+    "path": "audit/checkpoint_metadata.json",
+    "bytes": 953173,
+    "sha256": "f6b11b1648edb5ced0c5e288a5dca0d33bca42de3ed8db2d196aaee2d2d2f68e"
+  },
+  {
+    "path": "audit/checkpoint_summary.csv",
+    "bytes": 1574,
+    "sha256": "65fcf4a196a6766d7ca5e03c469367ac6d883de0831c1105b9993c4c3a999937"
+  },
+  {
+    "path": "audit/competition_data_audit.json",
+    "bytes": 3929,
+    "sha256": "58506f8b3baff359eb441a7e11b6d4a060508ea9f944c70a26375a3c351bd22e"
+  },
+  {
+    "path": "audit/data_audit.json",
+    "bytes": 3898,
+    "sha256": "cc5868445ed757e4dd81e8b097295561985710b426e824cb548974a24f1cba81"
+  },
+  {
+    "path": "audit/EXPERIMENT_PLAN.md",
+    "bytes": 6826,
+    "sha256": "c50c800d5d0fe3aa3ddf7ef83982e69b646a30d5926b2f6b6bb0216077a16ff5"
+  },
+  {
+    "path": "audit/extracted_data.json",
+    "bytes": 9770,
+    "sha256": "a132c02e40122e276099d5394ebebd095904e351db11464bb716fd5ac5e5f1b7"
+  },
+  {
+    "path": "audit/figures/mqa_page_5.png",
+    "bytes": 252306,
+    "sha256": "e0bb88693d1909a35bbec52bca9106e26b66a8e1b696dd15875d34b9a70ae50f"
+  },
+  {
+    "path": "audit/figures/mqa_page_9.png",
+    "bytes": 256458,
+    "sha256": "deb0cff7b3073ef7cb017809464e83456b2a8a3e47af1580bf91e94bc9ba5f7b"
+  },
+  {
+    "path": "audit/local_verification.json",
+    "bytes": 431,
+    "sha256": "a84080f164f72d81ed221c62f83a08a623ac3066435d151bcce445c9cbf04af3"
+  },
+  {
+    "path": "audit/PROJECT_REVIEW.md",
+    "bytes": 10663,
+    "sha256": "74c37201e66cd7dc182e096c39f657b168dbc5113f248f0f02018727f01f4247"
+  },
+  {
+    "path": "audit/PUBLIC_DATASETS.md",
+    "bytes": 2138,
+    "sha256": "3ef4e24a429d6c7bd8727674699c42eaa6eede6729b20ed3f927898c1b64f063"
+  },
+  {
+    "path": "audit/source_inventory.csv",
+    "bytes": 13707,
+    "sha256": "963aba26023f76318fde620c7443f81b2fa02f8843f4d271f56915a5fdd27e13"
+  },
+  {
+    "path": "audit/text/competition_report.txt",
+    "bytes": 206324,
+    "sha256": "b42045747752476e3c1270e03320d68dbf8da6a136dd8c29a73fe14fad417bab"
+  },
+  {
+    "path": "audit/text/mqa_msa.txt",
+    "bytes": 116136,
+    "sha256": "1842fd187ed370cf58e6251a7180b24fbf20075d8fb65ce56965143a0feabaaa"
+  },
+  {
+    "path": "audit/text/other_reference.txt",
+    "bytes": 108863,
+    "sha256": "e4b16cd48a1c1391da33dbeeb512392690111a222d8ff92e6d01d125262162cf"
+  },
+  {
+    "path": "data/aligned_50_sample.pkl",
+    "bytes": 167824941,
+    "sha256": "9e268c56454b591c9a535d96fb3715f47765503cbe987c86dc8998f46a5f6c95"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_01.pkl",
+    "bytes": 50942,
+    "sha256": "b45b89a7eea55278abb130d44a6ee21128df5aa3239e68c968f9ac7743cfa0ea"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_02.pkl",
+    "bytes": 50942,
+    "sha256": "6a628897c4b8c5e94e37f23bce680aad500fa8545414234f3564a58577c1023b"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_03.pkl",
+    "bytes": 50942,
+    "sha256": "52bb6e11f4bba301e1bd90916dc9ad3a0d2d0885fec4598e3e737e2c4d100b6f"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_04.pkl",
+    "bytes": 50942,
+    "sha256": "ee1f4781ee7b7bc37e71a13e4bc53eedc8327d96a69c246964d0e84a8aa99f72"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_05.pkl",
+    "bytes": 50942,
+    "sha256": "9f8e5bae8488d8ee1576b1686864b7d8fc9970cfa720758fb040b9293b7e3619"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_06.pkl",
+    "bytes": 50942,
+    "sha256": "9e973621f141b1af24fc3686ac329a10b66ba2b84d18c21918e86bf0429f790d"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_07.pkl",
+    "bytes": 50942,
+    "sha256": "62dd394e23c80af2898e039d7eb6f47556d747887331fa2853dad72e13bb223b"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_08.pkl",
+    "bytes": 50942,
+    "sha256": "e668faea97f9a338051c19ee66383df799b2e461d6d079df8c5f92b32bd6437e"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_09.pkl",
+    "bytes": 50942,
+    "sha256": "ef57769eaa05f53a7d588948d565876356898658d9945202058ca763e53748b2"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_10.pkl",
+    "bytes": 50942,
+    "sha256": "7c87d84d69e0e68b9252c9839747558d07a91fd2d079a9a0850683d0d197241e"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_11.pkl",
+    "bytes": 50942,
+    "sha256": "10e9d5443cecf2de9170deaa56995de0cf9c52580a74cd334de8fea0e4a735f2"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_12.pkl",
+    "bytes": 50942,
+    "sha256": "d0342f4931a05e40fb0a3220010f1ac801a2f06d123bc4d9a7dc5355794347ba"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_13.pkl",
+    "bytes": 50942,
+    "sha256": "9e2144ab4385636b259d9e358c7e511be5242c89340f894473317b7757f218b7"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_14.pkl",
+    "bytes": 50942,
+    "sha256": "f6d45e8fa882062f70fd48ee1f7584b0a75ea0ed1c85a9eb218684e954dc1b82"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_15.pkl",
+    "bytes": 50942,
+    "sha256": "263b960d4d66b25a3db447fb7a16aee7b7d735e8bee3fe55c7869ad3103bf9d4"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_16.pkl",
+    "bytes": 50942,
+    "sha256": "df8b4c881e3fc971d532988bbd161d8d9bf8c5d16c3e7a559bb7a4045e96547f"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_17.pkl",
+    "bytes": 50942,
+    "sha256": "b6c64a55fb8050cb9fda15b0245df8f16b20d2a25d9368485dd1229e213fdba5"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_18.pkl",
+    "bytes": 50942,
+    "sha256": "dc8eb37586b93bdd4debe895041275fdabb94c3392bde667b4e0ccdc6429fab1"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_19.pkl",
+    "bytes": 50942,
+    "sha256": "d3a912bc3c70b60c1021babc521f28a6a34f9e916c164ad0191182e587c2385a"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_20.pkl",
+    "bytes": 50942,
+    "sha256": "bf24c7189bba3904e911dd452266078d8ff15768438a9069e6596ff73a4b925e"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_21.pkl",
+    "bytes": 50942,
+    "sha256": "c0605bd5757ff0c5dea345c96236ed7168ff976d37843572143efe11d6454600"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_22.pkl",
+    "bytes": 50942,
+    "sha256": "6f9dc33f9d3e5680ee3a3b2b0c53b1bac51fb98f1d75375a2cb1224cd7bd4d43"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_23.pkl",
+    "bytes": 50942,
+    "sha256": "5200bd05e2611777875eb1d88826bb56bb71dee4c708fec9d9f851222d243aae"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_24.pkl",
+    "bytes": 50942,
+    "sha256": "76b1c126e2043f90afd5af00d51299bc8f5bf1bee8148f5ff904ccbeb931a5e5"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_25.pkl",
+    "bytes": 50942,
+    "sha256": "88d52e2d0b0229ad6ec638e6e7463f6852f127ae9308fbee1cbc2405d8ebc4c8"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_26.pkl",
+    "bytes": 50942,
+    "sha256": "e483daa1391987552f9ee7f21bffec918dd61267af36885a9ae3073813193234"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_27.pkl",
+    "bytes": 50942,
+    "sha256": "27f16bbd4541196bb33f4caa36e038b2ff66fa72649f1b22f2328a5630de37ad"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_28.pkl",
+    "bytes": 50942,
+    "sha256": "81def781fa8fa5aebb555631b59ce48ee71a10c9e4226f1a5b6d91a2078f8f32"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_29.pkl",
+    "bytes": 50942,
+    "sha256": "8caf12e71117bd7334be12aba5af6322fb02a2397f8e2402e75391f4f9ef3686"
+  },
+  {
+    "path": "data/attachment3_aligned/附件3_30.pkl",
+    "bytes": 50942,
+    "sha256": "a6b272abb5d083804b6902054d4180d55d3c1d5822c483967e70e6a9657546d3"
+  },
+  {
+    "path": "data/attachment4_aligned/01.pkl",
+    "bytes": 199376,
+    "sha256": "5a08410ee779863238edcf349556a2f8e10490a70e02fc95001a64f6c8d17452"
+  },
+  {
+    "path": "data/attachment4_aligned/02.pkl",
+    "bytes": 199111,
+    "sha256": "88ed34a500bd7f11027ffc97205e23fdcde162b32bee9c447367b026b41608ac"
+  },
+  {
+    "path": "data/attachment4_aligned/03.pkl",
+    "bytes": 199400,
+    "sha256": "237a657ffb78b451b4e504ab8021e6072de404afd83d3b08be1560e98ca62860"
+  },
+  {
+    "path": "data/attachment4_aligned/04.pkl",
+    "bytes": 199256,
+    "sha256": "f7d7291b6ed0050ad3fd439bd3f85ce6fafb230a6399366a76e0b52f017bf4a7"
+  },
+  {
+    "path": "data/attachment4_aligned/05.pkl",
+    "bytes": 199067,
+    "sha256": "c6948e101e25656832290edf03daaf400b9a566e912775193d5f3ecdf9388eec"
+  },
+  {
+    "path": "data/attachment4_aligned/06.pkl",
+    "bytes": 199472,
+    "sha256": "8c432420054ac28bfcacbbee18d0e8397bc87fa0c7e8cbb11f525d6e366fdd57"
+  },
+  {
+    "path": "data/attachment4_aligned/07.pkl",
+    "bytes": 200148,
+    "sha256": "f16e44523bd82862435489552910ef3b801dd5b7501d67b84b83ee1496b0c5a0"
+  },
+  {
+    "path": "data/attachment4_aligned/08.pkl",
+    "bytes": 199075,
+    "sha256": "a1cccd885234d22478f30d0a3b253277e0567abaecc6ac683734b7e3dfc255c4"
+  },
+  {
+    "path": "data/attachment4_aligned/09.pkl",
+    "bytes": 199083,
+    "sha256": "f00ad50bdc14a4c9fe58fb4e421d6c8ee052d281d917766314f2846e48af8ff7"
+  },
+  {
+    "path": "data/attachment4_aligned/10.pkl",
+    "bytes": 199344,
+    "sha256": "693326817b8253fc907a3c1df1b05dd1f10c7bc756a86ce125bb903b01eaf571"
+  },
+  {
+    "path": "data/attachment4_aligned/11.pkl",
+    "bytes": 199067,
+    "sha256": "6e4c4b2fe76d6bbc56d1d21447ec9dff5309adb1227de8adab116ff703f42ffb"
+  },
+  {
+    "path": "data/attachment4_aligned/12.pkl",
+    "bytes": 199572,
+    "sha256": "5d003f471f20ac8d51553c3b217fc594075067a4c806fc07139839d681a97032"
+  },
+  {
+    "path": "data/attachment4_aligned/13.pkl",
+    "bytes": 199352,
+    "sha256": "e2d3d3c55bc52e7178e6e7f9b28e677018f14c76966d9ec5ac486d8fbbfd8281"
+  },
+  {
+    "path": "data/attachment4_aligned/14.pkl",
+    "bytes": 199456,
+    "sha256": "5a07719d0610e979be9cc58f4137c951259048fe6ab9918cafd9e27d62f0b5dd"
+  },
+  {
+    "path": "data/attachment4_aligned/15.pkl",
+    "bytes": 199296,
+    "sha256": "1fd8521f61b769038a991088f11a9693e0ad9f05ad92f9924d502cc147a7cd1f"
+  },
+  {
+    "path": "data/attachment4_aligned/16.pkl",
+    "bytes": 198987,
+    "sha256": "5528f121c021c3648f41e013e829c0a73870eafbbde73415147a074be81d722f"
+  },
+  {
+    "path": "data/attachment4_aligned/17.pkl",
+    "bytes": 199352,
+    "sha256": "7b841ea3fdea42ef7d0ba607d90ea61a86a44066eb4ee3d1a70e8180a7b47796"
+  },
+  {
+    "path": "data/attachment4_aligned/18.pkl",
+    "bytes": 199908,
+    "sha256": "1fc0a00c832183dceeae626937716da6c4c096f621a7706c9268b76dedfa7f06"
+  },
+  {
+    "path": "data/attachment4_aligned/19.pkl",
+    "bytes": 199652,
+    "sha256": "ef099682c44a9e6ba5135a74d4babf12a91ba5ee2895b32d191679244dd1c221"
+  },
+  {
+    "path": "data/attachment4_aligned/20.pkl",
+    "bytes": 199516,
+    "sha256": "c9aed197e075fa99518e71cbb2ed17406178d9237d40c785409eacf1fa7f1a68"
+  },
+  {
+    "path": "data/competition_aligned_50.pkl",
+    "bytes": 993842861,
+    "sha256": "66e867aa74bc70a844e806e5571e371c9abb4a35f9e2887ce9b4d97ff2cb8fcd"
+  },
+  {
+    "path": "data/competition_label.xlsx",
+    "bytes": 423826,
+    "sha256": "0d6351ace01a2edee8861b21b2893c82d916d2a3e8b69d3b4f832ca841349875"
+  },
+  {
+    "path": "data/competition_source.zip",
+    "bytes": 342511994,
+    "sha256": "d21d2e5c283a8e5b3b63ad1eac0a1f6cc76c1da6e4e91513b0aa6e91081b7fc6"
+  },
+  {
+    "path": "legacy_artifacts/问题1_特征提取与对齐/q1_figure_bundle.zip",
+    "bytes": 25465236,
+    "sha256": "065717ae0d87f738151ab62afee8a3206759650a4132afb8ad00c60a4efb518c"
+  },
+  {
+    "path": "legacy_artifacts/问题1_特征提取与对齐/对齐结果/alignments.tar.gz",
+    "bytes": 65813,
+    "sha256": "dba37907d691bc291558e9a7be47839df6c9b78eab1c803341a5612f964883e1"
+  },
+  {
+    "path": "legacy_artifacts/问题1_特征提取与对齐/特征文件/features_word_aligned_50.pkl",
+    "bytes": 19360038,
+    "sha256": "59d64a56bfb2d96ffc6091f23c75aa5e54fea495e55ec8f61ab3265eab5d4a43"
+  },
+  {
+    "path": "legacy_artifacts/问题1_特征提取与对齐/统计报告/alignment_audit_100.csv",
+    "bytes": 9206,
+    "sha256": "a999138e81b399a200e3d0bde817b3f69659ddda9b4d362f1d62eea9f889d2c5"
+  },
+  {
+    "path": "legacy_artifacts/问题1_特征提取与对齐/统计报告/attachment1_manifest.csv",
+    "bytes": 30433,
+    "sha256": "9bac35ce32aaf1bb2fd9926751a467c35264f2d986de0a4953eb22047a58c01b"
+  },
+  {
+    "path": "legacy_artifacts/问题1_特征提取与对齐/统计报告/error.csv",
+    "bytes": 3,
+    "sha256": "bd85bcdb8d4e613a79cb62d0903946ad10c83e63dc75f67614c159c0dbf4d184"
+  },
+  {
+    "path": "legacy_artifacts/问题1_特征提取与对齐/统计报告/feature_summary_100.csv",
+    "bytes": 37431,
+    "sha256": "24b0b3300a9499fdba0201376cc088e9019c5946a82a46317c24b26ef3a22576"
+  },
+  {
+    "path": "legacy_artifacts/问题1_特征提取与对齐/统计报告/feature_summary_wide_100.csv",
+    "bytes": 8032,
+    "sha256": "8d384eaa5ee3150b8f07459bc412b437242803429352eb721ad30dd438488383"
+  },
+  {
+    "path": "legacy_artifacts/问题2_鲁棒性预测/性能评估/validation_ensemble_metrics.json",
+    "bytes": 621,
+    "sha256": "d494de54db4bed0504d46998432b0788b114950c085b0c78a3e621291da13614"
+  },
+  {
+    "path": "legacy_artifacts/问题2_鲁棒性预测/性能评估/validation_ensemble_predictions.csv",
+    "bytes": 86788,
+    "sha256": "5714c998226f52c948fbcb5547d41ac459728eb0eab9607877c763f3a693fb9f"
+  },
+  {
+    "path": "legacy_artifacts/问题2_鲁棒性预测/模型配置/ensemble.json",
+    "bytes": 1657,
+    "sha256": "69b8c698faa0d70ef19de1e4f9eb68191db5d89397f2bc328bd6aa8ba0e6006b"
+  },
+  {
+    "path": "legacy_artifacts/问题2_鲁棒性预测/模型配置/seed_1111/config.json",
+    "bytes": 1692,
+    "sha256": "18b74b9684db51432e924033e02f0e80c4fd4001d02464e1548c3f98e538b2f2"
+  },
+  {
+    "path": "legacy_artifacts/问题2_鲁棒性预测/模型配置/seed_1112/config.json",
+    "bytes": 1692,
+    "sha256": "13ba493435976bb100b7ff7266b3aba130eb69b1c1e98edbe531e0d700c450bf"
+  },
+  {
+    "path": "legacy_artifacts/问题2_鲁棒性预测/模型配置/seed_1113/config.json",
+    "bytes": 1692,
+    "sha256": "6d06b513e57a39453c06d049d2f20be5a2eb596cc12a613b104562638d914d2f"
+  },
+  {
+    "path": "legacy_artifacts/问题2_鲁棒性预测/预测结果/attachment3_predictions.csv",
+    "bytes": 4830,
+    "sha256": "f582db7eef06506725d13f43a46c0b258a243aea0e91a530fc069510ddf2c8d6"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/q3_explainability_evidence.zip",
+    "bytes": 6016706,
+    "sha256": "5861266c7a6faa6ccbe3f80bbbfb894e78075542152adbb15b52c6f53e585b1f"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/01_audio.npy",
+    "bytes": 528,
+    "sha256": "1f8c5dc776b0086e0eea0fab105ba6d384ebd157f85ab868e6a8217bc83dadac"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/01_text.npy",
+    "bytes": 528,
+    "sha256": "c2f1a197d08e415611625f64a96580124970e317279b697c810216f9ae164c17"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/01_vision.npy",
+    "bytes": 528,
+    "sha256": "853748c863565f9541e38dce5c71925f65b4cda56685b530b055633206154bd8"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/02_audio.npy",
+    "bytes": 528,
+    "sha256": "23c2c0e0a9ebdfa7ca131fafe2897dce86640fac61c48d3c52bc96a4f61833e6"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/02_text.npy",
+    "bytes": 528,
+    "sha256": "07931d8435900e4e615c58c491979a788e93fffe8de221f3b91b2bcc1f01874d"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/02_vision.npy",
+    "bytes": 528,
+    "sha256": "78d201ee6827b165b30159e45ead0bb6e3f58397f37daf5c7dc56ca1e73c0ff5"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/03_audio.npy",
+    "bytes": 528,
+    "sha256": "060a24730c1f1853999845b4c7170b814146a116188ef1bb25ba9c5dbc630663"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/03_text.npy",
+    "bytes": 528,
+    "sha256": "dc43c52df2686349526471fdd4b55e1fd605feb53dcc5fc9dbd17ed6832463cb"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/03_vision.npy",
+    "bytes": 528,
+    "sha256": "dac083191a6062a968072add8cc15db7f1591c408b76cef31b6a95678468cc4a"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/04_audio.npy",
+    "bytes": 528,
+    "sha256": "904e75efbe0cd90528716ffc3b211d05686c79b381b5832809178ac9c5404da9"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/04_text.npy",
+    "bytes": 528,
+    "sha256": "21a4b6a438954167e5a88aabd282e955b4f79d03ba1d2e25dfb0e62178a07a23"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/04_vision.npy",
+    "bytes": 528,
+    "sha256": "232b78b0e4a511513a70889b3454ee9cf3eee1911647f7d763c5782d505dcd64"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/05_audio.npy",
+    "bytes": 528,
+    "sha256": "28deac96b600d8cd69711d86a84bc4236be0da2ddd64bfce5122f27d82fc022a"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/05_text.npy",
+    "bytes": 528,
+    "sha256": "a9e1a2ca9e45e87f44fdcb84c41f71617438f1b9751f8ffb8394d6b99e208b56"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/05_vision.npy",
+    "bytes": 528,
+    "sha256": "162339786d963f64261fb12a270fc51a4331be9d9e783dea6585d07645a4bcef"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/06_audio.npy",
+    "bytes": 528,
+    "sha256": "d7bb5c8b3d4b032d05ca484ca64da148a796ec3891bc4f7043a002fd6d929620"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/06_text.npy",
+    "bytes": 528,
+    "sha256": "2f2a42bd87c932d8c6f116a224d0a74d0d0e9d51c7ffe05482573447a981ff99"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/06_vision.npy",
+    "bytes": 528,
+    "sha256": "96d386ba8cb521efaa50e275154d3f57e43b40c4c39a553dce728d0da61f57a9"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/07_audio.npy",
+    "bytes": 528,
+    "sha256": "703f1743e7953d3b024f3e186e71f7ea1142feb552e0cf289d55e616f006882e"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/07_text.npy",
+    "bytes": 528,
+    "sha256": "e9789d4b6e0802d0533abadf34df7fc95fa8514ddb9ace6d27afc35abe3d80c5"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/07_vision.npy",
+    "bytes": 528,
+    "sha256": "461b15e4522350bec17ce46b0c278500c74244b2fb82c9db0288b5515c0ef4f0"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/08_audio.npy",
+    "bytes": 528,
+    "sha256": "8bd9a67bec3c609d51c083d131aca300c129f307066dbe05fd978cc7928c833b"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/08_text.npy",
+    "bytes": 528,
+    "sha256": "5b208a25fcf72923dedeea31cfbcfdf3388aee04611bd70c4db91f91387b6b36"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/08_vision.npy",
+    "bytes": 528,
+    "sha256": "d2de940f0423a3c4db116063bea0883ffc3165777fa595d70b4d961c41b79083"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/09_audio.npy",
+    "bytes": 528,
+    "sha256": "89a669f14fc59c754c5d43aa8e9c11471d882af2e9c6470d792548f2d39778c0"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/09_text.npy",
+    "bytes": 528,
+    "sha256": "923f54e30ba56fbb2d9cff9c4b2415a0f4e0e2098c410102931b468e9ead72c2"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/09_vision.npy",
+    "bytes": 528,
+    "sha256": "9a88fe69fc1ad3127779c91fd541ed27f382127f19183a25e17a673f6c5c1047"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/10_audio.npy",
+    "bytes": 528,
+    "sha256": "add1c0d8ad2a8a593fb698c21909b8fca0a76628b1f6ab00aa2eca9efd70bdee"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/10_text.npy",
+    "bytes": 528,
+    "sha256": "942d6f5b9b9d03adf24c3d1c66b89ef2a0981d85f925b91c4336401eae852c97"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/10_vision.npy",
+    "bytes": 528,
+    "sha256": "54456eaadb25091c7f7e5bf29e017637e677f2313f2ad6888496b2c2e00f72ad"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/11_audio.npy",
+    "bytes": 528,
+    "sha256": "614e7e3947bcb222ab5a332e085cb7d231d0e89f13516aa0990122493cf1304e"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/11_text.npy",
+    "bytes": 528,
+    "sha256": "adc3e957bf3e94138d566fb1fea88eae019a41f8e17e6818bbb9b37cbc836d13"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/11_vision.npy",
+    "bytes": 528,
+    "sha256": "e6a0a1ebff25649656d140fee40e6a4471f65729843a2b7bdc2bb0ae25ca3455"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/12_audio.npy",
+    "bytes": 528,
+    "sha256": "7ec85b9299cd589415594d72f14090a0e1822e484945f11cdf9f2dad798a64bc"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/12_text.npy",
+    "bytes": 528,
+    "sha256": "d3652512399282171d0a05c629c38da60e2fe7755d874f58b43934c6a147146e"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/12_vision.npy",
+    "bytes": 528,
+    "sha256": "aaa85a9ad00a04e79bb6688c2b475c5f05a3bf03bac33677dbb441e85291cb18"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/13_audio.npy",
+    "bytes": 528,
+    "sha256": "4bb4a0e2b06f919985ac62f848f165ac2dc4c3cc24571f6ad9c8d6d6d708375f"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/13_text.npy",
+    "bytes": 528,
+    "sha256": "67f87ccc3281d46d82945e6163e7e82c1933c217dc76b4d2d98c1446b1a79ea8"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/13_vision.npy",
+    "bytes": 528,
+    "sha256": "5dda2c8cdfbf9e5403d0b6d12f9096a80c8fc3b72355fbd263eb57cca4fad577"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/14_audio.npy",
+    "bytes": 528,
+    "sha256": "bbcf907b1ddd4f47d92824ccaa7a7ac7de9930f1326f3e29e6a1bbafd7b87212"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/14_text.npy",
+    "bytes": 528,
+    "sha256": "43e4227c17bfb28c6c3bce96f4a41ee4f7a79fafcf9a4e779e2edacddeaeb490"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/14_vision.npy",
+    "bytes": 528,
+    "sha256": "59ed3bc7c67f4a0db54f27f00fa09f4949dbaaee123866660ba114ccd206bb53"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/15_audio.npy",
+    "bytes": 528,
+    "sha256": "8ae05ab12c7459c9936b87fbab0639746ecbbb83e930e3a2e4f8f3b3f5b9e6eb"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/15_text.npy",
+    "bytes": 528,
+    "sha256": "7ded03b10447748cba3c8447f77ca4fa69bedfccc2897e73506ee02084ab46ba"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/15_vision.npy",
+    "bytes": 528,
+    "sha256": "0f82c149a72256326d779a816a7963d1077852e0f9675844ddb6919bcb4f6a83"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/16_audio.npy",
+    "bytes": 528,
+    "sha256": "ce7a527f11a74192e56e47aa2a4cd7488720006b904dcbcb0b233fe2cb06c869"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/16_text.npy",
+    "bytes": 528,
+    "sha256": "07780b523bbc6952a775594a5a2c4fa31503c7a9e7cac45739bd5c1800aa5a7f"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/16_vision.npy",
+    "bytes": 528,
+    "sha256": "917a8e8d591869fa89bf7e9928d2a84894e95c9a141de1b2589744e4bbdde0b0"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/17_audio.npy",
+    "bytes": 528,
+    "sha256": "3a230ec9220f0abd621a94ebd6cbc833fa4329c33cbbf534c92d92ba36de42b5"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/17_text.npy",
+    "bytes": 528,
+    "sha256": "3308f45c182bdfff075b3e4b18ee8353b0b001758eca5649d69f94f00aadc90e"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/17_vision.npy",
+    "bytes": 528,
+    "sha256": "1597c86c9a87beb4e787acdccad3704f9ed12c1ac1f108a67ee353e34b751ae3"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/18_audio.npy",
+    "bytes": 528,
+    "sha256": "68e253ae91296eac5afa3910a86ba1c97c7d52c0e57aa5bf8bc22df2d9b0b477"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/18_text.npy",
+    "bytes": 528,
+    "sha256": "0322f4a23659b681946e025548565d9050fbdbfc115095c3ce622abba0eb8c76"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/18_vision.npy",
+    "bytes": 528,
+    "sha256": "9a9cade3727a1c63772d7a77a146aef38a177fab17adfdacf303d2886d88d383"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/19_audio.npy",
+    "bytes": 528,
+    "sha256": "910a5fcee6a0f81d29f37680b49b6a52f724494763deb347f73fce5a6e303775"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/19_text.npy",
+    "bytes": 528,
+    "sha256": "604af17a013ba1b19b0ea785dfa0af2940e18c018b61da81f3c566a4dc1ffaa1"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/19_vision.npy",
+    "bytes": 528,
+    "sha256": "bec88781ea1b0472ec8687fd5969abc49623eedac1cb98fb000796c362fb586b"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/20_audio.npy",
+    "bytes": 528,
+    "sha256": "bf587cf19e83a9e7eb6b5c964d06ec35df1ba511698fb324ec5cb5fa587c8968"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/20_text.npy",
+    "bytes": 528,
+    "sha256": "405286a6dab7dd8c8a2031211a9b66ab6ed82773cdd16aba98f3a7d1b96112f3"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/重要性数组/20_vision.npy",
+    "bytes": 528,
+    "sha256": "fcd2eee156a1bd9d9df2c9880df1d0d1bb108777d89cfee354a93125effb2386"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/预测结果/attachment4_predictions.csv",
+    "bytes": 1922,
+    "sha256": "3d539b98854c6412941b64046e0a48f4d990cac62fe3af7ea14f42c27b2f25ef"
+  },
+  {
+    "path": "legacy_artifacts/问题3_可解释性预测/预测结果/attachment4_predictions_and_explanations.csv",
+    "bytes": 13188,
+    "sha256": "65326478980bf43d507024656b830b643c788f2271004d60436bd54d0b87e931"
+  },
+  {
+    "path": "legacy_inference/ensemble.json",
+    "bytes": 841,
+    "sha256": "92793ea574d8210dfe5c82f10fe71a53d201d27112c8b6543da0f5370a3a3908"
+  },
+  {
+    "path": "legacy_inference/hf/bert-large-uncased/config.json",
+    "bytes": 571,
+    "sha256": "f9a38c9ffa369f288c3206d0bf352dfed11d7bdee93aa5b2de6d7fdc7bff7871"
+  },
+  {
+    "path": "legacy_inference/hf/bert-large-uncased/tokenizer.json",
+    "bytes": 466062,
+    "sha256": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98"
+  },
+  {
+    "path": "legacy_inference/hf/bert-large-uncased/tokenizer_config.json",
+    "bytes": 48,
+    "sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10"
+  },
+  {
+    "path": "legacy_inference/hf/bert-large-uncased/vocab.txt",
+    "bytes": 231508,
+    "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  {
+    "path": "legacy_inference/infer_and_explain.py",
+    "bytes": 6737,
+    "sha256": "238d2abc908b8fb7f4e9b9758e9774ff0d765298b3eec3fe08d085ce0e8fe8dc"
+  },
+  {
+    "path": "legacy_inference/infer_attachment3.py",
+    "bytes": 3599,
+    "sha256": "2524772a58a3e44affc314b22b189df42fb606945a606f24173fdfe324cc0cf1"
+  },
+  {
+    "path": "legacy_inference/src/__init__.py",
+    "bytes": 471,
+    "sha256": "93df5fd5326000380ab3feb9c61185b927102877f1e31f54db2b8481ec5d0c34"
+  },
+  {
+    "path": "legacy_inference/src/checkpoint.py",
+    "bytes": 608,
+    "sha256": "8c841b791f0afcfb3f9b7649a5ef7d88f23abe8621ffa7708451873014df39c2"
+  },
+  {
+    "path": "legacy_inference/src/data.py",
+    "bytes": 6274,
+    "sha256": "5ae8c182c77a52a95683bacff74a64031b2578f26e6b67cbd6f1b92ccfe76da0"
+  },
+  {
+    "path": "legacy_inference/src/ensemble.py",
+    "bytes": 4250,
+    "sha256": "244112ef5d8b712b310625f0fd97e7cad40494caa8e45f4e707a170441980f23"
+  },
+  {
+    "path": "legacy_inference/src/explain.py",
+    "bytes": 2599,
+    "sha256": "8a8dee4f5e645ff9d020db507d1c4cd26734198eb1f73fb0e6a2534bddaf88eb"
+  },
+  {
+    "path": "legacy_inference/src/metrics.py",
+    "bytes": 869,
+    "sha256": "54282df0836d02a1469e174ab607d89698e44d6e8d3397b25e6567fa7d07929d"
+  },
+  {
+    "path": "legacy_inference/src/model.py",
+    "bytes": 9627,
+    "sha256": "df4bc50750894e0771c2608d5b328c8e102657cc11ac2cb4a8ad16b1917dc532"
+  },
+  {
+    "path": "legacy_inference/src/utils.py",
+    "bytes": 1234,
+    "sha256": "7eaebd27298990295860a46339642e278263571ff1d3045cbbc380ef6e82ee24"
+  },
+  {
+    "path": "legacy_inference/src/video_utils.py",
+    "bytes": 4296,
+    "sha256": "56e0e91bdc8aa96436655f6578c52511f7c594417bb6d8a4c5dbb8809966c308"
+  },
+  {
+    "path": "legacy_inference/weights/seed_1111/best_joint.pt",
+    "bytes": 1385217358,
+    "sha256": "b0a803b9b50796ce303a5c4afa1dc06261c57a2cdf253e8414c7290b3b5d8c67"
+  },
+  {
+    "path": "legacy_inference/目录.txt",
+    "bytes": 1332,
+    "sha256": "4dff023d27d058afb5498314800cac55e757485c8741f0dc10210c12f870fa84"
+  },
+  {
+    "path": "legacy_inference/说明.md",
+    "bytes": 1620,
+    "sha256": "d5af3edf3f9fcc50e6072691972441d706504077974d61d89c65bcb3a3bcbff6"
+  },
+  {
+    "path": "legacy_training/configs/base_clean.json",
+    "bytes": 1297,
+    "sha256": "a90bf6651b8dcdd1bd0d13b5526ea064bd577582b01f43694d5754e2a9c48430"
+  },
+  {
+    "path": "legacy_training/configs/high_accuracy.json",
+    "bytes": 1621,
+    "sha256": "ee1933b06db4d316d1857308a56e2f7895f7a737772aff3cb9067bb4ea10fffd"
+  },
+  {
+    "path": "legacy_training/configs/mmsa_fet_aligned_reference.json",
+    "bytes": 707,
+    "sha256": "ea82e2d30a2b8916cc338894a1964c4f6ff765e7e0ddb65b285b49950edca8b4"
+  },
+  {
+    "path": "legacy_training/configs/q2_robust_student.json",
+    "bytes": 1939,
+    "sha256": "6d8ea3060fa00aeb9609f4d0e018bf65c15bf77d1086b67fb948d14a60204f9f"
+  },
+  {
+    "path": "legacy_training/configs/q3_clean_teacher.json",
+    "bytes": 1434,
+    "sha256": "68d499b28ade7725e01a59c759007fa9877b4f6819553f51d3e5bb586ee8688d"
+  },
+  {
+    "path": "legacy_training/q1/analyze_data_coverage.py",
+    "bytes": 14291,
+    "sha256": "a4cc3cebe8332cc00629a4305b74ba68efdc0c2c7b62114343254514a3684305"
+  },
+  {
+    "path": "legacy_training/q1/analyze_data_quality.py",
+    "bytes": 7708,
+    "sha256": "2312d38421dcdb4566dd478048b8e275f4d10c8411aa1e9feb3b33532b88723b"
+  },
+  {
+    "path": "legacy_training/q1/compare_alignment_methods.py",
+    "bytes": 7605,
+    "sha256": "ac3898eb88ee7c8f7ed442dee265df7a77ca854f3cb7b385652c7fd5a1f68d32"
+  },
+  {
+    "path": "legacy_training/q1/cross_modal_alignment_analysis.py",
+    "bytes": 10000,
+    "sha256": "a857b3080d700d0d94cda1df5c131fda20b7db0f490334b26cf6804c1e8e04b8"
+  },
+  {
+    "path": "legacy_training/q1/enhanced_feature_analysis.py",
+    "bytes": 8317,
+    "sha256": "d3f41d14845f9778aaa5c2db2b9c0a0cdfcfecf621f2c75ca635bc5ecb8e7574"
+  },
+  {
+    "path": "legacy_training/q1/export_q1_figure_bundle.py",
+    "bytes": 12842,
+    "sha256": "567cdbcc1535c9d0c80dac81ac29d7ac73f5036160f6b5156d046b39c8c09dd5"
+  },
+  {
+    "path": "legacy_training/q1/extract_audio_batch.py",
+    "bytes": 4217,
+    "sha256": "8bc1f98dd29415960cba15ccaeded4452cd50e506acf700144b0727f53ed3da9"
+  },
+  {
+    "path": "legacy_training/q1/extract_audio_torchaudio.py",
+    "bytes": 3696,
+    "sha256": "804f8b3fd64040951d2efb54e0074dd6b2927b06d38128ae0618743dc988e657"
+  },
+  {
+    "path": "legacy_training/q1/extract_mmsa_fet.py",
+    "bytes": 800,
+    "sha256": "2ab0b8c3c8c42f6b03cb40b8d31b522698539a1db1fb946d9ca6be96cbe5eceb"
+  },
+  {
+    "path": "legacy_training/q1/extract_word_aligned_features.py",
+    "bytes": 13049,
+    "sha256": "fe2f1505651059fb68caee40251bc16ec20f94e4ec7222e73eaacfd792cd6e5a"
+  },
+  {
+    "path": "legacy_training/q1/FORCED_ALIGNMENT_README.md",
+    "bytes": 7181,
+    "sha256": "87538928df3f68c927b4230d669df35fd19520d3757ef3764cef7e8c76b28100"
+  },
+  {
+    "path": "legacy_training/q1/full_timestamp_extractor.py",
+    "bytes": 7657,
+    "sha256": "03b12979b66b51b8c9acfa55f68512b5acf2ceb93897beb0d1570fcb9a3a49be"
+  },
+  {
+    "path": "legacy_training/q1/generate_paper_figures.py",
+    "bytes": 9002,
+    "sha256": "521b5ba99c9cbbf9747676c8a0d163cf133e3fce34f903997f8bb437412c5a01"
+  },
+  {
+    "path": "legacy_training/q1/generate_real_feature_summary.py",
+    "bytes": 4076,
+    "sha256": "bbe474388a21ea18cfe73f196b9ed2b216f036616259bdfdeca9d3f391719d94"
+  },
+  {
+    "path": "legacy_training/q1/install_mfa.sh",
+    "bytes": 1186,
+    "sha256": "de3f846208127445a7f324253d3b0a4911327e7533961ac83a945987fab0991c"
+  },
+  {
+    "path": "legacy_training/q1/load_label_xlsx.py",
+    "bytes": 2322,
+    "sha256": "4c196df2ba31fd86352a1000ce9f8c47fccbd952f60fcfae4c5f478a01cb069c"
+  },
+  {
+    "path": "legacy_training/q1/normalize_to_50.py",
+    "bytes": 1387,
+    "sha256": "34045470976c82707502c2fb428b6b1c20e1acae0a4643ee76963183a46b2fc7"
+  },
+  {
+    "path": "legacy_training/q1/plot_coverage_and_padding.py",
+    "bytes": 7845,
+    "sha256": "89368047197225308a4cbb1cd9a11c805c9c173f1a4e5fa56e175564af5ea444"
+  },
+  {
+    "path": "legacy_training/q1/plot_grounded_q1_figures.py",
+    "bytes": 23050,
+    "sha256": "e2bc60c25560be7b8aeb7512c5a13978bfb7f9383b28442c7ae51da939b295c4"
+  },
+  {
+    "path": "legacy_training/q1/prepare_mmsa_fet_dataset.py",
+    "bytes": 3059,
+    "sha256": "046c9843b46a23f48ecca29bdeb2a4cc1260f74483cb0a9dede61ae513c6983a"
+  },
+  {
+    "path": "legacy_training/q1/real_ctc_aligner.py",
+    "bytes": 10204,
+    "sha256": "6feedded16240535a46634558f4929455fe4a93da2cd338c4338a009364e6096"
+  },
+  {
+    "path": "legacy_training/q1/reorganize_to_word_aligned.py",
+    "bytes": 8354,
+    "sha256": "1b33b3e1f858f276402a385ccf930fcfa91fe0df0f88b1293278b72cbbd1d63e"
+  },
+  {
+    "path": "legacy_training/q1/run_forced_alignment_batch.py",
+    "bytes": 7971,
+    "sha256": "1e739dec477e564137df2b5e4f811ca4c405b95e7a61c3c384bb0caf25efce82"
+  },
+  {
+    "path": "legacy_training/q1/run_q1.py",
+    "bytes": 3820,
+    "sha256": "543a074f8b2d147f0351ad436226cc0260dc7574f8f5386483b2e0443ebbdc7f"
+  },
+  {
+    "path": "legacy_training/q1/run_q1_forced_alignment.py",
+    "bytes": 10797,
+    "sha256": "937a4dce6d2706e64240c87fd21873743eb033c6fd0a5342385dd18d416bc5b9"
+  },
+  {
+    "path": "legacy_training/q1/simple_ctc_aligner.py",
+    "bytes": 10394,
+    "sha256": "bc5baba0d74354a5b813ee8d08efe6d139a5f52a6e993238445e11c7d70a23e3"
+  },
+  {
+    "path": "legacy_training/q1/temporal_resampler.py",
+    "bytes": 8649,
+    "sha256": "e9d2cf00ec47d4557dbb6d81da427f5f0a69e639a1fe67fde278fcacb4ab5316"
+  },
+  {
+    "path": "legacy_training/q1/true_timeline_utils.py",
+    "bytes": 9268,
+    "sha256": "030bca8d148237a686f174ec7640be23cc043786153b6fc39514a75f8b4d3c24"
+  },
+  {
+    "path": "legacy_training/q1/validate_q1_final.py",
+    "bytes": 8542,
+    "sha256": "9c842a11999004f5503742407b10825f8aa28b047ef7794c9642e5e071f2ed67"
+  },
+  {
+    "path": "legacy_training/q1/verify_typical_samples.py",
+    "bytes": 7410,
+    "sha256": "56bc4ed693eb625145e05e4e9304937fddc178a3a05ccbe52a29c0a9fa8ff0fb"
+  },
+  {
+    "path": "legacy_training/q1/video_frame_alignment_visualization.py",
+    "bytes": 11514,
+    "sha256": "f6d6c39da1812d97e6cbd106ed553540936490f2a2813ec0bd0bb3c0b57122cb"
+  },
+  {
+    "path": "legacy_training/q1/visualize_alignment.py",
+    "bytes": 4662,
+    "sha256": "2523ac01a4cbb0650a1d1bdccf7a6346e3ddc9eb575d22862200c568172c85b7"
+  },
+  {
+    "path": "legacy_training/q1/wav2vec2_batch_alignment.py",
+    "bytes": 7729,
+    "sha256": "716b80554e4b1e336092462a717e53621bfb063b73f12e4fc500fd9c3ab65278"
+  },
+  {
+    "path": "legacy_training/q1/word_level_aligner.py",
+    "bytes": 5851,
+    "sha256": "fe4e413ff06f8a683b322537499af25ec1edef8abe334f7b1dafecbb3dda89d7"
+  },
+  {
+    "path": "legacy_training/q1/working_ctc_aligner.py",
+    "bytes": 10246,
+    "sha256": "c5f46b325454dda2bed87c8e6d54e8a91e769e1935ac2933276bebe74863c26e"
+  },
+  {
+    "path": "legacy_training/q2/audit_attachment3_missingness.py",
+    "bytes": 7157,
+    "sha256": "8fe5f730c6ba1b94b7661b8fda31066d1d0ec5f3134364a089fa7c7a3d41c63c"
+  },
+  {
+    "path": "legacy_training/q2/evaluate_robustness.py",
+    "bytes": 3886,
+    "sha256": "f9f5e420c4a334e579fd06317e59badcc8ea4ea7ad9a31721fe866daf3f80105"
+  },
+  {
+    "path": "legacy_training/q2/evaluate_test_set.py",
+    "bytes": 5960,
+    "sha256": "c6d1c253f6dc25edbf610fc7451cdddf2afabd9a1ebb5b7dc467ab3f052045fe"
+  },
+  {
+    "path": "legacy_training/q2/generate_robustness_summary.py",
+    "bytes": 7387,
+    "sha256": "22a2a3d0ac9491563c7fcccde33395454465203d07cf525c26506f66fe88890f"
+  },
+  {
+    "path": "legacy_training/q2/infer_attachment3.py",
+    "bytes": 3316,
+    "sha256": "a6dccfb32e0da5bafade78528c78b51762a202a49ed4a2464c690f48506fb9aa"
+  },
+  {
+    "path": "legacy_training/q2/plot_seed_stability.py",
+    "bytes": 8677,
+    "sha256": "05f7c820769072ad3f49007d8578dc93bff1647be617dac85ff32c22dea15414"
+  },
+  {
+    "path": "legacy_training/q2/plot_training_process.py",
+    "bytes": 15522,
+    "sha256": "1dd94e526730761cb62c3da1ee25cc780d7678eb6b53a29ad3bda6a83b928ce1"
+  },
+  {
+    "path": "legacy_training/q2/train_ensemble.py",
+    "bytes": 3794,
+    "sha256": "a97a577ce66a135248e56e1dd1e65f69a1f99e7def8a2f85b1ff795ecb5e8a54"
+  },
+  {
+    "path": "legacy_training/q3/export_explainability_evidence.py",
+    "bytes": 9707,
+    "sha256": "1cebe8583c2a0a291144c9a603116862594cc310e3983f36b76569555dc66210"
+  },
+  {
+    "path": "legacy_training/q3/generate_case_study_summary.py",
+    "bytes": 6534,
+    "sha256": "ca5143cd3af9b06fde26ca40dd6c6591a57f2d04692b44c7d8cb2f14e492340a"
+  },
+  {
+    "path": "legacy_training/q3/infer_and_explain.py",
+    "bytes": 6762,
+    "sha256": "0d98e35f4f67ab9e75f751a0a29779d60d93d73ccc907938c27b964f203f1163"
+  },
+  {
+    "path": "legacy_training/q3/plot_explanation_cards.py",
+    "bytes": 2099,
+    "sha256": "54240564570c6510152ddad3c543ab0e94a450019fbec84045e31c1d9bf529e4"
+  },
+  {
+    "path": "legacy_training/q3/train_clean_teacher.py",
+    "bytes": 12792,
+    "sha256": "5429e1c2b9b5cdf4147ce7b46edf2c92fa1361cec4b3431aefc84ecf0cd3b2c2"
+  },
+  {
+    "path": "legacy_training/README.md",
+    "bytes": 7212,
+    "sha256": "3fa0128637617d7e6561830dfb56342e9a37b54e41ae8748bf21b4cd487e58a1"
+  },
+  {
+    "path": "legacy_training/requirements-q1.txt",
+    "bytes": 29,
+    "sha256": "ef051ef7152e024ef357bcfdc5217e322557dd0e323ddc3319ef9ac29029ccda"
+  },
+  {
+    "path": "legacy_training/requirements.txt",
+    "bytes": 203,
+    "sha256": "a0245cddb6b55de237fb12e0c159f274c33d0b11e5c19694d76091a19730e481"
+  },
+  {
+    "path": "legacy_training/src/__init__.py",
+    "bytes": 451,
+    "sha256": "17f715f21d738cf12896b599a4a13fb1e86169ed60b85047c6af16caf77c5936"
+  },
+  {
+    "path": "legacy_training/src/checkpoint.py",
+    "bytes": 299,
+    "sha256": "80c9a5812c93bf13df07ff5693205f93e015028a6c06e47c0d6e6747afa602ca"
+  },
+  {
+    "path": "legacy_training/src/data.py",
+    "bytes": 6274,
+    "sha256": "5ae8c182c77a52a95683bacff74a64031b2578f26e6b67cbd6f1b92ccfe76da0"
+  },
+  {
+    "path": "legacy_training/src/ensemble.py",
+    "bytes": 4250,
+    "sha256": "244112ef5d8b712b310625f0fd97e7cad40494caa8e45f4e707a170441980f23"
+  },
+  {
+    "path": "legacy_training/src/explain.py",
+    "bytes": 2599,
+    "sha256": "8a8dee4f5e645ff9d020db507d1c4cd26734198eb1f73fb0e6a2534bddaf88eb"
+  },
+  {
+    "path": "legacy_training/src/losses.py",
+    "bytes": 4257,
+    "sha256": "6f127cad74c63630f30afec4d7121d82b7ee0c790bcb605645488dd09ef2edec"
+  },
+  {
+    "path": "legacy_training/src/metrics.py",
+    "bytes": 869,
+    "sha256": "54282df0836d02a1469e174ab607d89698e44d6e8d3397b25e6567fa7d07929d"
+  },
+  {
+    "path": "legacy_training/src/missing.py",
+    "bytes": 8955,
+    "sha256": "6fcb7112a8d50a937dc7725a3475b995b38764fa192315ff1f8de03607dfbc2b"
+  },
+  {
+    "path": "legacy_training/src/model.py",
+    "bytes": 9611,
+    "sha256": "f2331b27a8208d1347ed9959aab0de6d840315a127903c8dc143d9eb4d740b53"
+  },
+  {
+    "path": "legacy_training/src/trainer.py",
+    "bytes": 6671,
+    "sha256": "8a679b496c72fff8c14febba0cb1441c00bf205734a5160cef1a4d07c8727d14"
+  },
+  {
+    "path": "legacy_training/src/utils.py",
+    "bytes": 1234,
+    "sha256": "7eaebd27298990295860a46339642e278263571ff1d3045cbbc380ef6e82ee24"
+  },
+  {
+    "path": "legacy_training/src/video_utils.py",
+    "bytes": 4296,
+    "sha256": "56e0e91bdc8aa96436655f6578c52511f7c594417bb6d8a4c5dbb8809966c308"
+  },
+  {
+    "path": "legacy_training/src/visualization.py",
+    "bytes": 15387,
+    "sha256": "b8c1e19b1dac5a7b876c817d41825110dea4f65f618285755908f07cf04ceeb5"
+  },
+  {
+    "path": "README.md",
+    "bytes": 4398,
+    "sha256": "55e11dfcf6ff3723c3aebad5db247cf0b7e0d5703279a78ea863223faed9e3b6"
+  },
+  {
+    "path": "references/E26104870011.docx",
+    "bytes": 17423026,
+    "sha256": "b0c5c9bb0709fd959f6e5d43cd9e70f7ecd070f0ea20571315e6ece7e408c965"
+  },
+  {
+    "path": "references/E26104870011.pdf",
+    "bytes": 18894216,
+    "sha256": "ebf363357d95ba1fd1552de368823bbe5024a8ebe8f7c3999015a1adbbc8fe54"
+  },
+  {
+    "path": "references/Multimodal_MSA_Codex_Handoff.md",
+    "bytes": 41476,
+    "sha256": "22baada7541fbe871369754f740f81106545134309af5825fe46056133bb7991"
+  },
+  {
+    "path": "references/s00530-025-02025-8.pdf",
+    "bytes": 2558232,
+    "sha256": "de15fc8e2e1f0ae99e708f14d4ebcbd4b13b00d069433566386a33845e4367b7"
+  },
+  {
+    "path": "references/s00530-026-02705-z.pdf",
+    "bytes": 1515283,
+    "sha256": "47cb7272c0fe6720f3dd5fabd3b4e286c93c1c033a8957cbf41e86587f6a737c"
+  },
+  {
+    "path": "requirements-autodl.txt",
+    "bytes": 297,
+    "sha256": "7d63ffbbc8f48c6b7466eddd8b0ffbf8e6031f9a2b621499e8ea4ccf9cb91994"
+  },
+  {
+    "path": "run_preflight.sh",
+    "bytes": 371,
+    "sha256": "846ec28798b05931676a67199f992f12a50ed5dae2b4e336752c90ac57e6c6dc"
+  },
+  {
+    "path": "scripts/evaluate_legacy.py",
+    "bytes": 3926,
+    "sha256": "a6bf89a3648c8839b6581cf8626ff7fed215aebea0e9d9ca114dec6d24c6a0ac"
+  },
+  {
+    "path": "scripts/preflight.py",
+    "bytes": 3715,
+    "sha256": "cf7c814aec64b87c0a4c528d73396019e21e710c6d7be9e623122fbcc4661475"
+  },
+  {
+    "path": "scripts/prepare_bundle.py",
+    "bytes": 10245,
+    "sha256": "18186e4a34f10ce70c199d4070bf1f5a78df780f1dca3dfa2259d66d5042d122"
+  },
+  {
+    "path": "scripts/write_manifest.py",
+    "bytes": 1511,
+    "sha256": "9b3735e56d30b548ef18d6bea9876100e17278e54453586a7333ace65181594b"
+  }
+]

@@ -1,0 +1,17 @@
+$ .venv/bin/python -u scripts/summarize_publication.py --evaluation-stage result/20261115_220923_706461_publication_v1_mosi_foundation_TFR_evaluation_resumed --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --models TEXT LF P0 --comparisons P0:LF P0:TEXT LF:TEXT --output /root/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary
+Audited TEXT_1111: 127 conditions x 229 samples
+Audited TEXT_1112: 127 conditions x 229 samples
+Audited TEXT_1113: 127 conditions x 229 samples
+Audited LF_1111: 127 conditions x 229 samples
+Audited LF_1112: 127 conditions x 229 samples
+Audited LF_1113: 127 conditions x 229 samples
+Audited P0_1111: 127 conditions x 229 samples
+Audited P0_1112: 127 conditions x 229 samples
+Audited P0_1113: 127 conditions x 229 samples
+model_id             scope  mae_mean  mae_std  acc2_excluding_zero_mean  acc2_excluding_zero_std
+      LF             clean  0.716795 0.003095                  0.879630                 0.008019
+      LF corrupt_macro_126  0.831808 0.003801                  0.828079                 0.007009
+      P0             clean  0.717374 0.010050                  0.859568                 0.007072
+      P0 corrupt_macro_126  0.839058 0.002904                  0.815329                 0.007121
+    TEXT             clean  0.731235 0.002887                  0.859568                 0.005346
+    TEXT corrupt_macro_126  0.849432 0.003001                  0.816248                 0.002271

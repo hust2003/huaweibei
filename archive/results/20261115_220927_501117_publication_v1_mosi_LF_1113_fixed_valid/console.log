@@ -1,0 +1,45 @@
+$ /root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_214641_525502_publication_v1_mosi_LF_seed1113/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_220927_501117_publication_v1_mosi_LF_1113_fixed_valid
+LF seed1113: 1/127 validation conditions
+LF seed1113: 11/127 validation conditions
+LF seed1113: 21/127 validation conditions
+LF seed1113: 31/127 validation conditions
+LF seed1113: 41/127 validation conditions
+LF seed1113: 51/127 validation conditions
+LF seed1113: 61/127 validation conditions
+LF seed1113: 71/127 validation conditions
+LF seed1113: 81/127 validation conditions
+LF seed1113: 91/127 validation conditions
+LF seed1113: 101/127 validation conditions
+LF seed1113: 111/127 validation conditions
+LF seed1113: 121/127 validation conditions
+LF seed1113: 127/127 validation conditions
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "LF",
+  "seed": 1113,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 15,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_214641_525502_publication_v1_mosi_LF_seed1113/checkpoints/best.pt",
+    "bytes": 440408397,
+    "sha256": "73d597349f42b56afc4880c72c2b869f7c5c22c2e7ff6c7b911461705eee0200"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 3.5762786865234375e-06,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.1484006711271951,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}

@@ -1,0 +1,22 @@
+$ .venv/bin/python -u scripts/validate_publication_baselines.py --output /root/expp/result/20261115_205331_982521_publication_v1_baseline_validation
+Some weights of the model checkpoint at /root/autodl-tmp/expp/data/pretrained/bert-base-uncased were not used when initializing BertModel: ['cls.predictions.bias', 'cls.predictions.decoder.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.bias', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of the model checkpoint at /root/autodl-tmp/expp/data/pretrained/bert-base-uncased were not used when initializing BertModel: ['cls.predictions.bias', 'cls.predictions.decoder.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.bias', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+{
+  "checks": [
+    "sample-keyed training masks invariant to batching and preserve Python RNG",
+    "late_fusion: hidden audio/vision do not affect predictions; empty-observation finite; strict checkpoint replay exact",
+    "text_only: hidden audio/vision do not affect predictions; empty-observation finite; strict checkpoint replay exact",
+    "late_fusion: original AutoDL BERT-base real clean/corrupt backward reaches embeddings, first and last layer, regression head; zero optimizer updates",
+    "text_only: original AutoDL BERT-base real clean/corrupt backward reaches embeddings, first and last layer, regression head; zero optimizer updates",
+    "old A0 default-family checkpoint remains compatible: 16 valid prediction max delta 6.23e-06"
+  ],
+  "passed": 6,
+  "optimizer_updates": 0,
+  "test_evaluated": false
+}

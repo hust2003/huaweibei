@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_223846_076825_publication_MulT_adapter_validation,failed,,,train,engineering_external_adapter_check,13.829134844243526,1,f658f7ddcd4ce45bd544e74e13d55a64245131df6bdbefa7a0e0dd5d3be637aa

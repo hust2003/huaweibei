@@ -1,0 +1,24 @@
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "P0",
+  "seed": 1111,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 19,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_210649_231440_publication_v1_mosi_P0_seed1111/checkpoints/best.pt",
+    "bytes": 482120863,
+    "sha256": "7ab4811b8974d2e9c65783fe929e379d2194f6d560ae66a77dfcf4734dceb0eb"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 4.172325134277344e-06,
+  "test_evaluated": false,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}

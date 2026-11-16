@@ -1,0 +1,62 @@
+$ .venv/bin/python -u scripts/audit_competition_overlap.py --output /root/expp/result/20261115_185330_544556_competition_public_mosei_overlap
+{
+  "status": "overlap_measured",
+  "rows": [
+    {
+      "competition_split": "train",
+      "public_mosei_split": "train",
+      "exact_sample_ids": 3395,
+      "source_video_prefixes": 1528
+    },
+    {
+      "competition_split": "train",
+      "public_mosei_split": "valid",
+      "exact_sample_ids": 0,
+      "source_video_prefixes": 0
+    },
+    {
+      "competition_split": "train",
+      "public_mosei_split": "test",
+      "exact_sample_ids": 0,
+      "source_video_prefixes": 0
+    },
+    {
+      "competition_split": "valid",
+      "public_mosei_split": "train",
+      "exact_sample_ids": 0,
+      "source_video_prefixes": 0
+    },
+    {
+      "competition_split": "valid",
+      "public_mosei_split": "valid",
+      "exact_sample_ids": 728,
+      "source_video_prefixes": 239
+    },
+    {
+      "competition_split": "valid",
+      "public_mosei_split": "test",
+      "exact_sample_ids": 0,
+      "source_video_prefixes": 0
+    },
+    {
+      "competition_split": "test",
+      "public_mosei_split": "train",
+      "exact_sample_ids": 0,
+      "source_video_prefixes": 0
+    },
+    {
+      "competition_split": "test",
+      "public_mosei_split": "valid",
+      "exact_sample_ids": 0,
+      "source_video_prefixes": 0
+    },
+    {
+      "competition_split": "test",
+      "public_mosei_split": "test",
+      "exact_sample_ids": 727,
+      "source_video_prefixes": 381
+    }
+  ],
+  "public_policy": "Public experiments initialize only from original pretrained models, never competition checkpoints. Preserve official public splits.",
+  "note": "Overlap audit only, no filtering, training or model evaluation."
+}

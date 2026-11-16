@@ -1,0 +1,35 @@
+{
+  "status": "publication_validation_masks_evaluated",
+  "protocol_id": "publication_v1",
+  "model_id": "EMOE",
+  "seed": 1112,
+  "dataset": "mosi",
+  "split": "valid",
+  "n": 229,
+  "conditions": 127,
+  "checkpoint_epoch": 24,
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_230838_123842_publication_v1_mosi_EMOE_seed1112/checkpoints/best.pt",
+    "bytes": 1269318635,
+    "sha256": "13780caf7298f83689cfcec5a0c0434fc4f2c658b3efce31611b5f0c97a2ad6d"
+  },
+  "fixed_masks": {
+    "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+    "bytes": 226359,
+    "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+  },
+  "checkpoint_clean_prediction_max_delta": 1.424551010131836e-05,
+  "test_evaluated": false,
+  "checkpoint_state_bitwise_verified": true,
+  "checkpoint_replay_atol": 1e-05,
+  "checkpoint_replay_rtol": 1e-05,
+  "checkpoint_replay_max_scaled_error": 0.9047948372028014,
+  "checkpoint_replay_binary_sign_flips": 0,
+  "historical_prediction_within_original_mixed_tolerance": true,
+  "historical_clean_mae_delta": -9.109880183544306e-09,
+  "canonical_independent_reload_max_delta": 0.0,
+  "canonical_independent_reload_state_bitwise_verified": true,
+  "numerical_replay_policy": "Independent strict state reload, predictions atol=rtol=1e-5. Historical in-training prediction discrepancy additionally audited; if outside original mixed tolerance, require max_abs<=1e-4, no sign changes, abs(MAE_delta)<=1e-5. Uniform for all methods; original failed records retained.",
+  "reused_complete_predictions_from": null,
+  "note": "Regression-based metrics. Same-sample repeated conditions are not independent statistical replicates."
+}

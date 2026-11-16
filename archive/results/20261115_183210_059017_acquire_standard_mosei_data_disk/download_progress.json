@@ -1,0 +1,14 @@
+{
+  "dataset": "MOSEI",
+  "status": "downloaded_sha256_verified",
+  "path": "/root/autodl-tmp/expp/data/public/mosei/aligned_50.pkl",
+  "timestamp": "2026-11-15T18:51:40.267765+08:00",
+  "bytes_received": 4683341880,
+  "total_bytes": 4683341880,
+  "percent": 100.0,
+  "instant_MB_per_second": 1.8638822796166203,
+  "average_MB_per_second": 4.032571147328667,
+  "elapsed_seconds": 1161.378611534834,
+  "eta_seconds": 0.0,
+  "connections": 8
+}

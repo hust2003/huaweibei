@@ -1,0 +1,76 @@
+$ .venv/bin/python -u scripts/evaluate_legacy.py --device cuda --output /root/expp/result/20261115_180922_283407_legacy_valid_full_seed1111
+Constructing offline model and strictly loading checkpoint
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Evaluated 80/728 validation samples
+Evaluated 160/728 validation samples
+Evaluated 240/728 validation samples
+Evaluated 320/728 validation samples
+Evaluated 400/728 validation samples
+Evaluated 480/728 validation samples
+Evaluated 560/728 validation samples
+Evaluated 640/728 validation samples
+Evaluated 720/728 validation samples
+Evaluated 728/728 validation samples
+{
+  "status": "legacy_validation_evaluated",
+  "evaluation_object": "single_checkpoint_uncalibrated",
+  "split": "valid",
+  "n": 728,
+  "available_validation_n": 728,
+  "checkpoint": "/root/expp/legacy_inference/weights/seed_1111/best_joint.pt",
+  "data": "/root/expp/data/competition_aligned_50.pkl",
+  "elapsed_seconds": 1.6911702752113342,
+  "metrics": {
+    "accuracy": 0.6497252747252747,
+    "macro_f1": 0.625325029649017,
+    "weighted_f1": 0.648492903791714,
+    "mae": 0.6183947849977802,
+    "pearson": 0.713080852566719
+  },
+  "seed": 1111,
+  "checkpoint_epoch": 8,
+  "parameter_count": 346245375,
+  "peak_gpu_memory_bytes": 1421024768,
+  "expected_historical_metrics": {
+    "accuracy": 0.6497252747252747,
+    "macro_f1": 0.625325029649017,
+    "weighted_f1": 0.648492903791714,
+    "mae": 0.6183947159762873,
+    "pearson": 0.7130809209410696
+  },
+  "note": "Compare only after confirming checkpoint identity and complete dataset. This is not the calibrated ensemble.",
+  "historical_comparison": {
+    "accuracy": {
+      "actual": 0.6497252747252747,
+      "historical": 0.6497252747252747,
+      "absolute_delta": 0.0,
+      "passed": true
+    },
+    "macro_f1": {
+      "actual": 0.625325029649017,
+      "historical": 0.625325029649017,
+      "absolute_delta": 0.0,
+      "passed": true
+    },
+    "weighted_f1": {
+      "actual": 0.648492903791714,
+      "historical": 0.648492903791714,
+      "absolute_delta": 0.0,
+      "passed": true
+    },
+    "mae": {
+      "actual": 0.6183947849977802,
+      "historical": 0.6183947159762873,
+      "absolute_delta": 6.90214929655042e-08,
+      "passed": true
+    },
+    "pearson": {
+      "actual": 0.713080852566719,
+      "historical": 0.7130809209410696,
+      "absolute_delta": 6.837435051476604e-08,
+      "passed": true
+    }
+  },
+  "historical_reproduction_passed": true
+}

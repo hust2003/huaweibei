@@ -1,0 +1,107 @@
+[
+  {
+    "path": "figures/figure01_missing_geometry.svg",
+    "source": "/root/expp/result/20261115_212157_441162_publication_missing_geometry_figure/missing_geometry.svg",
+    "sha256": "d0b9a8fd3e82f7d78c7cfa0f9dc69ec135896cecba27061bc64f195c6c0888d1",
+    "status": "input_protocol_illustration_not_performance"
+  },
+  {
+    "path": "figures/figure01_missing_geometry.pdf",
+    "source": "/root/expp/result/20261115_212157_441162_publication_missing_geometry_figure/missing_geometry.pdf",
+    "sha256": "8240d051fc64e630119c62ecec69ac2a7dfa94c9ba28feeff9e9b3537c1abb64",
+    "status": "input_protocol_illustration_not_performance"
+  },
+  {
+    "path": "figures/figure01_missing_geometry.png",
+    "source": "/root/expp/result/20261115_212157_441162_publication_missing_geometry_figure/missing_geometry.png",
+    "sha256": "150fcbe5b598a336dc52819912038a8623fbd3411d63734b2cae9545187effbd",
+    "status": "input_protocol_illustration_not_performance"
+  },
+  {
+    "path": "figures/figure01_missing_geometry.metadata.json",
+    "source": "/root/expp/result/20261115_212157_441162_publication_missing_geometry_figure/figure_metadata.json",
+    "sha256": "8405fd5fd0b24bbb3017d895a7693f254d54771c176aefc412c3612fee882084",
+    "status": "input_protocol_illustration_not_performance"
+  },
+  {
+    "path": "figures/figure01_missing_geometry.caption.md",
+    "source": "/root/expp/result/20261115_212157_441162_publication_missing_geometry_figure/caption.md",
+    "sha256": "b141a09c4b70bc067be3bc5739c60bffa4d916b832e96e305b7e001c437582a2",
+    "status": "input_protocol_illustration_not_performance"
+  },
+  {
+    "path": "figures/figure01_missing_geometry.source_masks.npz",
+    "source": "/root/expp/result/20261115_212157_441162_publication_missing_geometry_figure/input_masks.npz",
+    "sha256": "7f6196b7fd2a4d4cebafda3178c6cfe217f0167360b7a20eccd22a6a08240b70",
+    "status": "input_protocol_illustration_not_performance"
+  },
+  {
+    "path": "figures/development_foundation_robustness.png",
+    "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/validation_robustness.png",
+    "sha256": "c1c7e74882dd824aa9e5a5e01a0a67c1571dfe28fbf479e9f22f367b7b975de8",
+    "status": "validation_development_only_not_final_test",
+    "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+  },
+  {
+    "path": "figures/development_foundation_robustness.pdf",
+    "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/validation_robustness.pdf",
+    "sha256": "2e898404d1d0926132d2529d9d3329b2a5bdc6603ec6565c596b91375698d4bf",
+    "status": "validation_development_only_not_final_test",
+    "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+  },
+  {
+    "path": "figures/development_foundation_robustness.svg",
+    "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/validation_robustness.svg",
+    "sha256": "7a92aec208817aaaa0846158dc3519753736bbef26e5f8238bb1c551713bc9f4",
+    "status": "validation_development_only_not_final_test",
+    "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+  },
+  {
+    "path": "tables/development_foundation_scope_mean_std.csv",
+    "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/scope_mean_std.csv",
+    "sha256": "7bc51692279625643a72af4162c4361bd419bd337ece61e907380183b50e9a47",
+    "status": "validation_development_only_not_final_test",
+    "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+  },
+  {
+    "path": "tables/development_foundation_scope_by_seed.csv",
+    "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/scope_by_seed.csv",
+    "sha256": "6a519d3e50adfbc85fa705a135c01c19624e8608a5d1804e988fb829f8107e1e",
+    "status": "validation_development_only_not_final_test",
+    "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+  },
+  {
+    "path": "tables/development_foundation_paired_by_seed.csv",
+    "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/paired_by_seed.csv",
+    "sha256": "d9d9fd02539a318aab914fd47f71054734703e81d0c906f4c7f2798e18ec5307",
+    "status": "validation_development_only_not_final_test",
+    "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+  },
+  {
+    "path": "tables/development_foundation_model_registry.csv",
+    "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/model_registry.csv",
+    "sha256": "839c36fa17d1a4975a6c66e2d1a84d2d8a97c518a8df57d61fb216ff74b2b0eb",
+    "status": "validation_development_only_not_final_test",
+    "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+  },
+  {
+    "path": "tables/development_foundation_integrity.json",
+    "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json",
+    "sha256": "7d6e23273f4be9d8bf1ad84551b5f23a08ebbd90e9059411409f979a3e40b298",
+    "status": "validation_development_only_not_final_test",
+    "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+  },
+  {
+    "path": "tables/development_foundation_report.md",
+    "source": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/development_comparison.md",
+    "sha256": "6fd0ead5d1f50643ff6ec9e48c807fc95f5c768a7f14f93e346d400da45dadf7",
+    "status": "validation_development_only_not_final_test",
+    "source_audit": "/root/autodl-tmp/expp/result/20261115_221336_529903_publication_v1_mosi_foundation_matched_summary/integrity.json"
+  },
+  {
+    "path": "figures/development_foundation_robustness.caption.md",
+    "source": "authored_from_verified_development_protocol",
+    "sha256": "aa72c6f29a1586ca7a5acc3fa3ed32a29cef6614f1c74686be3247f575003063",
+    "status": "validation_development_only_not_final_test"
+  }
+]

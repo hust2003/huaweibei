@@ -1,0 +1,201 @@
+$ .venv/bin/python -u scripts/audit_public_data.py --dataset ch_sims --data data/public/ch_sims/unaligned_39.pkl --output /root/expp/result/20261115_184210_277928_ch_sims_data_audit
+{
+  "status": "requires_review",
+  "dataset": "ch_sims",
+  "path": "/root/autodl-tmp/expp/data/public/ch_sims/unaligned_39.pkl",
+  "sha256": "c9e20c13ec0454d98bb9c1e520e490c75146bfa2dfeeea78d84de047dbdd442f",
+  "splits": {
+    "train": {
+      "n": 1368,
+      "shapes": {
+        "text_bert": [
+          1368,
+          3,
+          39
+        ],
+        "text": [
+          1368,
+          39,
+          768
+        ],
+        "audio": [
+          1368,
+          400,
+          33
+        ],
+        "vision": [
+          1368,
+          55,
+          709
+        ]
+      },
+      "regression_range": [
+        -1.0,
+        1.0
+      ],
+      "sign_class_counts": [
+        742,
+        207,
+        419
+      ],
+      "zero_labels": 207,
+      "mean_content_length": 15.832602339181287,
+      "duplicate_ids": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0,
+        "text_bert": 0
+      },
+      "zero_positions": {
+        "audio": 0,
+        "vision": 0
+      },
+      "zero_position_scope": {
+        "audio": "Provider modality lengths; not aligned to text",
+        "vision": "Provider modality lengths; not aligned to text"
+      },
+      "ids_with_source_video_separator": 1368,
+      "provided_classification_sign_mismatches": 0
+    },
+    "valid": {
+      "n": 456,
+      "shapes": {
+        "text_bert": [
+          456,
+          3,
+          39
+        ],
+        "text": [
+          456,
+          39,
+          768
+        ],
+        "audio": [
+          456,
+          400,
+          33
+        ],
+        "vision": [
+          456,
+          55,
+          709
+        ]
+      },
+      "regression_range": [
+        -1.0,
+        1.0
+      ],
+      "sign_class_counts": [
+        248,
+        69,
+        139
+      ],
+      "zero_labels": 69,
+      "mean_content_length": 15.611842105263158,
+      "duplicate_ids": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0,
+        "text_bert": 0
+      },
+      "zero_positions": {
+        "audio": 0,
+        "vision": 0
+      },
+      "zero_position_scope": {
+        "audio": "Provider modality lengths; not aligned to text",
+        "vision": "Provider modality lengths; not aligned to text"
+      },
+      "ids_with_source_video_separator": 456,
+      "provided_classification_sign_mismatches": 0
+    },
+    "test": {
+      "n": 457,
+      "shapes": {
+        "text_bert": [
+          457,
+          3,
+          39
+        ],
+        "text": [
+          457,
+          39,
+          768
+        ],
+        "audio": [
+          457,
+          400,
+          33
+        ],
+        "vision": [
+          457,
+          55,
+          709
+        ]
+      },
+      "regression_range": [
+        -1.0,
+        1.0
+      ],
+      "sign_class_counts": [
+        248,
+        69,
+        140
+      ],
+      "zero_labels": 69,
+      "mean_content_length": 15.792122538293217,
+      "duplicate_ids": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0,
+        "text_bert": 0
+      },
+      "zero_positions": {
+        "audio": 0,
+        "vision": 0
+      },
+      "zero_position_scope": {
+        "audio": "Provider modality lengths; not aligned to text",
+        "vision": "Provider modality lengths; not aligned to text"
+      },
+      "ids_with_source_video_separator": 457,
+      "provided_classification_sign_mismatches": 0
+    }
+  },
+  "overlap": {
+    "train_valid": {
+      "sample_ids": 0,
+      "source_videos": 59
+    },
+    "train_test": {
+      "sample_ids": 0,
+      "source_videos": 59
+    },
+    "valid_test": {
+      "sample_ids": 0,
+      "source_videos": 58
+    }
+  },
+  "issues": [
+    "train/valid: shared sample IDs or source videos",
+    "train/test: shared sample IDs or source videos",
+    "valid/test: shared sample IDs or source videos"
+  ],
+  "source_video_parse_rule": "Prefix before $_$; when absent, IDs do not establish original source-video identity",
+  "requires_separate_chinese_and_temporal_adapter": true,
+  "proposed_metrics": {
+    "regression": [
+      "MAE",
+      "Pearson"
+    ],
+    "binary": [
+      "Acc-2 and weighted-F1, both y>=0 and excluding y=0 variants"
+    ],
+    "fine_grained": "Acc-7: clip targets and predictions to [-3,3], round to nearest integer"
+  },
+  "note": "Original provider split and files preserved. No training, threshold selection or test performance evaluation."
+}
+Public data audit requires review before formal training

@@ -1,0 +1,13 @@
+$ .venv/bin/python -u scripts/stage_priority_papers.py --output /root/expp/result/20261115_211040_103458_EASE_TAME_primary_paper_review_staging
+[EASE_2026] 2.10 MB, 0.42 MB/s
+[EASE_2026] 6.29 MB, 0.79 MB/s
+[EASE_2026] 10.22 MB, 0.76 MB/s
+[EASE_2026] 13.20 MB at mean 0.69 MB/s
+Multiple definitions in dictionary at byte 0x1d9cb for key /Group
+Multiple definitions in dictionary at byte 0x4c51b for key /Group
+Multiple definitions in dictionary at byte 0x726a7 for key /Group
+Exceeded 5000 form XObject invocations while extracting text; further form content is skipped.
+Multiple definitions in dictionary at byte 0xb6de33 for key /Group
+EASE_2026: 21 pages, 96118 extracted characters
+[TAME_2026_preprint] 1.18 MB at mean 0.45 MB/s
+TAME_2026_preprint: 10 pages, 57685 extracted characters

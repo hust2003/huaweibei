@@ -1,0 +1,23 @@
+$ .venv/bin/python -u scripts/validate_external_tfr.py --output /root/expp/result/20261115_210941_316080_publication_TFR_adapter_validation_state_verified
+Some weights of the model checkpoint at /root/autodl-tmp/expp/data/pretrained/bert-base-uncased were not used when initializing BertModel: ['cls.predictions.bias', 'cls.predictions.decoder.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.bias', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{
+  "prediction_only_matches_native": 0.0,
+  "prediction_independent_of_clean_audio_vision_targets": 0.0,
+  "prediction_batching_max_delta": 1.0728836059570312e-06,
+  "core.text_model.model.embeddings.word_embeddings.weight_grad_norm": 8.890519142150879,
+  "core.generator_t.Model.linear.weight_grad_norm": 0.5514565706253052,
+  "core.align_subnet.Model.trans_l_with_a.layers.0.self_attn.in_proj_weight_grad_norm": 0.1624603420495987,
+  "checkpoint_replay_max_delta": 2.16066837310791e-06,
+  "checkpoint_state_bitwise_equal": true,
+  "checkpoint_prediction_absolute_tolerance": 1e-05,
+  "optimizer_updates": 0,
+  "test_evaluated": false,
+  "native_loss_components": {
+    "clean": 1.6805980205535889,
+    "corrupt": 1.8890364170074463,
+    "native_weighted_reconstruction": 7.136823654174805
+  },
+  "passed": true
+}

@@ -1,0 +1,32 @@
+{
+  "status": "publication_development_validation_selected",
+  "protocol_id": "publication_v1",
+  "dataset": "standard_mosei",
+  "model_id": "EMT",
+  "ablation": "EMT",
+  "seed": 1111,
+  "mask_seed": 20261115,
+  "split": "valid",
+  "n": 1871,
+  "train_n": 16326,
+  "best_epoch": 5,
+  "epochs_completed": 13,
+  "metrics": {
+    "accuracy": 0.6606092998396579,
+    "macro_f1": 0.4919756336305709,
+    "weighted_f1": 0.573255543484887,
+    "mae": 0.5144866709480433,
+    "pearson": 0.7537921279308912,
+    "acc2_including_zero": 0.831640833778728,
+    "weighted_f1_binary_including_zero": 0.8352277727034423,
+    "acc2_excluding_zero": 0.8595271210013908,
+    "weighted_f1_binary_excluding_zero": 0.8583435503999299,
+    "acc7": 0.5398182789951897
+  },
+  "completed_updates": 6637,
+  "skipped_updates": 6,
+  "training_seconds": 3995.6803080253303,
+  "peak_gpu_memory_bytes": 2238918656,
+  "test_evaluated": false,
+  "note": "Common BERT-base regression protocol; not comparable to old large/joint-head cohort. Concurrent elapsed time is not an efficiency benchmark."
+}

@@ -1,0 +1,88 @@
+{
+  "checkpoint": {
+    "path": "/root/autodl-tmp/expp/result/20261115_214710_013761_publication_v1_mosi_TFR_seed1112/checkpoints/best.pt",
+    "bytes": 441927081,
+    "sha256": "6ce95ef8c06faab9b56a3415813a9f5cad99afdaf1a0e73b28a287fcc621b037"
+  },
+  "dataset": "mosi",
+  "model_id": "TFR",
+  "seed": 1112,
+  "state_bitwise_identical_both_reloads": true,
+  "canonical_reload_max_delta": 0.0,
+  "canonical_reload_allclose_atol_rtol_1e5": true,
+  "historical_comparisons": [
+    {
+      "prediction": "training_prediction",
+      "max_abs_vs_training": 0.0,
+      "mean_abs_vs_training": 0.0,
+      "sign_changes_vs_training": 0,
+      "accuracy": 0.8078602620087336,
+      "macro_f1": 0.5522897221767371,
+      "weighted_f1": 0.785095205373174,
+      "mae": 0.7426573099104858,
+      "pearson": 0.7954236781854528,
+      "acc2_including_zero": 0.8296943231441049,
+      "weighted_f1_binary_including_zero": 0.8310722168674268,
+      "acc2_excluding_zero": 0.8564814814814815,
+      "weighted_f1_binary_excluding_zero": 0.8569033466152808,
+      "acc7": 0.4410480349344978
+    },
+    {
+      "prediction": "preserved_evaluation_prediction",
+      "max_abs_vs_training": 1.4424324035700042e-05,
+      "mean_abs_vs_training": 1.2155833723034223e-06,
+      "sign_changes_vs_training": 0,
+      "accuracy": 0.8078602620087336,
+      "macro_f1": 0.5522897221767371,
+      "weighted_f1": 0.785095205373174,
+      "mae": 0.7426574690731071,
+      "pearson": 0.7954235827165587,
+      "acc2_including_zero": 0.8296943231441049,
+      "weighted_f1_binary_including_zero": 0.8310722168674268,
+      "acc2_excluding_zero": 0.8564814814814815,
+      "weighted_f1_binary_excluding_zero": 0.8569033466152808,
+      "acc7": 0.4410480349344978
+    },
+    {
+      "prediction": "canonical_reload_0",
+      "max_abs_vs_training": 1.4424324035616776e-05,
+      "mean_abs_vs_training": 1.2155833723078159e-06,
+      "sign_changes_vs_training": 0,
+      "accuracy": 0.8078602620087336,
+      "macro_f1": 0.5522897221767371,
+      "weighted_f1": 0.785095205373174,
+      "mae": 0.7426574690731071,
+      "pearson": 0.7954235827165587,
+      "acc2_including_zero": 0.8296943231441049,
+      "weighted_f1_binary_including_zero": 0.8310722168674268,
+      "acc2_excluding_zero": 0.8564814814814815,
+      "weighted_f1_binary_excluding_zero": 0.8569033466152808,
+      "acc7": 0.4410480349344978
+    },
+    {
+      "prediction": "canonical_reload_1",
+      "max_abs_vs_training": 1.4424324035616776e-05,
+      "mean_abs_vs_training": 1.2155833723078159e-06,
+      "sign_changes_vs_training": 0,
+      "accuracy": 0.8078602620087336,
+      "macro_f1": 0.5522897221767371,
+      "weighted_f1": 0.785095205373174,
+      "mae": 0.7426574690731071,
+      "pearson": 0.7954235827165587,
+      "acc2_including_zero": 0.8296943231441049,
+      "weighted_f1_binary_including_zero": 0.8310722168674268,
+      "acc2_excluding_zero": 0.8564814814814815,
+      "weighted_f1_binary_excluding_zero": 0.8569033466152808,
+      "acc7": 0.4410480349344978
+    }
+  ],
+  "batch_size": 16,
+  "test_evaluated": false,
+  "backend": {
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_deterministic": false,
+    "float32_matmul_precision": "highest"
+  },
+  "scope": "Clean validation only. No weights, thresholds, predictions or failed records are altered by this diagnostic."
+}

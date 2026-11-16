@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261116_005847_498705_publication_v1_mosi_MulT_three_seed_stage,succeeded,,,valid,publication_training_controller,2661.9093110114336,0,66f6f32b5dfa0baa2fb33de569c16a0c77c0f7853999a5264cb9b746d83879db

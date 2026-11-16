@@ -1,0 +1,31 @@
+{
+  "status": "mosi_single_seed_validation_selected",
+  "dataset": "standard_mosi",
+  "ablation": "A2",
+  "evaluation_object": "single_model_original_pretrained_validation_selected",
+  "seed": 1111,
+  "mask_seed": 20261115,
+  "split": "valid",
+  "n": 229,
+  "train_n": 1284,
+  "best_epoch": 7,
+  "epochs_completed": 15,
+  "metrics": {
+    "accuracy": 0.8122270742358079,
+    "macro_f1": 0.6697456153677352,
+    "weighted_f1": 0.817977900794394,
+    "mae": 0.7750006132478537,
+    "pearson": 0.7674495911337254,
+    "acc2_including_zero": 0.851528384279476,
+    "weighted_f1_binary_including_zero": 0.8523888870648235,
+    "acc2_excluding_zero": 0.8842592592592593,
+    "weighted_f1_binary_excluding_zero": 0.8841754388531661,
+    "acc7": 0.4104803493449782
+  },
+  "training_seconds": 353.96128238737583,
+  "completed_updates": 608,
+  "skipped_updates": 7,
+  "peak_gpu_memory_bytes": 3958716928,
+  "test_evaluated": false,
+  "note": "One seed, validation-selected; no mean/std or test/generalization claim. No competition initialization."
+}

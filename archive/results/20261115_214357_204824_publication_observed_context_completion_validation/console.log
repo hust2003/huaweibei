@@ -1,0 +1,11 @@
+$ .venv/bin/python -u scripts/validate_context_completion.py --output /root/expp/result/20261115_214357_204824_publication_observed_context_completion_validation
+/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+Traceback (most recent call last):
+  File "/root/expp/scripts/validate_context_completion.py", line 81, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/root/expp/scripts/validate_context_completion.py", line 45, in main
+    assert all(v==0 for v in original_variance.values())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

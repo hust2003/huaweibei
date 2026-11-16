@@ -1,0 +1,21 @@
+$ .venv/bin/python -u scripts/summarize_core_ablations.py --evaluation-stage result/20261115_195851_089374_mosi_A0_A2_A3_shared_mask_evaluation_stage --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --intervention-dir /root/expp/result/20261115_200622_477487_mosi_A0_seed1111_router_variance_interventions --output /root/expp/result/20261115_201552_817075_mosi_A0_A2_A3_core_ablation_summary
+Audited A0_1111: all 127 x 229 predictions and checkpoint selection
+Audited A0_1112: all 127 x 229 predictions and checkpoint selection
+Audited A0_1113: all 127 x 229 predictions and checkpoint selection
+Audited A2_1111: all 127 x 229 predictions and checkpoint selection
+Audited A2_1112: all 127 x 229 predictions and checkpoint selection
+Audited A2_1113: all 127 x 229 predictions and checkpoint selection
+Audited A3_1111: all 127 x 229 predictions and checkpoint selection
+Audited A3_1112: all 127 x 229 predictions and checkpoint selection
+Audited A3_1113: all 127 x 229 predictions and checkpoint selection
+ablation                   scope  acc2_excluding_zero_mean  acc2_excluding_zero_std  mae_mean  mae_std
+      A0 TAV_50_three_mechanisms                  0.711420                 0.007716  1.150075 0.022404
+      A0                   clean                  0.875000                 0.018519  0.787663 0.071931
+      A0       corrupt_macro_126                  0.816199                 0.011388  0.917052 0.047266
+      A2 TAV_50_three_mechanisms                  0.708333                 0.007716  1.177269 0.020951
+      A2                   clean                  0.875000                 0.008019  0.812653 0.034908
+      A2       corrupt_macro_126                  0.810822                 0.003808  0.944535 0.030033
+      A3 TAV_50_three_mechanisms                  0.688786                 0.020492  1.178680 0.039929
+      A3                   clean                  0.861111                 0.021216  0.781977 0.018519
+      A3       corrupt_macro_126                  0.801183                 0.013411  0.920597 0.023615
+Saved audited paired results: /root/expp/result/20261115_201552_817075_mosi_A0_A2_A3_core_ablation_summary

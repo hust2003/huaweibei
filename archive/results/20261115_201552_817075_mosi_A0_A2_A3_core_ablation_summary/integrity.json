@@ -1,0 +1,39 @@
+{
+  "models_checked": 9,
+  "conditions_per_model": 127,
+  "samples_per_condition": 229,
+  "saved_prediction_rows_recomputed": 261747,
+  "max_metric_recompute_error": 3.3306690738754696e-16,
+  "fixed_mask_sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164",
+  "common_training_config_matched": true,
+  "exact_zero_predictions_on_nonzero_clean_targets": {
+    "A0_1111": 0,
+    "A0_1112": 0,
+    "A0_1113": 0,
+    "A2_1111": 0,
+    "A2_1112": 0,
+    "A2_1113": 0,
+    "A3_1111": 0,
+    "A3_1112": 0,
+    "A3_1113": 0
+  },
+  "augmentation_counts_match_on_all_shared_epochs": [
+    {
+      "seed": 1111,
+      "common_epochs_checked": 14,
+      "identical": true
+    },
+    {
+      "seed": 1112,
+      "common_epochs_checked": 15,
+      "identical": true
+    },
+    {
+      "seed": 1113,
+      "common_epochs_checked": 13,
+      "identical": true
+    }
+  ],
+  "metric_description_note": "Old A0 metric description used >=0 for both variants; this audit recomputes official nonzero >0 from saved predictions. No nonzero-target exact-zero predictions occur in selected A0 clean predictions.",
+  "test_evaluated": false
+}

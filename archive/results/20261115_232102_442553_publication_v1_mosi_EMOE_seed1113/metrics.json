@@ -1,0 +1,32 @@
+{
+  "status": "publication_development_validation_selected",
+  "protocol_id": "publication_v1",
+  "dataset": "standard_mosi",
+  "model_id": "EMOE",
+  "ablation": "EMOE",
+  "seed": 1113,
+  "mask_seed": 20261115,
+  "split": "valid",
+  "n": 229,
+  "train_n": 1284,
+  "best_epoch": 17,
+  "epochs_completed": 25,
+  "metrics": {
+    "accuracy": 0.7467248908296943,
+    "macro_f1": 0.5068294100552165,
+    "weighted_f1": 0.7241522407038676,
+    "mae": 0.7430397572085327,
+    "pearson": 0.7893374157953648,
+    "acc2_including_zero": 0.7641921397379913,
+    "weighted_f1_binary_including_zero": 0.7645929832702205,
+    "acc2_excluding_zero": 0.7916666666666666,
+    "weighted_f1_binary_excluding_zero": 0.7904065581034674,
+    "acc7": 0.4497816593886463
+  },
+  "completed_updates": 1011,
+  "skipped_updates": 14,
+  "training_seconds": 577.4679131433368,
+  "peak_gpu_memory_bytes": 6582704128,
+  "test_evaluated": false,
+  "note": "Common BERT-base regression protocol; not comparable to old large/joint-head cohort. Concurrent elapsed time is not an efficiency benchmark."
+}

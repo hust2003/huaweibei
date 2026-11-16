@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/root/expp/scripts/run_recorded.py", line 113, in main
+    record["checkpoints"] = [file_record(p) for p in args.checkpoint]
+                             ^^^^^^^^^^^^^^
+  File "/root/expp/scripts/run_recorded.py", line 42, in file_record
+    with path.open("rb") as handle:
+         ^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/autodl-tmp/expp/result/20261115_210601_030487_publication_v1_mosi_P0_seed1111/checkpoints/best.pt'

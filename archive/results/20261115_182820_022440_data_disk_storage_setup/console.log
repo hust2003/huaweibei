@@ -1,0 +1,5 @@
+$ .venv/bin/python -u scripts/relocate_storage.py --target /root/autodl-tmp/expp --output /root/expp/result/20261115_182820_022440_data_disk_storage_setup
+Deleted redundant downloaded BERT: 1345661109 bytes
+Copying and verifying /root/expp/data -> /root/autodl-tmp/expp/data
+Copying and verifying /root/expp/legacy_inference/weights -> /root/autodl-tmp/expp/legacy_inference/weights
+Data and original competition weights verified on data disk; AutoDL BERT extracted there without downloading.

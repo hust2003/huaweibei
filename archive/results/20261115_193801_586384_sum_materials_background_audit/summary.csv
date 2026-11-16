@@ -1,0 +1,2 @@
+experiment_id,status,seed,mask_seed,split,evaluation_object,elapsed_seconds,exit_code,code_sha256
+20261115_193801_586384_sum_materials_background_audit,succeeded,,,none,source_material_and_research_scope_audit,3.58277652785182,0,0998436c8cda4ba98046925f01c58d05ba42c33d0b0e5fc2ab260d0a2b2b0cc8

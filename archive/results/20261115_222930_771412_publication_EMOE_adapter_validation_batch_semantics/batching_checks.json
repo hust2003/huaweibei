@@ -1,0 +1,14 @@
+{
+  "parameters_total": 317295771,
+  "router_parameters": 196525227,
+  "prediction_batching_max_delta": 3.1851232051849365e-05,
+  "prediction_changed_peer_max_delta": 0.0,
+  "batch_predictions": [
+    0.04566784203052521,
+    -0.16664665937423706
+  ],
+  "single_predictions": [
+    0.04563599079847336,
+    -0.1666334569454193
+  ]
+}

@@ -1,0 +1,50 @@
+$ .venv/bin/python -u scripts/validate_external_emoe.py --output /root/expp/result/20261115_222930_771412_publication_EMOE_adapter_validation_batch_semantics
+Some weights of the model checkpoint at /root/autodl-tmp/expp/data/pretrained/bert-base-uncased were not used when initializing BertModel: ['cls.predictions.bias', 'cls.predictions.decoder.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.bias', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{
+  "parameters_total": 317295771,
+  "router_parameters": 196525227,
+  "prediction_batching_max_delta": 3.1851232051849365e-05,
+  "prediction_changed_peer_max_delta": 0.0,
+  "batch_predictions": [
+    0.04566784203052521,
+    -0.16664665937423706
+  ],
+  "single_predictions": [
+    0.04563599079847336,
+    -0.1666334569454193
+  ],
+  "native_loss_transcription_max_delta": 0.0,
+  "whole_content_missing_finite": true,
+  "core.text_model.model.embeddings.word_embeddings.weight_scaled_grad_norm": 744.149169921875,
+  "core.Router.l1.weight_scaled_grad_norm": 448.49896240234375,
+  "core.encoder_c.weight_scaled_grad_norm": 892.7439575195312,
+  "core.proj1_c.weight_scaled_grad_norm": 287.9490966796875,
+  "checkpoint_state_bitwise_equal": true,
+  "checkpoint_prediction_max_delta": 0.0,
+  "checkpoint_info": {
+    "format": "full_v1",
+    "bytes": 1269322635,
+    "saved_tensors": 394,
+    "saved_numel": 317295777,
+    "omitted_frozen_tensors": 0,
+    "frozen_reference": null
+  },
+  "amp_scale": 128,
+  "optimizer_updates": 0,
+  "test_evaluated": false,
+  "passed": true,
+  "loss_components": {
+    "clean_fused": 1.5419921875,
+    "clean_unimodal": 1.4969584941864014,
+    "clean_entropy": -3.272456645965576,
+    "clean_router_error_target": 0.14385917782783508,
+    "clean_distillation": 1.6105486793094315e-06,
+    "corrupt_fused": 1.6253662109375,
+    "corrupt_unimodal": 1.2813720703125,
+    "corrupt_entropy": -3.283851146697998,
+    "corrupt_router_error_target": 0.1041421890258789,
+    "corrupt_distillation": 1.8225418898509815e-06
+  }
+}

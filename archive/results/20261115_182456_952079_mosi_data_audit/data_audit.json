@@ -1,0 +1,178 @@
+{
+  "status": "public_data_audit_passed",
+  "dataset": "mosi",
+  "path": "/root/expp/data/public/mosi/aligned_50.pkl",
+  "sha256": "d3994fd25681f9c7ad6e9c6596a6fe9b4beb85ff7d478ba978b124139002e5f9",
+  "splits": {
+    "train": {
+      "n": 1284,
+      "shapes": {
+        "text_bert": [
+          1284,
+          3,
+          50
+        ],
+        "text": [
+          1284,
+          50,
+          768
+        ],
+        "audio": [
+          1284,
+          50,
+          5
+        ],
+        "vision": [
+          1284,
+          50,
+          20
+        ]
+      },
+      "regression_range": [
+        -3.0,
+        3.0
+      ],
+      "sign_class_counts": [
+        552,
+        53,
+        679
+      ],
+      "zero_labels": 53,
+      "mean_content_length": 12.779595015576325,
+      "duplicate_ids": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0,
+        "text_bert": 0
+      },
+      "zero_content_positions": {
+        "audio": 954,
+        "vision": 1044
+      },
+      "provided_classification_sign_mismatches": 0
+    },
+    "valid": {
+      "n": 229,
+      "shapes": {
+        "text_bert": [
+          229,
+          3,
+          50
+        ],
+        "text": [
+          229,
+          50,
+          768
+        ],
+        "audio": [
+          229,
+          50,
+          5
+        ],
+        "vision": [
+          229,
+          50,
+          20
+        ]
+      },
+      "regression_range": [
+        -3.0,
+        3.0
+      ],
+      "sign_class_counts": [
+        92,
+        13,
+        124
+      ],
+      "zero_labels": 13,
+      "mean_content_length": 12.017467248908297,
+      "duplicate_ids": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0,
+        "text_bert": 0
+      },
+      "zero_content_positions": {
+        "audio": 115,
+        "vision": 129
+      },
+      "provided_classification_sign_mismatches": 0
+    },
+    "test": {
+      "n": 686,
+      "shapes": {
+        "text_bert": [
+          686,
+          3,
+          50
+        ],
+        "text": [
+          686,
+          50,
+          768
+        ],
+        "audio": [
+          686,
+          50,
+          5
+        ],
+        "vision": [
+          686,
+          50,
+          20
+        ]
+      },
+      "regression_range": [
+        -3.0,
+        3.0
+      ],
+      "sign_class_counts": [
+        379,
+        30,
+        277
+      ],
+      "zero_labels": 30,
+      "mean_content_length": 14.495626822157435,
+      "duplicate_ids": 0,
+      "nonfinite": {
+        "text": 0,
+        "audio": 0,
+        "vision": 0,
+        "text_bert": 0
+      },
+      "zero_content_positions": {
+        "audio": 536,
+        "vision": 608
+      },
+      "provided_classification_sign_mismatches": 0
+    }
+  },
+  "overlap": {
+    "train_valid": {
+      "sample_ids": 0,
+      "source_videos": 0
+    },
+    "train_test": {
+      "sample_ids": 0,
+      "source_videos": 0
+    },
+    "valid_test": {
+      "sample_ids": 0,
+      "source_videos": 0
+    }
+  },
+  "issues": [],
+  "proposed_metrics": {
+    "regression": [
+      "MAE",
+      "Pearson"
+    ],
+    "binary": [
+      "Acc-2 and weighted-F1, both y>=0 and excluding y=0 variants"
+    ],
+    "fine_grained": "Acc-7: clip targets and predictions to [-3,3], round to nearest integer"
+  },
+  "note": "Original provider split and files preserved. No training, threshold selection or test performance evaluation."
+}

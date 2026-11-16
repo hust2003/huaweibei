@@ -1,0 +1,1253 @@
+{
+  "experiment_id": "20261115_222432_614890_publication_v1_mosi_EMT_1111_fixed_valid",
+  "status": "succeeded",
+  "started_at": "2026-11-15T22:24:32.615122+08:00",
+  "timezone": "Asia/Shanghai",
+  "cwd": "/root/expp",
+  "command": [
+    "/root/expp/.venv/bin/python",
+    "-u",
+    "/root/expp/scripts/evaluate_publication.py",
+    "--checkpoint",
+    "/root/expp/result/20261115_220124_248128_publication_v1_mosi_EMT_seed1111/checkpoints/best.pt",
+    "--mask-dir",
+    "result/20261115_184327_815531_mosi_valid_fixed_masks",
+    "--output",
+    "/root/expp/result/20261115_222432_614890_publication_v1_mosi_EMT_1111_fixed_valid"
+  ],
+  "shell_command": "/root/expp/.venv/bin/python -u /root/expp/scripts/evaluate_publication.py --checkpoint /root/expp/result/20261115_220124_248128_publication_v1_mosi_EMT_seed1111/checkpoints/best.pt --mask-dir result/20261115_184327_815531_mosi_valid_fixed_masks --output /root/expp/result/20261115_222432_614890_publication_v1_mosi_EMT_1111_fixed_valid",
+  "seed": 1111,
+  "mask_seed": 20261115,
+  "split": "valid",
+  "evaluation_object": "publication_fixed_validation_mask_evaluation",
+  "pid": 25158,
+  "data": [
+    {
+      "path": "/root/autodl-tmp/expp/data/public/mosi/aligned_50.pkl",
+      "bytes": 367257274,
+      "sha256": "d3994fd25681f9c7ad6e9c6596a6fe9b4beb85ff7d478ba978b124139002e5f9"
+    },
+    {
+      "path": "/root/autodl-tmp/expp/result/20261115_184327_815531_mosi_valid_fixed_masks/fixed_masks.npz",
+      "bytes": 226359,
+      "sha256": "716010e99c611f9be3ff512a2d94a09f56de778714ece3727e2d1083d3081164"
+    }
+  ],
+  "checkpoints": [
+    {
+      "path": "/root/autodl-tmp/expp/result/20261115_220124_248128_publication_v1_mosi_EMT_seed1111/checkpoints/best.pt",
+      "bytes": 471608809,
+      "sha256": "c04bbc69d55f6977aa3ebc58093a409da3d830c9f58c64b634e91cc674ddbc18"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "/root/expp/README.md",
+      "bytes": 6959,
+      "sha256": "57679a1b22c7f4ec33efa2e834867209c7a6a2edfa4c646eec3a0a3c27bcb9ac"
+    },
+    {
+      "path": "/root/expp/legacy_inference/ensemble.json",
+      "bytes": 841,
+      "sha256": "92793ea574d8210dfe5c82f10fe71a53d201d27112c8b6543da0f5370a3a3908"
+    },
+    {
+      "path": "/root/expp/legacy_inference/infer_and_explain.py",
+      "bytes": 6737,
+      "sha256": "238d2abc908b8fb7f4e9b9758e9774ff0d765298b3eec3fe08d085ce0e8fe8dc"
+    },
+    {
+      "path": "/root/expp/legacy_inference/infer_attachment3.py",
+      "bytes": 3599,
+      "sha256": "2524772a58a3e44affc314b22b189df42fb606945a606f24173fdfe324cc0cf1"
+    },
+    {
+      "path": "/root/expp/legacy_inference/src/__init__.py",
+      "bytes": 471,
+      "sha256": "93df5fd5326000380ab3feb9c61185b927102877f1e31f54db2b8481ec5d0c34"
+    },
+    {
+      "path": "/root/expp/legacy_inference/src/checkpoint.py",
+      "bytes": 608,
+      "sha256": "8c841b791f0afcfb3f9b7649a5ef7d88f23abe8621ffa7708451873014df39c2"
+    },
+    {
+      "path": "/root/expp/legacy_inference/src/data.py",
+      "bytes": 6274,
+      "sha256": "5ae8c182c77a52a95683bacff74a64031b2578f26e6b67cbd6f1b92ccfe76da0"
+    },
+    {
+      "path": "/root/expp/legacy_inference/src/ensemble.py",
+      "bytes": 4250,
+      "sha256": "244112ef5d8b712b310625f0fd97e7cad40494caa8e45f4e707a170441980f23"
+    },
+    {
+      "path": "/root/expp/legacy_inference/src/explain.py",
+      "bytes": 2599,
+      "sha256": "8a8dee4f5e645ff9d020db507d1c4cd26734198eb1f73fb0e6a2534bddaf88eb"
+    },
+    {
+      "path": "/root/expp/legacy_inference/src/metrics.py",
+      "bytes": 869,
+      "sha256": "54282df0836d02a1469e174ab607d89698e44d6e8d3397b25e6567fa7d07929d"
+    },
+    {
+      "path": "/root/expp/legacy_inference/src/model.py",
+      "bytes": 9627,
+      "sha256": "df4bc50750894e0771c2608d5b328c8e102657cc11ac2cb4a8ad16b1917dc532"
+    },
+    {
+      "path": "/root/expp/legacy_inference/src/utils.py",
+      "bytes": 1234,
+      "sha256": "7eaebd27298990295860a46339642e278263571ff1d3045cbbc380ef6e82ee24"
+    },
+    {
+      "path": "/root/expp/legacy_inference/src/video_utils.py",
+      "bytes": 4296,
+      "sha256": "56e0e91bdc8aa96436655f6578c52511f7c594417bb6d8a4c5dbb8809966c308"
+    },
+    {
+      "path": "/root/expp/legacy_inference/目录.txt",
+      "bytes": 1332,
+      "sha256": "4dff023d27d058afb5498314800cac55e757485c8741f0dc10210c12f870fa84"
+    },
+    {
+      "path": "/root/expp/legacy_inference/说明.md",
+      "bytes": 1620,
+      "sha256": "d5af3edf3f9fcc50e6072691972441d706504077974d61d89c65bcb3a3bcbff6"
+    },
+    {
+      "path": "/root/expp/legacy_training/README.md",
+      "bytes": 7212,
+      "sha256": "3fa0128637617d7e6561830dfb56342e9a37b54e41ae8748bf21b4cd487e58a1"
+    },
+    {
+      "path": "/root/expp/legacy_training/configs/base_clean.json",
+      "bytes": 1297,
+      "sha256": "a90bf6651b8dcdd1bd0d13b5526ea064bd577582b01f43694d5754e2a9c48430"
+    },
+    {
+      "path": "/root/expp/legacy_training/configs/high_accuracy.json",
+      "bytes": 1621,
+      "sha256": "ee1933b06db4d316d1857308a56e2f7895f7a737772aff3cb9067bb4ea10fffd"
+    },
+    {
+      "path": "/root/expp/legacy_training/configs/mmsa_fet_aligned_reference.json",
+      "bytes": 707,
+      "sha256": "ea82e2d30a2b8916cc338894a1964c4f6ff765e7e0ddb65b285b49950edca8b4"
+    },
+    {
+      "path": "/root/expp/legacy_training/configs/q2_robust_student.json",
+      "bytes": 1939,
+      "sha256": "6d8ea3060fa00aeb9609f4d0e018bf65c15bf77d1086b67fb948d14a60204f9f"
+    },
+    {
+      "path": "/root/expp/legacy_training/configs/q3_clean_teacher.json",
+      "bytes": 1434,
+      "sha256": "68d499b28ade7725e01a59c759007fa9877b4f6819553f51d3e5bb586ee8688d"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/FORCED_ALIGNMENT_README.md",
+      "bytes": 7181,
+      "sha256": "87538928df3f68c927b4230d669df35fd19520d3757ef3764cef7e8c76b28100"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/analyze_data_coverage.py",
+      "bytes": 14291,
+      "sha256": "a4cc3cebe8332cc00629a4305b74ba68efdc0c2c7b62114343254514a3684305"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/analyze_data_quality.py",
+      "bytes": 7708,
+      "sha256": "2312d38421dcdb4566dd478048b8e275f4d10c8411aa1e9feb3b33532b88723b"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/compare_alignment_methods.py",
+      "bytes": 7605,
+      "sha256": "ac3898eb88ee7c8f7ed442dee265df7a77ca854f3cb7b385652c7fd5a1f68d32"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/cross_modal_alignment_analysis.py",
+      "bytes": 10000,
+      "sha256": "a857b3080d700d0d94cda1df5c131fda20b7db0f490334b26cf6804c1e8e04b8"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/enhanced_feature_analysis.py",
+      "bytes": 8317,
+      "sha256": "d3f41d14845f9778aaa5c2db2b9c0a0cdfcfecf621f2c75ca635bc5ecb8e7574"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/export_q1_figure_bundle.py",
+      "bytes": 12842,
+      "sha256": "567cdbcc1535c9d0c80dac81ac29d7ac73f5036160f6b5156d046b39c8c09dd5"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/extract_audio_batch.py",
+      "bytes": 4217,
+      "sha256": "8bc1f98dd29415960cba15ccaeded4452cd50e506acf700144b0727f53ed3da9"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/extract_audio_torchaudio.py",
+      "bytes": 3696,
+      "sha256": "804f8b3fd64040951d2efb54e0074dd6b2927b06d38128ae0618743dc988e657"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/extract_mmsa_fet.py",
+      "bytes": 800,
+      "sha256": "2ab0b8c3c8c42f6b03cb40b8d31b522698539a1db1fb946d9ca6be96cbe5eceb"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/extract_word_aligned_features.py",
+      "bytes": 13049,
+      "sha256": "fe2f1505651059fb68caee40251bc16ec20f94e4ec7222e73eaacfd792cd6e5a"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/full_timestamp_extractor.py",
+      "bytes": 7657,
+      "sha256": "03b12979b66b51b8c9acfa55f68512b5acf2ceb93897beb0d1570fcb9a3a49be"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/generate_paper_figures.py",
+      "bytes": 9002,
+      "sha256": "521b5ba99c9cbbf9747676c8a0d163cf133e3fce34f903997f8bb437412c5a01"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/generate_real_feature_summary.py",
+      "bytes": 4076,
+      "sha256": "bbe474388a21ea18cfe73f196b9ed2b216f036616259bdfdeca9d3f391719d94"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/install_mfa.sh",
+      "bytes": 1186,
+      "sha256": "de3f846208127445a7f324253d3b0a4911327e7533961ac83a945987fab0991c"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/load_label_xlsx.py",
+      "bytes": 2322,
+      "sha256": "4c196df2ba31fd86352a1000ce9f8c47fccbd952f60fcfae4c5f478a01cb069c"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/normalize_to_50.py",
+      "bytes": 1387,
+      "sha256": "34045470976c82707502c2fb428b6b1c20e1acae0a4643ee76963183a46b2fc7"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/plot_coverage_and_padding.py",
+      "bytes": 7845,
+      "sha256": "89368047197225308a4cbb1cd9a11c805c9c173f1a4e5fa56e175564af5ea444"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/plot_grounded_q1_figures.py",
+      "bytes": 23050,
+      "sha256": "e2bc60c25560be7b8aeb7512c5a13978bfb7f9383b28442c7ae51da939b295c4"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/prepare_mmsa_fet_dataset.py",
+      "bytes": 3059,
+      "sha256": "046c9843b46a23f48ecca29bdeb2a4cc1260f74483cb0a9dede61ae513c6983a"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/real_ctc_aligner.py",
+      "bytes": 10204,
+      "sha256": "6feedded16240535a46634558f4929455fe4a93da2cd338c4338a009364e6096"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/reorganize_to_word_aligned.py",
+      "bytes": 8354,
+      "sha256": "1b33b3e1f858f276402a385ccf930fcfa91fe0df0f88b1293278b72cbbd1d63e"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/run_forced_alignment_batch.py",
+      "bytes": 7971,
+      "sha256": "1e739dec477e564137df2b5e4f811ca4c405b95e7a61c3c384bb0caf25efce82"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/run_q1.py",
+      "bytes": 3820,
+      "sha256": "543a074f8b2d147f0351ad436226cc0260dc7574f8f5386483b2e0443ebbdc7f"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/run_q1_forced_alignment.py",
+      "bytes": 10797,
+      "sha256": "937a4dce6d2706e64240c87fd21873743eb033c6fd0a5342385dd18d416bc5b9"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/simple_ctc_aligner.py",
+      "bytes": 10394,
+      "sha256": "bc5baba0d74354a5b813ee8d08efe6d139a5f52a6e993238445e11c7d70a23e3"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/temporal_resampler.py",
+      "bytes": 8649,
+      "sha256": "e9d2cf00ec47d4557dbb6d81da427f5f0a69e639a1fe67fde278fcacb4ab5316"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/true_timeline_utils.py",
+      "bytes": 9268,
+      "sha256": "030bca8d148237a686f174ec7640be23cc043786153b6fc39514a75f8b4d3c24"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/validate_q1_final.py",
+      "bytes": 8542,
+      "sha256": "9c842a11999004f5503742407b10825f8aa28b047ef7794c9642e5e071f2ed67"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/verify_typical_samples.py",
+      "bytes": 7410,
+      "sha256": "56bc4ed693eb625145e05e4e9304937fddc178a3a05ccbe52a29c0a9fa8ff0fb"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/video_frame_alignment_visualization.py",
+      "bytes": 11514,
+      "sha256": "f6d6c39da1812d97e6cbd106ed553540936490f2a2813ec0bd0bb3c0b57122cb"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/visualize_alignment.py",
+      "bytes": 4662,
+      "sha256": "2523ac01a4cbb0650a1d1bdccf7a6346e3ddc9eb575d22862200c568172c85b7"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/wav2vec2_batch_alignment.py",
+      "bytes": 7729,
+      "sha256": "716b80554e4b1e336092462a717e53621bfb063b73f12e4fc500fd9c3ab65278"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/word_level_aligner.py",
+      "bytes": 5851,
+      "sha256": "fe4e413ff06f8a683b322537499af25ec1edef8abe334f7b1dafecbb3dda89d7"
+    },
+    {
+      "path": "/root/expp/legacy_training/q1/working_ctc_aligner.py",
+      "bytes": 10246,
+      "sha256": "c5f46b325454dda2bed87c8e6d54e8a91e769e1935ac2933276bebe74863c26e"
+    },
+    {
+      "path": "/root/expp/legacy_training/q2/audit_attachment3_missingness.py",
+      "bytes": 7157,
+      "sha256": "8fe5f730c6ba1b94b7661b8fda31066d1d0ec5f3134364a089fa7c7a3d41c63c"
+    },
+    {
+      "path": "/root/expp/legacy_training/q2/evaluate_robustness.py",
+      "bytes": 3886,
+      "sha256": "f9f5e420c4a334e579fd06317e59badcc8ea4ea7ad9a31721fe866daf3f80105"
+    },
+    {
+      "path": "/root/expp/legacy_training/q2/evaluate_test_set.py",
+      "bytes": 5960,
+      "sha256": "c6d1c253f6dc25edbf610fc7451cdddf2afabd9a1ebb5b7dc467ab3f052045fe"
+    },
+    {
+      "path": "/root/expp/legacy_training/q2/generate_robustness_summary.py",
+      "bytes": 7387,
+      "sha256": "22a2a3d0ac9491563c7fcccde33395454465203d07cf525c26506f66fe88890f"
+    },
+    {
+      "path": "/root/expp/legacy_training/q2/infer_attachment3.py",
+      "bytes": 3316,
+      "sha256": "a6dccfb32e0da5bafade78528c78b51762a202a49ed4a2464c690f48506fb9aa"
+    },
+    {
+      "path": "/root/expp/legacy_training/q2/plot_seed_stability.py",
+      "bytes": 8677,
+      "sha256": "05f7c820769072ad3f49007d8578dc93bff1647be617dac85ff32c22dea15414"
+    },
+    {
+      "path": "/root/expp/legacy_training/q2/plot_training_process.py",
+      "bytes": 15522,
+      "sha256": "1dd94e526730761cb62c3da1ee25cc780d7678eb6b53a29ad3bda6a83b928ce1"
+    },
+    {
+      "path": "/root/expp/legacy_training/q2/train_ensemble.py",
+      "bytes": 3794,
+      "sha256": "a97a577ce66a135248e56e1dd1e65f69a1f99e7def8a2f85b1ff795ecb5e8a54"
+    },
+    {
+      "path": "/root/expp/legacy_training/q3/export_explainability_evidence.py",
+      "bytes": 9707,
+      "sha256": "1cebe8583c2a0a291144c9a603116862594cc310e3983f36b76569555dc66210"
+    },
+    {
+      "path": "/root/expp/legacy_training/q3/generate_case_study_summary.py",
+      "bytes": 6534,
+      "sha256": "ca5143cd3af9b06fde26ca40dd6c6591a57f2d04692b44c7d8cb2f14e492340a"
+    },
+    {
+      "path": "/root/expp/legacy_training/q3/infer_and_explain.py",
+      "bytes": 6762,
+      "sha256": "0d98e35f4f67ab9e75f751a0a29779d60d93d73ccc907938c27b964f203f1163"
+    },
+    {
+      "path": "/root/expp/legacy_training/q3/plot_explanation_cards.py",
+      "bytes": 2099,
+      "sha256": "54240564570c6510152ddad3c543ab0e94a450019fbec84045e31c1d9bf529e4"
+    },
+    {
+      "path": "/root/expp/legacy_training/q3/train_clean_teacher.py",
+      "bytes": 12792,
+      "sha256": "5429e1c2b9b5cdf4147ce7b46edf2c92fa1361cec4b3431aefc84ecf0cd3b2c2"
+    },
+    {
+      "path": "/root/expp/legacy_training/requirements-q1.txt",
+      "bytes": 29,
+      "sha256": "ef051ef7152e024ef357bcfdc5217e322557dd0e323ddc3319ef9ac29029ccda"
+    },
+    {
+      "path": "/root/expp/legacy_training/requirements.txt",
+      "bytes": 203,
+      "sha256": "a0245cddb6b55de237fb12e0c159f274c33d0b11e5c19694d76091a19730e481"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/__init__.py",
+      "bytes": 451,
+      "sha256": "17f715f21d738cf12896b599a4a13fb1e86169ed60b85047c6af16caf77c5936"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/checkpoint.py",
+      "bytes": 299,
+      "sha256": "80c9a5812c93bf13df07ff5693205f93e015028a6c06e47c0d6e6747afa602ca"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/data.py",
+      "bytes": 6274,
+      "sha256": "5ae8c182c77a52a95683bacff74a64031b2578f26e6b67cbd6f1b92ccfe76da0"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/ensemble.py",
+      "bytes": 4250,
+      "sha256": "244112ef5d8b712b310625f0fd97e7cad40494caa8e45f4e707a170441980f23"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/explain.py",
+      "bytes": 2599,
+      "sha256": "8a8dee4f5e645ff9d020db507d1c4cd26734198eb1f73fb0e6a2534bddaf88eb"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/losses.py",
+      "bytes": 4257,
+      "sha256": "6f127cad74c63630f30afec4d7121d82b7ee0c790bcb605645488dd09ef2edec"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/metrics.py",
+      "bytes": 869,
+      "sha256": "54282df0836d02a1469e174ab607d89698e44d6e8d3397b25e6567fa7d07929d"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/missing.py",
+      "bytes": 8955,
+      "sha256": "6fcb7112a8d50a937dc7725a3475b995b38764fa192315ff1f8de03607dfbc2b"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/model.py",
+      "bytes": 9611,
+      "sha256": "f2331b27a8208d1347ed9959aab0de6d840315a127903c8dc143d9eb4d740b53"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/trainer.py",
+      "bytes": 6671,
+      "sha256": "8a679b496c72fff8c14febba0cb1441c00bf205734a5160cef1a4d07c8727d14"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/utils.py",
+      "bytes": 1234,
+      "sha256": "7eaebd27298990295860a46339642e278263571ff1d3045cbbc380ef6e82ee24"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/video_utils.py",
+      "bytes": 4296,
+      "sha256": "56e0e91bdc8aa96436655f6578c52511f7c594417bb6d8a4c5dbb8809966c308"
+    },
+    {
+      "path": "/root/expp/legacy_training/src/visualization.py",
+      "bytes": 15387,
+      "sha256": "b8c1e19b1dac5a7b876c817d41825110dea4f65f618285755908f07cf04ceeb5"
+    },
+    {
+      "path": "/root/expp/requirements-autodl.txt",
+      "bytes": 297,
+      "sha256": "7d63ffbbc8f48c6b7466eddd8b0ffbf8e6031f9a2b621499e8ea4ccf9cb91994"
+    },
+    {
+      "path": "/root/expp/requirements-experiment.txt",
+      "bytes": 175,
+      "sha256": "a2d7d03d9c646eff0f8b922e9da3dfa2ff6d05b9c352e115e647e250975edf41"
+    },
+    {
+      "path": "/root/expp/research/ACTIVE_STATE.md",
+      "bytes": 7498,
+      "sha256": "bc458ae1d95b302bac694f923d056eb741686f8baa923e0542de3c4db7b40197"
+    },
+    {
+      "path": "/root/expp/research/ADVICE_RECONCILIATION.md",
+      "bytes": 4040,
+      "sha256": "5cd09ae21178f2b63eaf9c7fbde406d8561d56765e06a41da2a2d48cd04cab91"
+    },
+    {
+      "path": "/root/expp/research/CORE_ABLATION_DECISION.md",
+      "bytes": 3610,
+      "sha256": "2d344028cb6f0770079a9c513d9ee46f72ef703a95d54a9a61c704a6cbcdcaef"
+    },
+    {
+      "path": "/root/expp/research/EXTERNAL_BASELINE_ADAPTERS.md",
+      "bytes": 3796,
+      "sha256": "a5acca8355e8ddd1a68381ddf7667063215e200e7f1051656032b4943d6bd2f2"
+    },
+    {
+      "path": "/root/expp/research/MULTIMEDIA_SYSTEMS_PUBLICATION_BLUEPRINT.md",
+      "bytes": 19255,
+      "sha256": "15f519687849e89381e5a345b84b67c60dbb95f07160519cc33cb19e6e21cda0"
+    },
+    {
+      "path": "/root/expp/research/OBSERVED_CONTEXT_VERSION.md",
+      "bytes": 2979,
+      "sha256": "6a7fd42d036799a084a1217ad7ab23a295e6883453408e85741f8cc0d4de9398"
+    },
+    {
+      "path": "/root/expp/research/PUBLICATION_PROTOCOL_V1.md",
+      "bytes": 2941,
+      "sha256": "4a5cbf5f90ff56da1ed401a1e4bff6e1fa23edbde1f1fe5e8694304c32e54511"
+    },
+    {
+      "path": "/root/expp/research/README.md",
+      "bytes": 3036,
+      "sha256": "67ca1c57a0cfdac0c9955736db7acadb0b248d26d0f379ae905f6e9984ca70f5"
+    },
+    {
+      "path": "/root/expp/research/RELATED_WORK_AND_BASELINE_AUDIT.md",
+      "bytes": 5225,
+      "sha256": "e8bd984649992df5ddc85a7df0a9e47c76d9bc2432e233f97a9226914354e805"
+    },
+    {
+      "path": "/root/expp/research/SCI_EXECUTION_PLAN.md",
+      "bytes": 7796,
+      "sha256": "f6e05ce56e13ea72cd9bfc910c0b5ef89d921a23ee969bf869006b731450a294"
+    },
+    {
+      "path": "/root/expp/research/STORAGE_AND_NUMERICAL_REPLAY.md",
+      "bytes": 2237,
+      "sha256": "4a58e135a8aee240cfebe30728ca88572aeac326604b651956a79672afe4f8dd"
+    },
+    {
+      "path": "/root/expp/research/configs/publication_v1.json",
+      "bytes": 2332,
+      "sha256": "02497bc23ddeec3d8ba72c4b99824830b9cb5ba44c5595eecb3e7b05eefa5ed1"
+    },
+    {
+      "path": "/root/expp/research/msa/__init__.py",
+      "bytes": 396,
+      "sha256": "6ff6853469c19126c9382ff150b678a01b9bc8f7e326c7ed489deb61f21038b3"
+    },
+    {
+      "path": "/root/expp/research/msa/ablations.py",
+      "bytes": 923,
+      "sha256": "1c4ff61ef61eff89b2ca23d872dff05dc34374304d7e5baba06fcc8fff3994ac"
+    },
+    {
+      "path": "/root/expp/research/msa/baselines.py",
+      "bytes": 3362,
+      "sha256": "4adb8128cac3defaa80b9c3a54c878962cf53333643c84087484a92e89bb944d"
+    },
+    {
+      "path": "/root/expp/research/msa/checkpoint.py",
+      "bytes": 3884,
+      "sha256": "1ddd5b20a31ee06846d2c97fc98209925e1e0c2d12db1747a5ad5ee563a5aca8"
+    },
+    {
+      "path": "/root/expp/research/msa/checkpoint_codec.py",
+      "bytes": 5503,
+      "sha256": "326ae9bd0026cf084723f69db70dd82b40ca17f5e626c62f5513a806ca504e0c"
+    },
+    {
+      "path": "/root/expp/research/msa/data.py",
+      "bytes": 6989,
+      "sha256": "0037ba19592824d14a8ca568f62208817422c838fefc43bef52f306264a1a5cf"
+    },
+    {
+      "path": "/root/expp/research/msa/external_baselines.py",
+      "bytes": 8150,
+      "sha256": "60f53b582bc3b8355e8f2bbcfd2d727188918f60ecf4ae55c14f506e8bd3ff5e"
+    },
+    {
+      "path": "/root/expp/research/msa/external_emt.py",
+      "bytes": 9202,
+      "sha256": "55286e9ad87d90668d356aeb9b1a3cc5104b436896b376449550d2d45a4c4408"
+    },
+    {
+      "path": "/root/expp/research/msa/factory.py",
+      "bytes": 860,
+      "sha256": "07ea2339c31d20ded720944e3091ecd12b8bfcce4cb10ba138f988cce2c0bfe6"
+    },
+    {
+      "path": "/root/expp/research/msa/losses.py",
+      "bytes": 4530,
+      "sha256": "f259df4fc8fd40bf6f51db63edbecd6e3f1d28c07b8a517b9a9f22553a9dd55b"
+    },
+    {
+      "path": "/root/expp/research/msa/metrics.py",
+      "bytes": 869,
+      "sha256": "54282df0836d02a1469e174ab607d89698e44d6e8d3397b25e6567fa7d07929d"
+    },
+    {
+      "path": "/root/expp/research/msa/missing.py",
+      "bytes": 11039,
+      "sha256": "05b576207d34ebf0e994a7cf1c42f37fa5d633c23cc7d8b825edc59c453cda49"
+    },
+    {
+      "path": "/root/expp/research/msa/model.py",
+      "bytes": 12375,
+      "sha256": "8fd9457f4b6c8c7908583dc2ea6ad86e228c5d019fca37e2ee9545c57b03ca4e"
+    },
+    {
+      "path": "/root/expp/research/msa/public_metrics.py",
+      "bytes": 958,
+      "sha256": "d5ee8bb5edd3735e5dda0815cfa13c96713ae02436a01b9a2f17759fd8388798"
+    },
+    {
+      "path": "/root/expp/research/msa/utils.py",
+      "bytes": 1234,
+      "sha256": "7eaebd27298990295860a46339642e278263571ff1d3045cbbc380ef6e82ee24"
+    },
+    {
+      "path": "/root/expp/run_preflight.sh",
+      "bytes": 860,
+      "sha256": "c8a0bf232962df082fd5e538b30f2bdf4aeb5c5307dbd4834b72c923d77c8071"
+    },
+    {
+      "path": "/root/expp/scripts/acquire_mosi.py",
+      "bytes": 5394,
+      "sha256": "efcbcc4e59cacc81e234fb9c495407a8e15e13d68c8c304fa2e0e31ab187c080"
+    },
+    {
+      "path": "/root/expp/scripts/acquire_pretrained.py",
+      "bytes": 2290,
+      "sha256": "b87f349f9ce37cc444170bb38160ccfabd646ac32652eea8138d26b47edf59bf"
+    },
+    {
+      "path": "/root/expp/scripts/audit_competition_overlap.py",
+      "bytes": 1893,
+      "sha256": "c86d949522b716c0f2d772be7ea20c4687b845c9d24765d46bc644873300cd9e"
+    },
+    {
+      "path": "/root/expp/scripts/audit_public_data.py",
+      "bytes": 6618,
+      "sha256": "7bf39c37f0a1c041d69e6714d8ce7c7750fd8bc2eece9af8771305cce264f1df"
+    },
+    {
+      "path": "/root/expp/scripts/audit_sum_materials.py",
+      "bytes": 2954,
+      "sha256": "1fcb61b50f3bdc562b5f084b9f032f049430840c3f33b9edf78644eba6e36cb7"
+    },
+    {
+      "path": "/root/expp/scripts/catalog_available_weights.py",
+      "bytes": 4355,
+      "sha256": "412a5927e87ed0b2217f9483e8e1078af21c5ecb6f7cb4b5bff21890e4e9c33b"
+    },
+    {
+      "path": "/root/expp/scripts/diagnose_legacy_gradients.py",
+      "bytes": 2911,
+      "sha256": "500d7cfaae884393482d460ed3bc023bd2273c23daf0c746bf09f08518eec7cf"
+    },
+    {
+      "path": "/root/expp/scripts/diagnose_research.py",
+      "bytes": 16035,
+      "sha256": "b8e9020891fbaa43aa2af242e033aaae681c6125fd05482bbd972cbda9ca3691"
+    },
+    {
+      "path": "/root/expp/scripts/diagnose_routing_variance.py",
+      "bytes": 6938,
+      "sha256": "342e6f6c573efa8e4c5d4d00dbc6d73786bb13149945c3f2284a67954fb01f64"
+    },
+    {
+      "path": "/root/expp/scripts/download_progress.py",
+      "bytes": 5636,
+      "sha256": "05c141d7418446ce1d5607dbb35cd4578dddabe56f57ebeff306c5df3ab161f8"
+    },
+    {
+      "path": "/root/expp/scripts/download_status.py",
+      "bytes": 1472,
+      "sha256": "9f524bd13a42c54a651a69b45622b19581bc267a41d6758fe2256a9fe52b9e78"
+    },
+    {
+      "path": "/root/expp/scripts/evaluate_legacy.py",
+      "bytes": 5981,
+      "sha256": "774b2f9a2c2ed61a702dcb454b1517d6b1cbfa7b5c50add6e4e9267238441e74"
+    },
+    {
+      "path": "/root/expp/scripts/evaluate_publication.py",
+      "bytes": 7886,
+      "sha256": "cdb2b4b09c98de8cf5a2f4d82965a4b64e21b28252cb4260542a596ec4c664a7"
+    },
+    {
+      "path": "/root/expp/scripts/extract_autodl_bert.py",
+      "bytes": 2745,
+      "sha256": "32864f826935dc6a72c5e2a62359b56cc02ed6c3458854bbb06562c87ce97702"
+    },
+    {
+      "path": "/root/expp/scripts/finalize_first_round.py",
+      "bytes": 9308,
+      "sha256": "ec36b3ac719b97b17367e6804af4e2a819eb368f832f2922a477930a27ec62fb"
+    },
+    {
+      "path": "/root/expp/scripts/pilot_research.py",
+      "bytes": 13026,
+      "sha256": "2012d63b07a34e83821a6a0eb8d270d9186fcff0f2b49d8bac21ce2994e10723"
+    },
+    {
+      "path": "/root/expp/scripts/plot_missing_geometry.py",
+      "bytes": 4617,
+      "sha256": "56a5e0c53cdfac8128e0abc754672a7df95a48c0a1bf4240c67754a2c28b4d1d"
+    },
+    {
+      "path": "/root/expp/scripts/preflight.py",
+      "bytes": 3746,
+      "sha256": "8725aec729acd7be53f27c6af2a330cf3e00dd9c3a61367f132175d839fd38e2"
+    },
+    {
+      "path": "/root/expp/scripts/prepare_bundle.py",
+      "bytes": 10245,
+      "sha256": "18186e4a34f10ce70c199d4070bf1f5a78df780f1dca3dfa2259d66d5042d122"
+    },
+    {
+      "path": "/root/expp/scripts/prepare_eval_masks.py",
+      "bytes": 4419,
+      "sha256": "38202b7f76c7478d8d37b3f47cf4a3cb21ca219ec400f4f0ce26151912733f71"
+    },
+    {
+      "path": "/root/expp/scripts/probe_public_sources.py",
+      "bytes": 2161,
+      "sha256": "1e0f04d441f7cd585ab081316a33a9aa3d28456779f8e352b0155d04f4561d10"
+    },
+    {
+      "path": "/root/expp/scripts/relocate_storage.py",
+      "bytes": 5151,
+      "sha256": "5ade5f9d7fbd9f52ea7622f46fd89afa4df326c0b1576aa43513bbe8d9fbfca5"
+    },
+    {
+      "path": "/root/expp/scripts/run_core_ablation_stage.py",
+      "bytes": 3193,
+      "sha256": "fc2af3c9073a8b5f50759bf90dfb1194a80e644617e43f9cbb2a64cbc75abaf1"
+    },
+    {
+      "path": "/root/expp/scripts/run_core_evaluations.py",
+      "bytes": 4094,
+      "sha256": "ee4339e633ac5e880d177e0edf3a95f89a3e4be6e95ff605de0b6b9c3a0c6118"
+    },
+    {
+      "path": "/root/expp/scripts/run_publication_evaluations.py",
+      "bytes": 3980,
+      "sha256": "0b2130d2bca5ff4672164fb8d176854e5eef022dc1b22d852d37ea7a83d0c400"
+    },
+    {
+      "path": "/root/expp/scripts/run_publication_stage.py",
+      "bytes": 4338,
+      "sha256": "f7ca8e499f85868a596688b0c0340383c55ce0242483f259208e43156d236267"
+    },
+    {
+      "path": "/root/expp/scripts/run_recorded.py",
+      "bytes": 8652,
+      "sha256": "0e3f6a49960b6a038471c1e49da94eb7d04358583b0526936badbba45a59d3a0"
+    },
+    {
+      "path": "/root/expp/scripts/stage_additional_baselines.py",
+      "bytes": 6160,
+      "sha256": "15ec8957a09a84531d5a9bf1e2fd8fa0d3109706fcc2f56200c496664d49d2d1"
+    },
+    {
+      "path": "/root/expp/scripts/stage_baseline_sources.py",
+      "bytes": 4768,
+      "sha256": "baae3e227fb184ead7e7f647b86ebd4f42fa4fad9725fb4c324e3f29b134e501"
+    },
+    {
+      "path": "/root/expp/scripts/stage_priority_papers.py",
+      "bytes": 3338,
+      "sha256": "80f6d0a7fd97c4a636623f98259c040976954b4d74cf2f5049355c238fc979fb"
+    },
+    {
+      "path": "/root/expp/scripts/step.sh",
+      "bytes": 573,
+      "sha256": "f38fe4ef401fcb1f5141bf57efcf938b7faba247883db59e9274da94f6cd667c"
+    },
+    {
+      "path": "/root/expp/scripts/summarize_core_ablations.py",
+      "bytes": 19001,
+      "sha256": "3abed7270f2718b1768774c40af11c3d823e4d57cc4fc52f5cd9ff20e7ee20f0"
+    },
+    {
+      "path": "/root/expp/scripts/summarize_publication.py",
+      "bytes": 12212,
+      "sha256": "55b7bb8d3b788f440b0387271841c55eeffd11e3346049f00d8ebf741b62ee1d"
+    },
+    {
+      "path": "/root/expp/scripts/summarize_runs.py",
+      "bytes": 9507,
+      "sha256": "38e8ea60b7631b891ebbaeee2e348a23c572339a5f7bd50aeb8cd05a3f9c8388"
+    },
+    {
+      "path": "/root/expp/scripts/terminal_monitor.py",
+      "bytes": 3998,
+      "sha256": "858c12395708582833bc03cce3aa93b3bcaffc98215d2eb83385497666f64dde"
+    },
+    {
+      "path": "/root/expp/scripts/train_external_baseline.py",
+      "bytes": 1255,
+      "sha256": "1691e0fc5a324e66c1689072c3040cdb9ed9c814410cd02bf8f41cdb86888c60"
+    },
+    {
+      "path": "/root/expp/scripts/train_mosi.py",
+      "bytes": 11034,
+      "sha256": "4bab3a6c7d015370cf6115794ea471a6932d67b026c2ccc0f830af99988ad98c"
+    },
+    {
+      "path": "/root/expp/scripts/train_publication.py",
+      "bytes": 11688,
+      "sha256": "087e3c384897c6c91a4a8e4837367178c324f887a2a9346541edfccafd3a7666"
+    },
+    {
+      "path": "/root/expp/scripts/validate_ablation_controls.py",
+      "bytes": 7581,
+      "sha256": "06bdd5308bc7527b9933f4eb7a29b25b86d9e3567287c5762366a49c4182bb2d"
+    },
+    {
+      "path": "/root/expp/scripts/validate_checkpoint_codec.py",
+      "bytes": 2427,
+      "sha256": "348c0078be03176a47a81ce8a2e214d4a8f1316e8441066001a958368125b8aa"
+    },
+    {
+      "path": "/root/expp/scripts/validate_context_completion.py",
+      "bytes": 6037,
+      "sha256": "a49a81415c00527c55d3d8a5738036ffe525074ea9b53bac66c8cec9a970f277"
+    },
+    {
+      "path": "/root/expp/scripts/validate_context_controls.py",
+      "bytes": 3071,
+      "sha256": "b4bae52c9c9afcf66dc13df24d0d53dd27a11fd22a535fae5b3e9ef9e890f109"
+    },
+    {
+      "path": "/root/expp/scripts/validate_external_emt.py",
+      "bytes": 4126,
+      "sha256": "35b98e366a434169fe58357e05645196e239cf50b41c5e4fe3ddcb25426c8371"
+    },
+    {
+      "path": "/root/expp/scripts/validate_external_tfr.py",
+      "bytes": 4586,
+      "sha256": "b6a4b06830e1845e821654271dea0a7143a76744552487058d062a5bfaf98f06"
+    },
+    {
+      "path": "/root/expp/scripts/validate_publication_baselines.py",
+      "bytes": 5309,
+      "sha256": "1bae9089f5d2e4956415528b116b13fd4791ade16e4fa6176c9d715071090c5c"
+    },
+    {
+      "path": "/root/expp/scripts/validate_publication_proposed.py",
+      "bytes": 2327,
+      "sha256": "c675f548199c99d3f8e42011c9f8e47a30b274b8c1f50e496b7be39a45b69c85"
+    },
+    {
+      "path": "/root/expp/scripts/validate_research.py",
+      "bytes": 8335,
+      "sha256": "a7bd25802c916e8979d258bfe2d7442bbec395e8acf8a747fa3d89082d6fba8f"
+    },
+    {
+      "path": "/root/expp/scripts/watch_experiments.sh",
+      "bytes": 137,
+      "sha256": "d78f41da6bca03cb89df449c84198df7694ed75ae537a97f46fa39fd95cd96a2"
+    },
+    {
+      "path": "/root/expp/scripts/write_manifest.py",
+      "bytes": 1511,
+      "sha256": "9b3735e56d30b548ef18d6bea9876100e17278e54453586a7333ace65181594b"
+    }
+  ],
+  "code_sha256": "61fd2adb99fa0778533f9933ce9dc3b5850999a88e09fc29aa87f408f4ec2a04",
+  "environment_before": {
+    "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+    "executable": "/root/expp/.venv/bin/python",
+    "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "Brotli": "1.0.9",
+      "Jinja2": "3.1.6",
+      "Markdown": "3.8.2",
+      "MarkupSafe": "3.0.2",
+      "PySocks": "1.7.1",
+      "PyYAML": "6.0.2",
+      "Pygments": "2.19.2",
+      "Send2Trash": "1.8.3",
+      "Werkzeug": "3.1.3",
+      "absl-py": "2.3.1",
+      "anaconda-anon-usage": "0.4.4",
+      "anyio": "4.10.0",
+      "archspec": "0.2.3",
+      "argon2-cffi": "25.1.0",
+      "argon2-cffi-bindings": "25.1.0",
+      "arrow": "1.3.0",
+      "asttokens": "3.0.0",
+      "async-lru": "2.0.5",
+      "attrs": "25.3.0",
+      "babel": "2.17.0",
+      "beautifulsoup4": "4.13.4",
+      "bleach": "6.2.0",
+      "boltons": "23.0.0",
+      "certifi": "2024.2.2",
+      "cffi": "1.16.0",
+      "charset-normalizer": "2.0.4",
+      "cloudpickle": "3.1.2",
+      "comm": "0.2.3",
+      "conda": "24.4.0",
+      "conda-content-trust": "0.2.0",
+      "conda-libmamba-solver": "24.1.0",
+      "conda-package-handling": "2.2.0",
+      "conda_package_streaming": "0.9.0",
+      "contourpy": "1.3.3",
+      "cryptography": "42.0.5",
+      "cycler": "0.12.1",
+      "debugpy": "1.8.16",
+      "decorator": "5.2.1",
+      "defusedxml": "0.7.1",
+      "distro": "1.9.0",
+      "et_xmlfile": "2.0.0",
+      "executing": "2.2.0",
+      "fastjsonschema": "2.21.1",
+      "filelock": "3.18.0",
+      "fonttools": "4.59.0",
+      "fqdn": "1.5.1",
+      "fsspec": "2025.7.0",
+      "grpcio": "1.74.0",
+      "h11": "0.16.0",
+      "hf-xet": "1.8.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.28.1",
+      "huggingface_hub": "0.36.2",
+      "idna": "3.7",
+      "ipykernel": "6.30.1",
+      "ipython": "9.4.0",
+      "ipython_pygments_lexers": "1.1.1",
+      "ipywidgets": "8.1.7",
+      "isoduration": "20.11.0",
+      "jedi": "0.19.2",
+      "joblib": "1.6.0",
+      "json5": "0.12.0",
+      "jsonpatch": "1.33",
+      "jsonpointer": "2.1",
+      "jsonschema": "4.25.0",
+      "jsonschema-specifications": "2025.4.1",
+      "jupyter-events": "0.12.0",
+      "jupyter-lsp": "2.2.6",
+      "jupyter_client": "8.6.3",
+      "jupyter_core": "5.8.1",
+      "jupyter_server": "2.16.0",
+      "jupyter_server_terminals": "0.5.3",
+      "jupyterlab": "4.4.5",
+      "jupyterlab-language-pack-zh-CN": "4.4.post0",
+      "jupyterlab_pygments": "0.3.0",
+      "jupyterlab_server": "2.27.3",
+      "jupyterlab_widgets": "3.0.15",
+      "kiwisolver": "1.4.8",
+      "lark": "1.2.2",
+      "libmambapy": "1.5.8",
+      "matplotlib": "3.10.5",
+      "matplotlib-inline": "0.1.7",
+      "menuinst": "2.0.2",
+      "mistune": "3.1.3",
+      "mpmath": "1.3.0",
+      "nbclient": "0.10.2",
+      "nbconvert": "7.16.6",
+      "nbformat": "5.10.4",
+      "nest-asyncio": "1.6.0",
+      "networkx": "3.5",
+      "notebook_shim": "0.2.4",
+      "numpy": "1.26.4",
+      "nvidia-cublas-cu12": "12.8.4.1",
+      "nvidia-cuda-cupti-cu12": "12.8.90",
+      "nvidia-cuda-nvrtc-cu12": "12.8.93",
+      "nvidia-cuda-runtime-cu12": "12.8.90",
+      "nvidia-cudnn-cu12": "9.10.2.21",
+      "nvidia-cufft-cu12": "11.3.3.83",
+      "nvidia-cufile-cu12": "1.13.1.3",
+      "nvidia-curand-cu12": "10.3.9.90",
+      "nvidia-cusolver-cu12": "11.7.3.90",
+      "nvidia-cusparse-cu12": "12.5.8.93",
+      "nvidia-cusparselt-cu12": "0.7.1",
+      "nvidia-nccl-cu12": "2.27.3",
+      "nvidia-nvjitlink-cu12": "12.8.93",
+      "nvidia-nvtx-cu12": "12.8.90",
+      "openpyxl": "3.1.5",
+      "overrides": "7.7.0",
+      "packaging": "23.2",
+      "pandas": "2.2.3",
+      "pandocfilters": "1.5.1",
+      "parso": "0.8.4",
+      "pexpect": "4.9.0",
+      "pillow": "11.3.0",
+      "pip": "24.0",
+      "platformdirs": "3.10.0",
+      "pluggy": "1.0.0",
+      "prometheus_client": "0.22.1",
+      "prompt_toolkit": "3.0.51",
+      "protobuf": "6.31.1",
+      "psutil": "7.0.0",
+      "ptyprocess": "0.7.0",
+      "pure_eval": "0.2.3",
+      "pycosat": "0.6.6",
+      "pycparser": "2.21",
+      "pyparsing": "3.2.3",
+      "python-dateutil": "2.9.0.post0",
+      "python-json-logger": "3.3.0",
+      "pytz": "2026.6",
+      "pyzmq": "27.0.1",
+      "referencing": "0.36.2",
+      "regex": "2026.11.9",
+      "requests": "2.31.0",
+      "rfc3339-validator": "0.1.4",
+      "rfc3986-validator": "0.1.1",
+      "rfc3987-syntax": "1.1.0",
+      "rpds-py": "0.26.0",
+      "ruamel.yaml": "0.17.21",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.15.3",
+      "setuptools": "69.5.1",
+      "six": "1.17.0",
+      "sniffio": "1.3.1",
+      "soupsieve": "2.7",
+      "stack-data": "0.6.3",
+      "supervisor": "4.2.5",
+      "sympy": "1.14.0",
+      "tensorboard": "2.20.0",
+      "tensorboard-data-server": "0.7.2",
+      "terminado": "0.18.1",
+      "threadpoolctl": "3.8.0",
+      "tinycss2": "1.4.0",
+      "tokenizers": "0.21.4",
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "tornado": "6.5.1",
+      "tqdm": "4.66.2",
+      "traitlets": "5.14.3",
+      "transformers": "4.47.1",
+      "triton": "3.4.0",
+      "truststore": "0.8.0",
+      "types-python-dateutil": "2.9.0.20250708",
+      "typing_extensions": "4.14.1",
+      "tzdata": "2026.6",
+      "uri-template": "1.3.0",
+      "urllib3": "2.1.0",
+      "wcwidth": "0.2.13",
+      "webcolors": "24.11.1",
+      "webencodings": "0.5.1",
+      "websocket-client": "1.8.0",
+      "wheel": "0.43.0",
+      "widgetsnbextension": "4.0.14",
+      "zstandard": "0.22.0"
+    },
+    "torch": "2.8.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 4090 D",
+        "memory_bytes": 25250627584
+      }
+    ]
+  },
+  "nvidia_smi": {
+    "command": [
+      "nvidia-smi"
+    ],
+    "exit_code": 0,
+    "stdout": "Sun Nov 15 22:24:37 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.105.08             Driver Version: 580.105.08     CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4090 D      On  |   00000000:17:00.0 Off |                  Off |\n| 30%   54C    P2            172W /  425W |    7055MiB /  24564MiB |     58%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A           22259      C   /root/expp/.venv/bin/python            2934MiB |\n|    0   N/A  N/A           24632      C   /root/expp/.venv/bin/python            3116MiB |\n|    0   N/A  N/A           25029      C   /root/expp/.venv/bin/python             986MiB |\n+-----------------------------------------------------------------------------------------+\n",
+    "stderr": ""
+  },
+  "child_pid": 25201,
+  "exit_code": 0,
+  "ended_at": "2026-11-15T22:26:48.921295+08:00",
+  "elapsed_seconds": 136.3058703802526,
+  "environment_after": {
+    "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+    "executable": "/root/expp/.venv/bin/python",
+    "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "Brotli": "1.0.9",
+      "Jinja2": "3.1.6",
+      "Markdown": "3.8.2",
+      "MarkupSafe": "3.0.2",
+      "PySocks": "1.7.1",
+      "PyYAML": "6.0.2",
+      "Pygments": "2.19.2",
+      "Send2Trash": "1.8.3",
+      "Werkzeug": "3.1.3",
+      "absl-py": "2.3.1",
+      "anaconda-anon-usage": "0.4.4",
+      "anyio": "4.10.0",
+      "archspec": "0.2.3",
+      "argon2-cffi": "25.1.0",
+      "argon2-cffi-bindings": "25.1.0",
+      "arrow": "1.3.0",
+      "asttokens": "3.0.0",
+      "async-lru": "2.0.5",
+      "attrs": "25.3.0",
+      "babel": "2.17.0",
+      "beautifulsoup4": "4.13.4",
+      "bleach": "6.2.0",
+      "boltons": "23.0.0",
+      "certifi": "2024.2.2",
+      "cffi": "1.16.0",
+      "charset-normalizer": "2.0.4",
+      "cloudpickle": "3.1.2",
+      "comm": "0.2.3",
+      "conda": "24.4.0",
+      "conda-content-trust": "0.2.0",
+      "conda-libmamba-solver": "24.1.0",
+      "conda-package-handling": "2.2.0",
+      "conda_package_streaming": "0.9.0",
+      "contourpy": "1.3.3",
+      "cryptography": "42.0.5",
+      "cycler": "0.12.1",
+      "debugpy": "1.8.16",
+      "decorator": "5.2.1",
+      "defusedxml": "0.7.1",
+      "distro": "1.9.0",
+      "et_xmlfile": "2.0.0",
+      "executing": "2.2.0",
+      "fastjsonschema": "2.21.1",
+      "filelock": "3.18.0",
+      "fonttools": "4.59.0",
+      "fqdn": "1.5.1",
+      "fsspec": "2025.7.0",
+      "grpcio": "1.74.0",
+      "h11": "0.16.0",
+      "hf-xet": "1.8.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.28.1",
+      "huggingface_hub": "0.36.2",
+      "idna": "3.7",
+      "ipykernel": "6.30.1",
+      "ipython": "9.4.0",
+      "ipython_pygments_lexers": "1.1.1",
+      "ipywidgets": "8.1.7",
+      "isoduration": "20.11.0",
+      "jedi": "0.19.2",
+      "joblib": "1.6.0",
+      "json5": "0.12.0",
+      "jsonpatch": "1.33",
+      "jsonpointer": "2.1",
+      "jsonschema": "4.25.0",
+      "jsonschema-specifications": "2025.4.1",
+      "jupyter-events": "0.12.0",
+      "jupyter-lsp": "2.2.6",
+      "jupyter_client": "8.6.3",
+      "jupyter_core": "5.8.1",
+      "jupyter_server": "2.16.0",
+      "jupyter_server_terminals": "0.5.3",
+      "jupyterlab": "4.4.5",
+      "jupyterlab-language-pack-zh-CN": "4.4.post0",
+      "jupyterlab_pygments": "0.3.0",
+      "jupyterlab_server": "2.27.3",
+      "jupyterlab_widgets": "3.0.15",
+      "kiwisolver": "1.4.8",
+      "lark": "1.2.2",
+      "libmambapy": "1.5.8",
+      "matplotlib": "3.10.5",
+      "matplotlib-inline": "0.1.7",
+      "menuinst": "2.0.2",
+      "mistune": "3.1.3",
+      "mpmath": "1.3.0",
+      "nbclient": "0.10.2",
+      "nbconvert": "7.16.6",
+      "nbformat": "5.10.4",
+      "nest-asyncio": "1.6.0",
+      "networkx": "3.5",
+      "notebook_shim": "0.2.4",
+      "numpy": "1.26.4",
+      "nvidia-cublas-cu12": "12.8.4.1",
+      "nvidia-cuda-cupti-cu12": "12.8.90",
+      "nvidia-cuda-nvrtc-cu12": "12.8.93",
+      "nvidia-cuda-runtime-cu12": "12.8.90",
+      "nvidia-cudnn-cu12": "9.10.2.21",
+      "nvidia-cufft-cu12": "11.3.3.83",
+      "nvidia-cufile-cu12": "1.13.1.3",
+      "nvidia-curand-cu12": "10.3.9.90",
+      "nvidia-cusolver-cu12": "11.7.3.90",
+      "nvidia-cusparse-cu12": "12.5.8.93",
+      "nvidia-cusparselt-cu12": "0.7.1",
+      "nvidia-nccl-cu12": "2.27.3",
+      "nvidia-nvjitlink-cu12": "12.8.93",
+      "nvidia-nvtx-cu12": "12.8.90",
+      "openpyxl": "3.1.5",
+      "overrides": "7.7.0",
+      "packaging": "23.2",
+      "pandas": "2.2.3",
+      "pandocfilters": "1.5.1",
+      "parso": "0.8.4",
+      "pexpect": "4.9.0",
+      "pillow": "11.3.0",
+      "pip": "24.0",
+      "platformdirs": "3.10.0",
+      "pluggy": "1.0.0",
+      "prometheus_client": "0.22.1",
+      "prompt_toolkit": "3.0.51",
+      "protobuf": "6.31.1",
+      "psutil": "7.0.0",
+      "ptyprocess": "0.7.0",
+      "pure_eval": "0.2.3",
+      "pycosat": "0.6.6",
+      "pycparser": "2.21",
+      "pyparsing": "3.2.3",
+      "python-dateutil": "2.9.0.post0",
+      "python-json-logger": "3.3.0",
+      "pytz": "2026.6",
+      "pyzmq": "27.0.1",
+      "referencing": "0.36.2",
+      "regex": "2026.11.9",
+      "requests": "2.31.0",
+      "rfc3339-validator": "0.1.4",
+      "rfc3986-validator": "0.1.1",
+      "rfc3987-syntax": "1.1.0",
+      "rpds-py": "0.26.0",
+      "ruamel.yaml": "0.17.21",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.15.3",
+      "setuptools": "69.5.1",
+      "six": "1.17.0",
+      "sniffio": "1.3.1",
+      "soupsieve": "2.7",
+      "stack-data": "0.6.3",
+      "supervisor": "4.2.5",
+      "sympy": "1.14.0",
+      "tensorboard": "2.20.0",
+      "tensorboard-data-server": "0.7.2",
+      "terminado": "0.18.1",
+      "threadpoolctl": "3.8.0",
+      "tinycss2": "1.4.0",
+      "tokenizers": "0.21.4",
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "tornado": "6.5.1",
+      "tqdm": "4.66.2",
+      "traitlets": "5.14.3",
+      "transformers": "4.47.1",
+      "triton": "3.4.0",
+      "truststore": "0.8.0",
+      "types-python-dateutil": "2.9.0.20250708",
+      "typing_extensions": "4.14.1",
+      "tzdata": "2026.6",
+      "uri-template": "1.3.0",
+      "urllib3": "2.1.0",
+      "wcwidth": "0.2.13",
+      "webcolors": "24.11.1",
+      "webencodings": "0.5.1",
+      "websocket-client": "1.8.0",
+      "wheel": "0.43.0",
+      "widgetsnbextension": "4.0.14",
+      "zstandard": "0.22.0"
+    },
+    "torch": "2.8.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 4090 D",
+        "memory_bytes": 25250627584
+      }
+    ]
+  }
+}
